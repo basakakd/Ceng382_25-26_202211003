@@ -1,0 +1,59 @@
+﻿@page
+@{
+    ViewData["Title"] = "Student Grade Table";
+}
+
+<div class="grade-container">
+    <div class="grade-header">
+        <h2>💗 Student Grade Table 💗</h2>
+        <button class="grade-btn" onclick="calculateGrades()">
+            Calculate Letter Grades
+        </button>
+    </div>
+
+    <table id="gradeTable" class="grade-table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Student</th>
+                <th>Midterm</th>
+                <th>Final</th>
+                <th>Letter Grade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ayşe</td>
+                <td>70</td>
+                <td>80</td>
+                <td class="letter-grade"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Mehmet</td>
+                <td>55</td>
+                <td>60</td>
+                <td class="letter-grade"></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Zeynep</td>
+                <td>90</td>
+                <td>25</td>
+                <td class="letter-grade"></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Ali</td>
+                <td>85</td>
+                <td>95</td>
+                <td class="letter-grade"></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+@section Scripts {
+    <script src="~/js/site.js"></script>
+}
