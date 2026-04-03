@@ -1,77 +1,53 @@
 @model IEnumerable<Northwind.Mvc.Models.ShippersContactInfo>
 
-@{
-    ViewData["Title"] = "Index";
-}
+<div class="card-custom">
 
-<h1>Index</h1>
+    <h2 class="page-title">🚚 Shippers Contact Information</h2>
 
-<p>
-    <a asp-action="Create">Create New</a>
-</p>
-<table class="table">
-    <thead>
-        <tr>
-            <th>
-                @Html.DisplayNameFor(model => model.Email)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Website)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Phone)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Address)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.City)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Country)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.PostalCode)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Shipper)
-            </th>
-            <th></th>
-        </tr>
-    </thead>
-    <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.Email)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Website)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Phone)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Address)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.City)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Country)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.PostalCode)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Shipper.ShipperId)
-            </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.ContactInfoId">Edit</a> |
-                <a asp-action="Details" asp-route-id="@item.ContactInfoId">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.ContactInfoId">Delete</a>
-            </td>
-        </tr>
-}
-    </tbody>
-</table>
+    <p class="mb-3">Showing only first 5 records.</p>
+
+    <a class="btn btn-custom mb-3" asp-action="Create">
+        + Add New User
+    </a>
+
+    <table class="table table-custom">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Company</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>City</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ContactInfoId</td>
+                <td>@item.Shipper?.CompanyName</td>
+                <td>@item.Email</td>
+                <td>@item.Phone</td>
+                <td>@item.City</td>
+
+                <td>
+                    <a class="btn btn-sm btn-custom"
+                       asp-action="Edit"
+                       asp-route-id="@item.ContactInfoId">
+                        Edit
+                    </a>
+
+                    <a class="btn btn-sm btn-danger"
+                       asp-action="Delete"
+                       asp-route-id="@item.ContactInfoId">
+                        Delete
+                    </a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+
+</div>

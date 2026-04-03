@@ -148,7 +148,6 @@ C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\obj\Debug\n
 C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\obj\Debug\net10.0\scopedcss\bundle\Northwind.Mvc.styles.css
 C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\obj\Debug\net10.0\scopedcss\projectbundle\Northwind.Mvc.bundle.scp.css
-C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\obj\Debug\net10.0\compressed\sx6z3tdw8u-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\obj\Debug\net10.0\compressed\ow6i2ewuas-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\obj\Debug\net10.0\compressed\r0og664f9x-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\obj\Debug\net10.0\compressed\4vh31nsc5c-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -337,3 +336,4 @@ C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\bin\Debug\n
 C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\bskak\Desktop\Ceng382\Ceng382_25-26_202211003\Northwind.Mvc\obj\Debug\net10.0\compressed\sx6z3tdw8u-{0}-s05k8lzopf-s05k8lzopf.gz

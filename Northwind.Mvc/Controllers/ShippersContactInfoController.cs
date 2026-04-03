@@ -21,10 +21,12 @@ namespace Northwind.Mvc.Controllers
         // GET: ShippersContactInfo
         public async Task<IActionResult> Index()
         {
-            var northwindContext = _context.ShippersContactInfos.Include(s => s.Shipper);
+            var northwindContext = _context.ShippersContactInfos
+                .Include(s => s.Shipper)
+                .OrderByDescending(s => s.ContactInfoId);
+
             return View(await northwindContext.ToListAsync());
         }
-
         // GET: ShippersContactInfo/Details/5
         public async Task<IActionResult> Details(int? id)
         {
@@ -36,6 +38,7 @@ namespace Northwind.Mvc.Controllers
             var shippersContactInfo = await _context.ShippersContactInfos
                 .Include(s => s.Shipper)
                 .FirstOrDefaultAsync(m => m.ContactInfoId == id);
+
             if (shippersContactInfo == null)
             {
                 return NotFound();
@@ -52,8 +55,6 @@ namespace Northwind.Mvc.Controllers
         }
 
         // POST: ShippersContactInfo/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("ContactInfoId,ShipperId,Email,Website,Phone,Address,City,Country,PostalCode")] ShippersContactInfo shippersContactInfo)
@@ -64,6 +65,7 @@ namespace Northwind.Mvc.Controllers
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
+
             ViewData["ShipperId"] = new SelectList(_context.Shippers, "ShipperId", "ShipperId", shippersContactInfo.ShipperId);
             return View(shippersContactInfo);
         }
@@ -81,13 +83,12 @@ namespace Northwind.Mvc.Controllers
             {
                 return NotFound();
             }
+
             ViewData["ShipperId"] = new SelectList(_context.Shippers, "ShipperId", "ShipperId", shippersContactInfo.ShipperId);
             return View(shippersContactInfo);
         }
 
         // POST: ShippersContactInfo/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, [Bind("ContactInfoId,ShipperId,Email,Website,Phone,Address,City,Country,PostalCode")] ShippersContactInfo shippersContactInfo)
@@ -115,8 +116,10 @@ namespace Northwind.Mvc.Controllers
                         throw;
                     }
                 }
+
                 return RedirectToAction(nameof(Index));
             }
+
             ViewData["ShipperId"] = new SelectList(_context.Shippers, "ShipperId", "ShipperId", shippersContactInfo.ShipperId);
             return View(shippersContactInfo);
         }
@@ -132,6 +135,7 @@ namespace Northwind.Mvc.Controllers
             var shippersContactInfo = await _context.ShippersContactInfos
                 .Include(s => s.Shipper)
                 .FirstOrDefaultAsync(m => m.ContactInfoId == id);
+
             if (shippersContactInfo == null)
             {
                 return NotFound();
