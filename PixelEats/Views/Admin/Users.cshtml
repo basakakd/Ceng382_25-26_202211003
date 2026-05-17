@@ -1,0 +1,130 @@
+@model List<PixelEats.Models.User>
+
+@{
+    ViewData["Title"] = "User Management";
+}
+
+<section class="pe-admin-page">
+
+    <div class="pe-admin-topbar">
+        <a asp-controller="Admin" asp-action="Index" class="pe-admin-brand">
+            <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" />
+            <div>
+                <strong>PixelEats</strong>
+                <span>User Management</span>
+            </div>
+        </a>
+
+        <div class="pe-admin-nav">
+            <a asp-controller="Admin" asp-action="Index">🏠 Dashboard</a>
+            <a asp-controller="Logs" asp-action="Index">📋 Logs</a>
+            <a class="active" asp-controller="Admin" asp-action="Users">👥 Users</a>
+            <a asp-controller="Account" asp-action="Logout">🚪 Logout</a>
+        </div>
+    </div>
+
+    <div class="pe-admin-hero">
+        <div>
+            <span class="px-badge">👥 Admin Tools</span>
+            <h1>User Management</h1>
+            <p>Search users, filter roles, update roles or delete accounts.</p>
+        </div>
+
+        <div class="pe-admin-hero-icon">🛡</div>
+    </div>
+
+    <div class="pe-admin-card">
+
+        <form method="get" asp-controller="Admin" asp-action="Users" class="pe-log-filter">
+            <input type="text"
+                   name="search"
+                   value="@ViewBag.Search"
+                   class="form-input"
+                   placeholder="Search name, email, city or district..." />
+
+            <select name="roleFilter" class="form-input">
+                <option value="">All Roles</option>
+                <option value="User">User</option>
+                <option value="Caterer">Caterer</option>
+                <option value="Admin">Admin</option>
+            </select>
+
+            <button type="submit" class="pe-admin-btn">
+                🔍 Search
+            </button>
+        </form>
+
+        @if (Model == null || Model.Count == 0)
+        {
+            <div class="pe-empty-state">
+                <div>📭</div>
+                <h3>No users found</h3>
+                <p>Try another search or filter.</p>
+            </div>
+        }
+        else
+        {
+            <div class="pe-user-admin-list">
+
+                @foreach (var user in Model)
+                {
+                    <div class="pe-user-admin-card">
+
+                        <div class="pe-user-admin-main">
+                            <div class="pe-user-avatar">
+                                @(string.IsNullOrWhiteSpace(user.Name) ? "👤" : user.Name.Substring(0, 1).ToUpper())
+                            </div>
+
+                            <div>
+                                <h3>@user.Name</h3>
+                                <p>@user.Email</p>
+                                <span>📍 @user.District, @user.City</span>
+                            </div>
+                        </div>
+
+                        <div class="pe-user-role-badge">
+                            @user.Role
+                        </div>
+
+                        <form asp-controller="Admin"
+                              asp-action="ChangeRole"
+                              method="post"
+                              class="pe-user-role-form">
+
+                            <input type="hidden" name="id" value="@user.Id" />
+
+                            <select name="newRole" class="form-input">
+                                <option value="User">User</option>
+                                <option value="Caterer">Caterer</option>
+                                <option value="Admin">Admin</option>
+                            </select>
+
+                            <button type="submit" class="pe-admin-small-btn">
+                                Update Role
+                            </button>
+
+                        </form>
+
+                        <form asp-controller="Admin"
+                              asp-action="DeleteUser"
+                              method="post">
+
+                            <input type="hidden" name="id" value="@user.Id" />
+
+                            <button type="submit"
+                                    class="pe-admin-delete-btn"
+                                    onclick="return confirm('Delete this user?')">
+                                Delete
+                            </button>
+
+                        </form>
+
+                    </div>
+                }
+
+            </div>
+        }
+
+    </div>
+
+</section>

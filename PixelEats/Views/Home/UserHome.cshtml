@@ -1,0 +1,326 @@
+@model List<PixelEats.Models.MenuItem>
+
+@{
+    ViewData["Title"] = "Customer Home";
+
+    var customizationOptions =
+        ViewBag.CustomizationOptions as Dictionary<int, List<PixelEats.Models.MenuCustomizationOption>>;
+
+    var ratings =
+        ViewBag.MenuRatings as Dictionary<int, double>
+        ?? new Dictionary<int, double>();
+
+    var selectedCity = ViewBag.SelectedCity as string ?? "";
+    var selectedDistrict = ViewBag.SelectedDistrict as string ?? "";
+    var mapQuery = $"{selectedDistrict} {selectedCity} Türkiye";
+    var caterersList = ViewBag.Caterers as List<PixelEats.Models.User>
+    ?? new List<PixelEats.Models.User>();
+}
+
+<section class="pe-user-page">
+
+    <div class="pe-user-navbar">
+
+        <a asp-controller="Home" asp-action="UserHome" class="pe-user-brand">
+            <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" />
+
+            <div>
+                <h2>PixelEats</h2>
+                <p>Unlock your perfect meal.</p>
+            </div>
+        </a>
+
+        <form asp-controller="Home" asp-action="UserHome" method="get" class="pe-user-search">
+            <span>🔍</span>
+
+            <input type="hidden" name="city" value="@selectedCity" />
+            <input type="hidden" name="district" value="@selectedDistrict" />
+
+            <input type="text"
+                   name="search"
+                   value="@ViewBag.Search"
+                   placeholder="Search menu, drink, extra, caterer..." />
+
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="pe-user-navlinks">
+            <a class="active" asp-controller="Home" asp-action="UserHome">🏠 Home</a>
+            <a asp-controller="Orders" asp-action="Index">🛍 Orders</a>
+            <a asp-controller="Cart" asp-action="Index" class="pe-cart-btn">🛒 Cart</a>
+            <a asp-controller="Account" asp-action="Logout">🚪 Logout</a>
+        </div>
+
+    </div>
+
+    <div class="pe-user-layout">
+
+        <main class="pe-user-main">
+
+            <section class="pe-user-hero">
+                <div>
+                    <span class="px-badge">🍽 Customer Area</span>
+
+                    <h1>Delicious meals are at your door!</h1>
+
+                    <p>
+                        Discover caterers, explore fresh menus and order from any city or district.
+                    </p>
+
+                    <div class="pe-hero-buttons">
+                        <a href="#restaurants" class="pe-primary-btn">Order Now →</a>
+                        <a href="#restaurants" class="pe-secondary-btn">Explore ✨</a>
+                    </div>
+                </div>
+
+                <div class="pe-discount-card">
+                    <strong>First Order</strong>
+                    <p>Special discount!</p>
+                    <span>WELCOME20</span>
+                </div>
+            </section>
+
+            <section class="pe-feature-strip">
+                <div>🛍 <strong>Fast Delivery</strong><span>30-45 min</span></div>
+                <div>🍔 <strong>Rich Menu</strong><span>Many choices</span></div>
+                <div>⭐ <strong>Save Favorites</strong><span>Easy reorder</span></div>
+                <div>🛡 <strong>Secure Payment</strong><span>Clean process</span></div>
+            </section>
+
+            <section class="pe-content-card" id="restaurants">
+
+                <div class="pe-section-head">
+                    <div>
+                        <h2>Popular Meals</h2>
+                        <p>@ViewBag.LocationMessage</p>
+                    </div>
+
+                    <a asp-controller="Home"
+                    asp-action="Restaurants"
+                    asp-route-city="@selectedCity"
+                    asp-route-district="@selectedDistrict"
+                    class="pe-small-link">
+                        View More →
+                    </a>
+                </div>
+
+                @if (Model == null || Model.Count == 0)
+                {
+                    <div class="pe-empty-state">
+                        <div>🍽</div>
+                        <h3>No nearby meals found</h3>
+                        <p>No caterer has added a menu in this selected city and district yet.</p>
+                    </div>
+                }
+                else
+                {
+                    <div class="pe-meal-grid">
+
+                        @foreach (var item in Model)
+                        {
+                            <a asp-controller="Home"
+                               asp-action="MenuDetails"
+                               asp-route-id="@item.Id"
+                               class="pe-meal-card-link">
+
+                                <div class="pe-meal-card">
+
+                                    <button class="pe-heart" type="button">♡</button>
+
+                                    @if (!string.IsNullOrWhiteSpace(item.ImagePath))
+                                    {
+                                        <img src="@item.ImagePath" alt="@item.Name" />
+                                    }
+                                    else
+                                    {
+                                        <div class="pe-meal-emoji">🍔</div>
+                                    }
+
+                                    <h3>@item.Name</h3>
+
+                                    <p class="pe-caterer">
+                                        👨‍🍳 @item.CatererName
+                                    </p>
+
+                                    <p class="pe-desc">
+                                        @item.Description
+                                    </p>
+
+                                    <div class="pe-card-footer-clean">
+                                        <span class="pe-rating-real">
+                                            ⭐ @(ratings.ContainsKey(item.Id)
+                                                ? ratings[item.Id].ToString("0.0")
+                                                : "0.0")
+                                        </span>
+
+                                        <strong class="pe-price-only">
+                                            ₺@item.Price
+                                        </strong>
+                                    </div>
+
+                                </div>
+
+                            </a>
+                        }
+
+                    </div>
+                }
+
+            </section>
+
+        </main>
+
+        <aside class="pe-map-panel">
+
+            <div class="pe-map-head">
+                <div>
+                    <h2>Map</h2>
+                    <p>Discover restaurants by city and district.</p>
+                </div>
+
+                <span>📍</span>
+            </div>
+
+            <form asp-controller="Home" asp-action="UserHome" method="get" class="pe-filter-box">
+
+                <label>City</label>
+                <input type="text"
+                       name="city"
+                       value="@selectedCity"
+                       placeholder="Example: Ankara" />
+
+                <label>District</label>
+                <input type="text"
+                       name="district"
+                       value="@selectedDistrict"
+                       placeholder="Example: Çankaya" />
+
+                <button type="submit">
+                    Filter Restaurants
+                </button>
+
+            </form>
+
+            <div id="peLiveMap" class="pe-live-map"></div>
+
+            <div class="pe-map-info-card">
+                <div>🍔</div>
+
+                <div>
+                    <h3>@selectedDistrict, @selectedCity</h3>
+                    <p>@ViewBag.CatererCount caterer found in this area.</p>
+                </div>
+            </div>
+
+        </aside>
+
+    </div>
+
+</section>
+
+<link rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script>
+    const caterers = [
+        @foreach (var caterer in (ViewBag.Caterers as List<PixelEats.Models.User> ?? new List<PixelEats.Models.User>()))
+        {
+            if (caterer.Latitude != 0 && caterer.Longitude != 0)
+            {
+                <text>
+                {
+                    name: "@caterer.Name",
+                    city: "@caterer.City",
+                    district: "@caterer.District",
+                    lat: @caterer.Latitude.ToString(System.Globalization.CultureInfo.InvariantCulture),
+                    lng: @caterer.Longitude.ToString(System.Globalization.CultureInfo.InvariantCulture)
+                },
+                </text>
+            }
+        }
+    ];
+
+    const defaultLat = caterers.length > 0 ? caterers[0].lat : 39.9334;
+    const defaultLng = caterers.length > 0 ? caterers[0].lng : 32.8597;
+
+    const map = L.map("peLiveMap").setView([defaultLat, defaultLng], 12);
+
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 19,
+        attribution: "© OpenStreetMap"
+    }).addTo(map);
+
+    caterers.forEach(caterer => {
+        L.marker([caterer.lat, caterer.lng])
+            .addTo(map)
+            .bindPopup(`
+                <strong>
+                    <a href="/Home/CatererDetails?name=${encodeURIComponent(caterer.name)}">
+                        ${caterer.name}
+                    </a>
+                </strong><br>
+                ${caterer.district}, ${caterer.city}<br>
+                🍽 PixelEats Caterer
+            `);
+    });
+</script>
+
+<link rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script>
+    const caterers = [
+        @foreach (var caterer in (ViewBag.Caterers as List<PixelEats.Models.User> ?? new List<PixelEats.Models.User>()))
+        {
+            if (caterer.Latitude != 0 && caterer.Longitude != 0)
+            {
+                <text>
+                {
+                    name: "@caterer.Name",
+                    city: "@caterer.City",
+                    district: "@caterer.District",
+                    lat: @caterer.Latitude.ToString(System.Globalization.CultureInfo.InvariantCulture),
+                    lng: @caterer.Longitude.ToString(System.Globalization.CultureInfo.InvariantCulture)
+                },
+                </text>
+            }
+        }
+    ];
+
+    if (document.getElementById("peLiveMap")) {
+        const defaultLat = caterers.length > 0 ? caterers[0].lat : 39.9334;
+        const defaultLng = caterers.length > 0 ? caterers[0].lng : 32.8597;
+
+        const map = L.map("peLiveMap").setView([defaultLat, defaultLng], 12);
+
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            maxZoom: 19,
+            attribution: "© OpenStreetMap"
+        }).addTo(map);
+
+        caterers.forEach(caterer => {
+            const pixelEatsIcon = L.divIcon({
+                className: "pe-map-marker",
+                html: "🍔",
+                iconSize: [42, 42],
+                iconAnchor: [21, 42],
+                popupAnchor: [0, -42]
+            });
+            L.marker([caterer.lat, caterer.lng])
+                .addTo(map)
+                .bindPopup(`
+                    <strong>
+                        <a href="/Home/CatererDetails?name=${encodeURIComponent(caterer.name)}">
+                            ${caterer.name}
+                        </a>
+                    </strong><br>
+                    ${caterer.district}, ${caterer.city}<br>
+                    🍽 PixelEats Caterer
+                `);
+        });
+    }
+</script>

@@ -1,0 +1,274 @@
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="auth-page">
+
+    <a asp-controller="Home" asp-action="Index" class="px-auth-logo">
+        <div class="px-auth-logo-box">
+            <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" />
+        </div>
+        <div>
+            <h2>PixelEats</h2>
+            <p>Flavor delivered with pixels.</p>
+        </div>
+    </a>
+
+    <div class="auth-food food-1">🍕</div>
+    <div class="auth-food food-2">🧁</div>
+    <div class="auth-food food-3">🍔</div>
+    <div class="auth-food food-4">🍟</div>
+    <div class="auth-food food-5">🍩</div>
+    <div class="auth-food food-6">🧋</div>
+    <div class="auth-food food-7">🌮</div>
+    <div class="auth-food food-8">🍰</div>
+    <div class="auth-food food-9">🥤</div>
+    <div class="auth-food food-10">🍪</div>
+
+    <div class="auth-card register-auth-card">
+
+        <div class="auth-hero">
+            <div>
+                <span class="auth-badge">🍔 New Player</span>
+                <h1>Create Account</h1>
+                <p>Join PixelEats and unlock your perfect meal.</p>
+            </div>
+
+            <div class="auth-mascot">✨</div>
+        </div>
+
+        <p class="auth-mini-note">
+            Build your profile, pick your role, and start your food journey 🚀
+        </p>
+
+        <form asp-controller="Account" asp-action="Register" method="post" class="auth-form">
+
+            <div class="form-group">
+                <label>Name</label>
+                <input type="text" name="Name" class="form-input" placeholder="Your name" required />
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" name="Email" class="form-input" placeholder="Email address" required />
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" name="Password" id="passwordInput" class="form-input" placeholder="Password" required />
+
+                <div class="password-rules-box">
+                    <p class="rules-title">Password Requirements</p>
+                    <ul class="password-rules">
+                        <li id="rule-length">❌ At least 8 characters</li>
+                        <li id="rule-upper">❌ At least 1 uppercase letter</li>
+                        <li id="rule-number">❌ At least 1 number</li>
+                        <li id="rule-special">❌ At least 1 special character</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Role</label>
+
+                <div class="custom-select">
+                    <div class="custom-select-trigger" id="roleTrigger">
+                        🍔 User
+                    </div>
+
+                    <div class="custom-options" id="roleOptions">
+                        <div class="custom-option active" data-value="User">🍔 User</div>
+                        <div class="custom-option" data-value="Caterer">👨‍🍳 Caterer</div>
+                    </div>
+
+                    <input type="hidden" name="Role" id="selectedRole" value="User" />
+                </div>
+            </div>
+
+           <div class="form-group">
+                <label>City</label>
+
+                <div class="custom-select">
+                    <div class="custom-select-trigger" id="cityTrigger">
+                        Select city
+                    </div>
+
+                    <div class="custom-options scroll-options" id="cityOptions"></div>
+
+                    <input type="hidden" name="City" id="selectedCity" />
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>District</label>
+
+                <div class="custom-select">
+                    <div class="custom-select-trigger" id="districtTrigger">
+                        Select district
+                    </div>
+
+                    <div class="custom-options scroll-options" id="districtOptions"></div>
+
+                    <input type="hidden" name="District" id="selectedDistrict" />
+                </div>
+
+                <p class="register-location-note">
+                    📍 Your city and district will be used to show nearby caterers.
+                </p>
+            </div>
+
+            <button type="submit" class="auth-btn">Create Account</button>
+        </form>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="custom-error-box">
+                @ViewBag.Error
+            </div>
+        }
+
+        <p class="auth-link">
+            Already have an account?
+            <a asp-controller="Account" asp-action="Login">Login</a>
+        </p>
+
+    </div>
+</div>
+
+<script>
+    const passwordInput = document.getElementById("passwordInput");
+
+    const lengthRule = document.getElementById("rule-length");
+    const upperRule = document.getElementById("rule-upper");
+    const numberRule = document.getElementById("rule-number");
+    const specialRule = document.getElementById("rule-special");
+
+    passwordInput.addEventListener("input", function () {
+        const value = passwordInput.value;
+
+        toggleRule(lengthRule, value.length >= 8, "At least 8 characters");
+        toggleRule(upperRule, /[A-Z]/.test(value), "At least 1 uppercase letter");
+        toggleRule(numberRule, /[0-9]/.test(value), "At least 1 number");
+        toggleRule(specialRule, /[^A-Za-z0-9]/.test(value), "At least 1 special character");
+    });
+
+    function toggleRule(element, condition, text) {
+        if (condition) {
+            element.innerHTML = "✔ " + text;
+            element.classList.add("valid-rule");
+        } else {
+            element.innerHTML = "❌ " + text;
+            element.classList.remove("valid-rule");
+        }
+    }
+
+    const trigger = document.getElementById("roleTrigger");
+    const options = document.getElementById("roleOptions");
+    const hiddenInput = document.getElementById("selectedRole");
+
+    trigger.addEventListener("click", () => {
+        options.classList.toggle("show");
+        trigger.classList.toggle("open");
+    });
+
+    document.querySelectorAll(".custom-option").forEach(option => {
+        option.addEventListener("click", () => {
+            document.querySelectorAll(".custom-option").forEach(o => o.classList.remove("active"));
+
+            option.classList.add("active");
+            trigger.innerHTML = option.innerHTML;
+            hiddenInput.value = option.dataset.value;
+
+            options.classList.remove("show");
+            trigger.classList.remove("open");
+        });
+    });
+
+    document.addEventListener("click", (e) => {
+        if (!e.target.closest(".custom-select")) {
+            options.classList.remove("show");
+            trigger.classList.remove("open");
+        }
+    });
+
+    const cityTrigger = document.getElementById("cityTrigger");
+const cityOptions = document.getElementById("cityOptions");
+const selectedCity = document.getElementById("selectedCity");
+
+const districtTrigger = document.getElementById("districtTrigger");
+const districtOptions = document.getElementById("districtOptions");
+const selectedDistrict = document.getElementById("selectedDistrict");
+
+cityTrigger.addEventListener("click", () => {
+    cityOptions.classList.toggle("show");
+    cityTrigger.classList.toggle("open");
+});
+
+districtTrigger.addEventListener("click", () => {
+    districtOptions.classList.toggle("show");
+    districtTrigger.classList.toggle("open");
+});
+
+async function loadCities() {
+    const response = await fetch("/Location/GetCities");
+    const cities = await response.json();
+
+    cityOptions.innerHTML = "";
+
+    cities.forEach(city => {
+        const div = document.createElement("div");
+        div.className = "custom-option";
+        div.textContent = city.name;
+        div.dataset.value = city.name;
+        div.dataset.id = city.id;
+
+        div.addEventListener("click", async () => {
+            cityTrigger.innerHTML = city.name;
+            selectedCity.value = city.name;
+
+            cityOptions.classList.remove("show");
+            cityTrigger.classList.remove("open");
+
+            districtTrigger.innerHTML = "Select district";
+            selectedDistrict.value = "";
+
+            await loadDistricts(city.id);
+        });
+
+        cityOptions.appendChild(div);
+    });
+}
+
+async function loadDistricts(cityId) {
+    districtOptions.innerHTML = "";
+
+    const response = await fetch(`/Location/GetDistricts?cityId=${cityId}`);
+    const districts = await response.json();
+
+    districts.forEach(district => {
+        const div = document.createElement("div");
+        div.className = "custom-option";
+        div.textContent = district.name;
+        div.dataset.value = district.name;
+
+        div.addEventListener("click", () => {
+            districtTrigger.innerHTML = district.name;
+            selectedDistrict.value = district.name;
+
+            districtOptions.classList.remove("show");
+            districtTrigger.classList.remove("open");
+        });
+
+        districtOptions.appendChild(div);
+    });
+}
+
+document.addEventListener("click", (e) => {
+    if (!e.target.closest(".custom-select")) {
+        document.querySelectorAll(".custom-options").forEach(x => x.classList.remove("show"));
+        document.querySelectorAll(".custom-select-trigger").forEach(x => x.classList.remove("open"));
+    }
+});
+
+loadCities();
+</script>

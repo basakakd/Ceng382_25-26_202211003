@@ -1,0 +1,38 @@
+@{
+    ViewData["Title"] = "Verify Email";
+}
+
+<section class="auth-page">
+    <div class="auth-card register-auth-card">
+
+        <div class="auth-hero">
+            <div>
+                <span class="auth-badge">📧 Verification</span>
+                <h1>Verify Email</h1>
+                <p>Enter the code sent to your email.</p>
+            </div>
+
+            <div class="auth-mascot">🔐</div>
+        </div>
+
+        <form asp-controller="Account" asp-action="VerifyEmail" method="post" class="auth-form">
+
+            <input type="hidden" name="email" value="@ViewBag.Email" />
+
+            <div class="form-group">
+                <label>Verification Code</label>
+                <input type="text" name="code" class="form-input" placeholder="Enter 6-digit code" required />
+            </div>
+
+            @if (ViewBag.Error != null)
+            {
+                <div class="custom-error-box">@ViewBag.Error</div>
+            }
+
+            <button type="submit" class="auth-btn">
+                Verify Account
+            </button>
+        </form>
+
+    </div>
+</section>

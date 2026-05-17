@@ -1,0 +1,337 @@
+@model PixelEats.Models.MenuItem
+
+@{
+    ViewData["Title"] = "Edit Menu";
+
+    var options = ViewBag.Options as List<PixelEats.Models.MenuCustomizationOption>
+        ?? new List<PixelEats.Models.MenuCustomizationOption>();
+
+    var included = options.Where(x => x.OptionName.StartsWith("INCLUDED:")).ToList();
+    var removable = options.Where(x => x.OptionName.StartsWith("REMOVE:")).ToList();
+    var drinks = options.Where(x => x.OptionName.StartsWith("DRINK:")).ToList();
+    var extras = options.Where(x => x.OptionName.StartsWith("EXTRA:")).ToList();
+}
+
+<section class="pe-create-menu-page">
+
+    <div class="auth-food food-1">🍕</div>
+    <div class="auth-food food-2">🍔</div>
+    <div class="auth-food food-3">🥤</div>
+    <div class="auth-food food-4">🍟</div>
+    <div class="auth-food food-5">🍰</div>
+
+    <div class="pe-create-header">
+        <div>
+            <span class="px-badge">✏️ Menu Editor</span>
+            <h1>Edit Menu Package</h1>
+            <p>Update your menu details and customization options.</p>
+        </div>
+
+        <a asp-controller="Home" asp-action="CatererDashboard" class="pe-cart-back-btn">
+            ← Back to Dashboard
+        </a>
+    </div>
+
+    <div class="pe-create-layout">
+
+        <form asp-controller="Menu"
+              asp-action="Edit"
+              method="post"
+              enctype="multipart/form-data"
+              class="pe-create-card">
+
+            <input type="hidden" asp-for="Id" />
+
+            @if (ViewBag.Error != null)
+            {
+                <div class="custom-error-box">@ViewBag.Error</div>
+            }
+
+            <div class="pe-form-section">
+                <h2>Basic Menu Details</h2>
+
+                <div class="form-group">
+                    <label>Menu Name</label>
+                    <input asp-for="Name" class="form-input" />
+                </div>
+
+                <div class="form-group">
+                    <label>Base Price</label>
+                    <input asp-for="Price" class="form-input" type="number" step="0.01" />
+                </div>
+
+                <div class="form-group">
+                    <label>Menu Description</label>
+                    <textarea asp-for="Description"
+                              class="form-input textarea-input pe-big-textarea"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Current Menu Image</label>
+
+                    @if (!string.IsNullOrWhiteSpace(Model.ImagePath))
+                    {
+                        <img src="@Model.ImagePath" class="pe-edit-current-image" />
+                    }
+
+                    <label class="pe-upload-box">
+                        <input type="file"
+                               name="imageFile"
+                               accept="image/*"
+                               class="pe-hidden-upload"
+                               onchange="updateFileName(this)" />
+
+                        <div class="pe-upload-content">
+                            <div class="pe-upload-icon">🖼</div>
+
+                            <div class="pe-upload-text">
+                                <strong>Upload New Image</strong>
+                                <p id="fileNameText">Keep current image or choose new one</p>
+                            </div>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <div class="pe-form-section">
+                <h2>Included Menu Items</h2>
+                <p>Add items included in the menu. Customers will see what the package contains.</p>
+
+                <div id="includedItemsArea" class="dynamic-area">
+                    @foreach (var item in included)
+                    {
+                        <div class="pe-dynamic-row">
+                            <div class="pe-dynamic-category">INCLUDED</div>
+
+                            <input type="text"
+                                   name="optionNames"
+                                   class="form-input"
+                                   value="@item.OptionName" />
+
+                            <input type="number"
+                                   step="0.01"
+                                   name="optionPrices"
+                                   class="form-input"
+                                   value="@item.ExtraPrice" />
+
+                            <button type="button"
+                                    class="pe-remove-option-btn"
+                                    onclick="this.parentElement.remove()">
+                                ✕
+                            </button>
+                        </div>
+                    }
+                </div>
+
+                <button type="button"
+                        class="pe-dynamic-btn"
+                        onclick="addMenuOption('includedItemsArea', 'INCLUDED', 'Example: Adana Kebap', 0)">
+                    ➕ Add Included Item
+                </button>
+            </div>
+
+            <div class="pe-form-section">
+                <h2>Removable Items</h2>
+                <p>Add items that customers can remove from the menu.</p>
+
+                <div id="removableItemsArea" class="dynamic-area">
+                    @foreach (var item in removable)
+                    {
+                        <div class="pe-dynamic-row">
+                            <div class="pe-dynamic-category">REMOVE</div>
+
+                            <input type="text"
+                                   name="optionNames"
+                                   class="form-input"
+                                   value="@item.OptionName" />
+
+                            <input type="number"
+                                   step="0.01"
+                                   name="optionPrices"
+                                   class="form-input"
+                                   value="@item.ExtraPrice" />
+
+                            <button type="button"
+                                    class="pe-remove-option-btn"
+                                    onclick="this.parentElement.remove()">
+                                ✕
+                            </button>
+                        </div>
+                    }
+                </div>
+
+                <button type="button"
+                        class="pe-dynamic-btn"
+                        onclick="addMenuOption('removableItemsArea', 'REMOVE', 'Example: Tavuk Şiş', 0)">
+                    ➖ Add Removable Item
+                </button>
+            </div>
+
+            <div class="pe-form-section">
+                <h2>Drink Choices</h2>
+                <p>Add drink options with extra prices.</p>
+
+                <div id="drinkOptionsArea" class="dynamic-area">
+                    @foreach (var item in drinks)
+                    {
+                        <div class="pe-dynamic-row">
+                            <div class="pe-dynamic-category">DRINK</div>
+
+                            <input type="text"
+                                   name="optionNames"
+                                   class="form-input"
+                                   value="@item.OptionName" />
+
+                            <input type="number"
+                                   step="0.01"
+                                   name="optionPrices"
+                                   class="form-input"
+                                   value="@item.ExtraPrice" />
+
+                            <button type="button"
+                                    class="pe-remove-option-btn"
+                                    onclick="this.parentElement.remove()">
+                                ✕
+                            </button>
+                        </div>
+                    }
+                </div>
+
+                <button type="button"
+                        class="pe-dynamic-btn"
+                        onclick="addMenuOption('drinkOptionsArea', 'DRINK', 'Example: Ayran', 0)">
+                    🥤 Add Drink
+                </button>
+            </div>
+
+            <div class="pe-form-section">
+                <h2>Extra Items</h2>
+                <p>Add paid extras like extra meat, dessert or sauce.</p>
+
+                <div id="extraItemsArea" class="dynamic-area">
+                    @foreach (var item in extras)
+                    {
+                        <div class="pe-dynamic-row">
+                            <div class="pe-dynamic-category">EXTRA</div>
+
+                            <input type="text"
+                                   name="optionNames"
+                                   class="form-input"
+                                   value="@item.OptionName" />
+
+                            <input type="number"
+                                   step="0.01"
+                                   name="optionPrices"
+                                   class="form-input"
+                                   value="@item.ExtraPrice" />
+
+                            <button type="button"
+                                    class="pe-remove-option-btn"
+                                    onclick="this.parentElement.remove()">
+                                ✕
+                            </button>
+                        </div>
+                    }
+                </div>
+
+                <button type="button"
+                        class="pe-dynamic-btn"
+                        onclick="addMenuOption('extraItemsArea', 'EXTRA', 'Example: Extra Meat', 50)">
+                    ✨ Add Extra
+                </button>
+            </div>
+
+            <button type="submit" class="pe-save-menu-btn">
+                💾 Save Changes →
+            </button>
+
+        </form>
+
+        <aside class="pe-create-preview">
+            <div class="pe-preview-emoji">✏️</div>
+
+            <h2>Edit Tips</h2>
+
+            <div class="pe-tip-card">
+                <strong>Included Items</strong>
+                <p>These items are shown as part of the package.</p>
+            </div>
+
+            <div class="pe-tip-card">
+                <strong>Remove Button</strong>
+                <p>Use ✕ to remove an option from this menu.</p>
+            </div>
+
+            <div class="pe-tip-card">
+                <strong>Save Changes</strong>
+                <p>All edited options will update dynamically.</p>
+            </div>
+
+            <form asp-controller="Menu"
+                  asp-action="Delete"
+                  method="post">
+
+                <input type="hidden" name="id" value="@Model.Id" />
+
+                <button type="submit"
+                        class="pe-delete-menu-btn"
+                        onclick="return confirm('Delete this menu package?')">
+                    🗑 Delete Menu
+                </button>
+            </form>
+        </aside>
+
+    </div>
+
+</section>
+
+<script>
+    function addMenuOption(areaId, category, placeholder, defaultPrice) {
+        const area = document.getElementById(areaId);
+
+        const row = document.createElement("div");
+        row.className = "pe-dynamic-row";
+
+        row.innerHTML = `
+            <div class="pe-dynamic-category">${category}</div>
+
+            <input type="text"
+                   name="optionNames"
+                   class="form-input"
+                   placeholder="${placeholder}"
+                   oninput="updateOptionValue(this, '${category}')" />
+
+            <input type="number"
+                   step="0.01"
+                   name="optionPrices"
+                   class="form-input"
+                   placeholder="${defaultPrice}" />
+
+            <button type="button"
+                    class="pe-remove-option-btn"
+                    onclick="this.parentElement.remove()">
+                ✕
+            </button>
+        `;
+
+        area.appendChild(row);
+    }
+
+    function updateOptionValue(input, category) {
+        const rawValue = input.value.trim();
+
+        if (rawValue === "") return;
+
+        if (!rawValue.startsWith(category + ":")) {
+            input.value = category + ": " + rawValue;
+        }
+    }
+
+    function updateFileName(input) {
+        const text = document.getElementById("fileNameText");
+
+        if (input.files.length > 0) {
+            text.innerText = input.files[0].name;
+        }
+    }
+</script>

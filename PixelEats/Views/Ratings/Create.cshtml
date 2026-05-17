@@ -1,0 +1,157 @@
+@model PixelEats.Models.Rating
+
+@{
+    ViewData["Title"] = "Rate Order";
+}
+
+<section class="pe-rating-page">
+
+    <div class="pe-rating-topbar">
+        <a asp-controller="Home" asp-action="UserHome" class="pe-rating-logo">
+            <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" alt="PixelEats Logo" />
+            <div>
+                <strong>PixelEats</strong>
+                <span>Unlock your perfect meal.</span>
+            </div>
+        </a>
+
+        <a asp-controller="Orders" asp-action="Index" class="pe-rating-home-btn">
+            🛍 My Orders
+        </a>
+    </div>
+
+    <div class="pe-rating-card">
+
+        <div class="pe-rating-hero">
+            <div>
+                <span class="px-badge">⭐ Rating Time</span>
+                <h1>Rate Your Order</h1>
+                <p>
+                    Share your experience for
+                    <strong>@ViewBag.MenuItemName</strong>.
+                </p>
+            </div>
+
+            <div class="pe-rating-mascot">💬</div>
+        </div>
+
+        <form asp-controller="Ratings" asp-action="Create" method="post" class="pe-rating-form">
+
+            <input type="hidden" name="OrderId" value="@ViewBag.OrderId" />
+            <input type="hidden" name="MenuItemId" value="@ViewBag.MenuItemId" />
+            <input type="hidden" name="CatererName" value="@ViewBag.CatererName" />
+
+            <div class="pe-rating-grid">
+
+                <div class="pe-rating-box">
+                    <div class="pe-rating-box-head">
+                        <span>🍱</span>
+                        <div>
+                            <h3>Menu Rating</h3>
+                            <p>How was the food package?</p>
+                        </div>
+                    </div>
+
+                    <div class="pe-stars" data-target="MenuItemRating">
+                        <button type="button" data-value="1">★</button>
+                        <button type="button" data-value="2">★</button>
+                        <button type="button" data-value="3">★</button>
+                        <button type="button" data-value="4">★</button>
+                        <button type="button" data-value="5">★</button>
+                    </div>
+
+                    <input type="hidden" name="MenuItemRating" id="MenuItemRating" value="5" required />
+
+                    <p class="pe-rating-label" id="MenuItemRatingText">
+                        Excellent
+                    </p>
+                </div>
+
+                <div class="pe-rating-box">
+                    <div class="pe-rating-box-head">
+                        <span>👨‍🍳</span>
+                        <div>
+                            <h3>Caterer Rating</h3>
+                            <p>How was the restaurant service?</p>
+                        </div>
+                    </div>
+
+                    <div class="pe-stars" data-target="CatererRating">
+                        <button type="button" data-value="1">★</button>
+                        <button type="button" data-value="2">★</button>
+                        <button type="button" data-value="3">★</button>
+                        <button type="button" data-value="4">★</button>
+                        <button type="button" data-value="5">★</button>
+                    </div>
+
+                    <input type="hidden" name="CatererRating" id="CatererRating" value="5" required />
+
+                    <p class="pe-rating-label" id="CatererRatingText">
+                        Excellent
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="pe-rating-comment">
+                <label>💌 Your Comment</label>
+                <textarea name="Comment"
+                          rows="6"
+                          placeholder="Write your comment about the menu, taste, delivery or service..."
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="pe-rating-submit">
+                ⭐ Submit Rating
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const labels = {
+            1: "Very Bad",
+            2: "Bad",
+            3: "Average",
+            4: "Good",
+            5: "Excellent"
+        };
+
+        document.querySelectorAll(".pe-stars").forEach(group => {
+            const targetId = group.dataset.target;
+            const hiddenInput = document.getElementById(targetId);
+            const textLabel = document.getElementById(targetId + "Text");
+            const buttons = group.querySelectorAll("button");
+
+            function setRating(value) {
+                hiddenInput.value = value;
+
+                buttons.forEach(btn => {
+                    const btnValue = parseInt(btn.dataset.value);
+
+                    if (btnValue <= value) {
+                        btn.classList.add("active");
+                    } else {
+                        btn.classList.remove("active");
+                    }
+                });
+
+                if (textLabel) {
+                    textLabel.innerText = labels[value];
+                }
+            }
+
+            buttons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    setRating(parseInt(btn.dataset.value));
+                });
+            });
+
+            setRating(parseInt(hiddenInput.value || "5"));
+        });
+    });
+</script>

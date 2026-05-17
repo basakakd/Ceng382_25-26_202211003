@@ -1,0 +1,105 @@
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="auth-page">
+
+    <a asp-controller="Home" asp-action="Index" class="px-auth-logo">
+        <div class="px-auth-logo-box">
+            <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" />
+        </div>
+
+        <div>
+            <h2>PixelEats</h2>
+            <p>Flavor delivered with pixels.</p>
+        </div>
+    </a>
+
+    <div class="auth-food food-1">🍕</div>
+    <div class="auth-food food-2">🧁</div>
+    <div class="auth-food food-3">🍔</div>
+    <div class="auth-food food-4">🍟</div>
+    <div class="auth-food food-5">🍩</div>
+    <div class="auth-food food-6">🧋</div>
+    <div class="auth-food food-7">🌮</div>
+    <div class="auth-food food-8">🍰</div>
+    <div class="auth-food food-9">🥤</div>
+    <div class="auth-food food-10">🍪</div>
+
+    <div class="auth-card">
+
+        <div class="auth-hero">
+            <div>
+                <span class="auth-badge">🔐 Welcome Back</span>
+                <h1>Login</h1>
+                <p>Continue your food journey with PixelEats.</p>
+            </div>
+
+            <div class="auth-mascot">🍔</div>
+        </div>
+
+        <p class="auth-mini-note">
+            Access your account and explore delicious menus ✨
+        </p>
+
+        <form asp-controller="Account" asp-action="Login" method="post" class="auth-form">
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email"
+                       name="email"
+                       class="form-input"
+                       placeholder="Email address"
+                       required />
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password"
+                       name="password"
+                       class="form-input"
+                       placeholder="Password"
+                       required />
+            </div>
+
+            <div class="forgot-link">
+                <a asp-controller="Account" asp-action="ForgotPassword">
+                    Forgot password?
+                </a>
+            </div>
+
+            <button type="submit" class="auth-btn">
+                Login
+            </button>
+
+        </form>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="custom-error-box">
+                @ViewBag.Error
+            </div>
+        }
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="custom-success-box">
+                @TempData["Success"]
+            </div>
+        }
+
+        @if (TempData["Error"] != null)
+        {
+            <div class="custom-error-box">
+                @TempData["Error"]
+            </div>
+        }
+
+        <p class="auth-link">
+            Don’t have an account?
+            <a asp-controller="Account" asp-action="Register">Create one</a>
+        </p>
+
+    </div>
+
+</div>

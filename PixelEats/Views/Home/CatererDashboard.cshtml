@@ -1,0 +1,125 @@
+@model List<PixelEats.Models.MenuItem>
+
+@{
+    ViewData["Title"] = "Caterer Dashboard";
+}
+
+<section class="pe-caterer-page">
+
+    <div class="pe-caterer-navbar">
+        <a asp-controller="Home" asp-action="CatererDashboard" class="pe-user-brand">
+            <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" />
+            <div>
+                <h2>PixelEats</h2>
+                <p>Caterer Kitchen Panel</p>
+            </div>
+        </a>
+
+        <div class="pe-caterer-navlinks">
+            <a class="active" asp-controller="Home" asp-action="CatererDashboard">🏠 Dashboard</a>
+            <a asp-controller="Menu" asp-action="Create">➕ Add Menu</a>
+            <a asp-controller="Account" asp-action="Logout">🚪 Logout</a>
+        </div>
+
+        <div class="pe-caterer-income">
+            <span>Total Revenue</span>
+            <strong>₺@ViewBag.TotalRevenue</strong>
+        </div>
+    </div>
+
+    <div class="pe-caterer-hero">
+        <div>
+            <span class="px-badge">👨‍🍳 Caterer Area</span>
+            <h1>Manage your food menu</h1>
+            <p>Add menus, track statistics, and grow your PixelEats kitchen.</p>
+
+            <a asp-controller="Menu" asp-action="Create" class="pe-primary-btn">
+                ➕ Add New Menu
+            </a>
+        </div>
+
+        <div class="pe-caterer-emoji">🍱</div>
+    </div>
+
+    <div class="pe-caterer-stats">
+        <div>
+            <span>Total Menus</span>
+            <strong>@ViewBag.TotalProducts</strong>
+        </div>
+
+        <div>
+            <span>Sold Items</span>
+            <strong>@ViewBag.TotalSoldItems</strong>
+        </div>
+
+        <div>
+            <span>Revenue</span>
+            <strong>₺@ViewBag.TotalRevenue</strong>
+        </div>
+
+        <div>
+            <span>Rating</span>
+            <strong>⭐ @String.Format("{0:0.0}", ViewBag.AverageRating)</strong>
+        </div>
+    </div>
+
+    <section class="pe-content-card">
+        <div class="pe-section-head">
+            <div>
+                <h2>Your Menu Packages</h2>
+                <p>These are the menus you added to PixelEats.</p>
+            </div>
+
+            <a asp-controller="Menu" asp-action="Create" class="pe-small-link">
+                Add Menu →
+            </a>
+        </div>
+
+        @if (Model == null || Model.Count == 0)
+        {
+            <div class="pe-empty-state">
+                <div>🍽</div>
+                <h3>No menu packages yet</h3>
+                <p>Create your first menu package and start serving delicious meals.</p>
+
+                <a asp-controller="Menu" asp-action="Create" class="pe-primary-btn">
+                    Create Menu →
+                </a>
+            </div>
+        }
+        else
+        {
+            <div class="pe-meal-grid">
+                @foreach (var item in Model)
+                {
+                    <div class="pe-meal-card pe-editable-meal-card">
+
+                        <a asp-controller="Menu"
+                        asp-action="Edit"
+                        asp-route-id="@item.Id"
+                        class="pe-floating-edit-btn">
+                            ✏️ Edit
+                        </a>
+                        @if (!string.IsNullOrWhiteSpace(item.ImagePath))
+                        {
+                            <img src="@item.ImagePath" alt="@item.Name" />
+                        }
+                        else
+                        {
+                            <div class="pe-meal-emoji">🍱</div>
+                        }
+
+                        <h3>@item.Name</h3>
+                        <p class="pe-desc">@item.Description</p>
+
+                        <div class="pe-price-row">
+                            <span>👨‍🍳 @item.CatererName</span>
+                            <strong>₺@item.Price</strong>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+    </section>
+
+</section>

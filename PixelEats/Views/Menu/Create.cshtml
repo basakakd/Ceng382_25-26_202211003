@@ -1,0 +1,222 @@
+@model PixelEats.Models.MenuItem
+
+@{
+    ViewData["Title"] = "Create Menu";
+}
+
+<section class="pe-create-menu-page">
+
+    <div class="auth-food food-1">🍕</div>
+    <div class="auth-food food-2">🍔</div>
+    <div class="auth-food food-3">🥤</div>
+    <div class="auth-food food-4">🍟</div>
+    <div class="auth-food food-5">🍰</div>
+
+    <div class="pe-create-header">
+        <div>
+            <span class="px-badge">🍱 Menu Builder</span>
+            <h1>Create Menu Package</h1>
+            <p>Create a full menu and let customers customize it.</p>
+        </div>
+
+        <a asp-controller="Home" asp-action="CatererDashboard" class="pe-cart-back-btn">
+            ← Back to Dashboard
+        </a>
+    </div>
+
+    <div class="pe-create-layout">
+
+        <form asp-controller="Menu"
+              asp-action="Create"
+              method="post"
+              enctype="multipart/form-data"
+              class="pe-create-card">
+
+            @if (ViewBag.Error != null)
+            {
+                <div class="custom-error-box">@ViewBag.Error</div>
+            }
+
+            <div class="pe-form-section">
+                <h2>Basic Menu Details</h2>
+
+                <div class="form-group">
+                    <label>Menu Name</label>
+                    <input asp-for="Name" class="form-input" placeholder="Example: Kebap Menu" />
+                </div>
+
+                <div class="form-group">
+                    <label>Base Price</label>
+                    <input asp-for="Price" class="form-input" type="number" step="0.01" placeholder="Example: 249.90" />
+                </div>
+
+                <div class="form-group">
+                    <label>Menu Description</label>
+                    <textarea asp-for="Description"
+                              class="form-input textarea-input pe-big-textarea"
+                              placeholder="Example: A rich kebap menu with rice, salad and drink options."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Menu Image</label>
+
+                    <label class="pe-upload-box">
+                        <input type="file"
+                               name="imageFile"
+                               accept="image/*"
+                               class="pe-hidden-upload"
+                               onchange="updateFileName(this)" />
+
+                        <div class="pe-upload-content">
+                            <div class="pe-upload-icon">🖼</div>
+
+                            <div class="pe-upload-text">
+                                <strong>Upload Menu Image</strong>
+                                <p id="fileNameText">PNG, JPG or WEBP</p>
+                            </div>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <div class="pe-form-section">
+                <h2>Included Menu Items</h2>
+                <p>Add items included in the menu. Customers will see what the package contains.</p>
+
+                <div id="includedItemsArea" class="dynamic-area"></div>
+
+                <button type="button"
+                        class="pe-dynamic-btn"
+                        onclick="addMenuOption('includedItemsArea', 'INCLUDED', 'Example: Adana Kebap', 0)">
+                    ➕ Add Included Item
+                </button>
+            </div>
+
+            <div class="pe-form-section">
+                <h2>Removable Items</h2>
+                <p>Add items that customers can remove from the menu. Example: remove Tavuk Şiş.</p>
+
+                <div id="removableItemsArea" class="dynamic-area"></div>
+
+                <button type="button"
+                        class="pe-dynamic-btn"
+                        onclick="addMenuOption('removableItemsArea', 'REMOVE', 'Example: Tavuk Şiş', 0)">
+                    ➖ Add Removable Item
+                </button>
+            </div>
+
+            <div class="pe-form-section">
+                <h2>Drink Choices</h2>
+                <p>Add drink options with extra prices.</p>
+
+                <div id="drinkOptionsArea" class="dynamic-area"></div>
+
+                <button type="button"
+                        class="pe-dynamic-btn"
+                        onclick="addMenuOption('drinkOptionsArea', 'DRINK', 'Example: Ayran', 0)">
+                    🥤 Add Drink
+                </button>
+            </div>
+
+            <div class="pe-form-section">
+                <h2>Extra Items</h2>
+                <p>Add paid extras like extra meat, dessert or sauce.</p>
+
+                <div id="extraItemsArea" class="dynamic-area"></div>
+
+                <button type="button"
+                        class="pe-dynamic-btn"
+                        onclick="addMenuOption('extraItemsArea', 'EXTRA', 'Example: Extra Meat', 50)">
+                    ✨ Add Extra
+                </button>
+            </div>
+
+            <button type="submit" class="pe-save-menu-btn">
+                Save Menu Package →
+            </button>
+
+        </form>
+
+        <aside class="pe-create-preview">
+            <div class="pe-preview-emoji">🍱</div>
+
+            <h2>Menu Builder Tips</h2>
+
+            <div class="pe-tip-card">
+                <strong>Included Items</strong>
+                <p>Use this for items already inside the menu package.</p>
+            </div>
+
+            <div class="pe-tip-card">
+                <strong>Removable Items</strong>
+                <p>Customers can remove items like Tavuk Şiş from a Kebap Menu.</p>
+            </div>
+
+            <div class="pe-tip-card">
+                <strong>Drink / Extra</strong>
+                <p>Add options with prices. Empty price becomes ₺0.</p>
+            </div>
+        </aside>
+
+    </div>
+
+</section>
+
+<script>
+    function addMenuOption(areaId, category, placeholder, defaultPrice) {
+        const area = document.getElementById(areaId);
+
+        const row = document.createElement("div");
+        row.className = "pe-dynamic-row";
+
+        row.innerHTML = `
+            <div class="pe-dynamic-category">${category}</div>
+
+            <input type="text"
+                   name="optionNames"
+                   class="form-input"
+                   placeholder="${placeholder}"
+                   oninput="updateOptionValue(this, '${category}')" />
+
+            <input type="number"
+                   step="0.01"
+                   name="optionPrices"
+                   class="form-input"
+                   placeholder="${defaultPrice}" />
+
+            <button type="button"
+                    class="pe-remove-option-btn"
+                    onclick="this.parentElement.remove()">
+                ✕
+            </button>
+        `;
+
+        area.appendChild(row);
+    }
+
+    function updateOptionValue(input, category) {
+        const rawValue = input.value.trim();
+
+        if (rawValue === "") {
+            return;
+        }
+
+        if (!rawValue.startsWith(category + ":")) {
+            input.value = category + ": " + rawValue;
+        }
+    }
+
+    function updateFileName(input) {
+        const text = document.getElementById("fileNameText");
+
+        if (input.files.length > 0) {
+            text.innerText = input.files[0].name;
+        }
+    }
+
+    addMenuOption("includedItemsArea", "INCLUDED", "Example: Adana Kebap", 0);
+    addMenuOption("includedItemsArea", "INCLUDED", "Example: Pilav", 0);
+    addMenuOption("removableItemsArea", "REMOVE", "Example: Tavuk Şiş", 0);
+    addMenuOption("drinkOptionsArea", "DRINK", "Example: Ayran", 0);
+    addMenuOption("extraItemsArea", "EXTRA", "Example: Extra Meat", 50);
+</script>

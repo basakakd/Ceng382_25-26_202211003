@@ -1,0 +1,151 @@
+@model List<PixelEats.Models.CartItem>
+
+@{
+    ViewData["Title"] = "Cart";
+    var total = Model.Sum(x => x.LineTotal);
+    var delivery = 40;
+    var grandTotal = total + delivery;
+}
+
+<section class="pe-cart-page">
+
+    <div class="pe-cart-header">
+        <div>
+            <span class="px-badge">🛒 Shopping Cart</span>
+            <h1>Your Cart</h1>
+            <p>Review your menus, update quantities and continue to payment.</p>
+        </div>
+
+        <a asp-controller="Home" asp-action="UserHome" class="pe-cart-back-btn">
+            ← Continue Shopping
+        </a>
+    </div>
+
+    @if (Model.Count == 0)
+    {
+        <div class="pe-cart-empty">
+            <div class="pe-cart-empty-icon">🍔</div>
+            <h2>Your cart is empty</h2>
+            <p>Add delicious menu packages to start your order.</p>
+
+            <a asp-controller="Home" asp-action="UserHome" class="pe-primary-btn">
+                Explore Menus →
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="pe-cart-layout">
+
+            <div class="pe-cart-items">
+                @foreach (var item in Model)
+                {
+                    <div class="pe-cart-card">
+
+                        <div class="pe-cart-food-icon">🍱</div>
+
+                        <div class="pe-cart-info">
+                            <h3>@item.Name</h3>
+                            <p>@item.Customization</p>
+
+                            <span class="pe-cart-unit">
+                                Unit: ₺@(item.Price + item.CustomizationPrice)
+                            </span>
+
+                            <span class="pe-cart-price">
+                                ₺@item.LineTotal
+                            </span>
+                        </div>
+
+                        <div class="pe-cart-actions">
+
+                            <form asp-controller="Cart"
+                                  asp-action="UpdateQuantity"
+                                  method="post"
+                                  class="pe-quantity-form">
+
+                                <input type="hidden" name="menuItemId" value="@item.MenuItemId" />
+                                <input type="hidden" name="customization" value="@item.Customization" />
+
+                                <div class="pe-qty-box">
+                                    <button type="button" onclick="changeQty(this, -1)">−</button>
+
+                                    <input type="number"
+                                           name="quantity"
+                                           value="@item.Quantity"
+                                           min="1" />
+
+                                    <button type="button" onclick="changeQty(this, 1)">+</button>
+                                </div>
+
+                                <button type="submit" class="pe-update-btn">
+                                    Update
+                                </button>
+                            </form>
+
+                            <form asp-controller="Cart"
+                                  asp-action="RemoveItem"
+                                  method="post">
+
+                                <input type="hidden" name="menuItemId" value="@item.MenuItemId" />
+                                <input type="hidden" name="customization" value="@item.Customization" />
+
+                                <button class="pe-remove-btn" type="submit">
+                                    🗑 Remove
+                                </button>
+                            </form>
+
+                        </div>
+
+                    </div>
+                }
+            </div>
+
+            <aside class="pe-cart-summary">
+                <h2>Order Summary</h2>
+
+                <div class="pe-summary-row">
+                    <span>Menu Packages</span>
+                    <strong>@Model.Sum(x => x.Quantity)</strong>
+                </div>
+
+                <div class="pe-summary-row">
+                    <span>Subtotal</span>
+                    <strong>₺@total</strong>
+                </div>
+
+                <div class="pe-summary-row">
+                    <span>Delivery</span>
+                    <strong>₺@delivery</strong>
+                </div>
+
+                <div class="pe-summary-row total">
+                    <span>Total</span>
+                    <strong>₺@grandTotal</strong>
+                </div>
+
+                <a asp-controller="Cart" asp-action="Payment" class="pe-checkout-btn">
+                    Proceed to Payment →
+                </a>
+            </aside>
+
+        </div>
+    }
+
+</section>
+
+<script>
+    function changeQty(button, amount) {
+        const box = button.closest(".pe-qty-box");
+        const input = box.querySelector("input");
+
+        let value = parseInt(input.value || "1");
+        value += amount;
+
+        if (value < 1) {
+            value = 1;
+        }
+
+        input.value = value;
+    }
+</script>

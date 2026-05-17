@@ -1,0 +1,116 @@
+@model PixelEats.Models.User
+
+@{
+    ViewData["Title"] = "Caterer Details";
+
+    var menus = ViewBag.Menus as List<PixelEats.Models.MenuItem>
+        ?? new List<PixelEats.Models.MenuItem>();
+
+    var ratings = ViewBag.Ratings as List<PixelEats.Models.Rating>
+        ?? new List<PixelEats.Models.Rating>();
+}
+
+<section class="pe-detail-page">
+
+    <a asp-controller="Home" asp-action="UserHome" class="pe-cart-back-btn">
+        ← Back to Home
+    </a>
+
+    <div class="pe-detail-card">
+        <div class="pe-detail-emoji">🏪</div>
+
+        <div class="pe-detail-content">
+            <span class="px-badge">🍽 Caterer Restaurant</span>
+            <h1>@Model.Name</h1>
+
+            <p class="pe-detail-caterer">📍 @Model.District, @Model.City</p>
+            <p class="pe-detail-desc">Explore this restaurant’s menus and customer reviews.</p>
+
+            <div class="pe-detail-price">
+                ⭐ @(ratings.Count > 0 ? ratings.Average(x => x.CatererRating).ToString("0.0") : "0.0")
+            </div>
+        </div>
+    </div>
+
+    <section class="pe-content-card">
+        <div class="pe-section-head">
+            <div>
+                <h2>Menus by @Model.Name</h2>
+                <p>All menu packages from this restaurant.</p>
+            </div>
+        </div>
+
+        @if (menus.Count == 0)
+        {
+            <div class="pe-empty-state">
+                <div>🍽</div>
+                <h3>No menus yet</h3>
+                <p>This caterer has not added any menu packages.</p>
+            </div>
+        }
+        else
+        {
+            <div class="pe-meal-grid">
+                @foreach (var item in menus)
+                {
+                    <a asp-controller="Home"
+                       asp-action="MenuDetails"
+                       asp-route-id="@item.Id"
+                       class="pe-meal-card-link">
+
+                        <div class="pe-meal-card">
+                            @if (!string.IsNullOrWhiteSpace(item.ImagePath))
+                            {
+                                <img src="@item.ImagePath" alt="@item.Name" />
+                            }
+                            else
+                            {
+                                <div class="pe-meal-emoji">🍱</div>
+                            }
+
+                            <h3>@item.Name</h3>
+                            <p class="pe-desc">@item.Description</p>
+
+                            <div class="pe-card-footer-clean">
+                                <span>🍱 Menu</span>
+                                <strong class="pe-price-only">₺@item.Price</strong>
+                            </div>
+                        </div>
+                    </a>
+                }
+            </div>
+        }
+    </section>
+
+    <section class="pe-content-card">
+        <div class="pe-section-head">
+            <div>
+                <h2>Customer Reviews</h2>
+                <p>Reviews and ratings for this restaurant.</p>
+            </div>
+        </div>
+
+        @if (ratings.Count == 0)
+        {
+            <div class="pe-empty-state">
+                <div>⭐</div>
+                <h3>No reviews yet</h3>
+                <p>There are no reviews for this caterer yet.</p>
+            </div>
+        }
+        else
+        {
+            <div class="pe-review-list">
+                @foreach (var rating in ratings)
+                {
+                    <div class="pe-review-card">
+                        <strong>⭐ @rating.CatererRating / 5</strong>
+                        <p>@rating.Comment</p>
+                        <span>@rating.UserEmail</span>
+                    </div>
+                }
+            </div>
+        }
+    </section>
+
+</section>

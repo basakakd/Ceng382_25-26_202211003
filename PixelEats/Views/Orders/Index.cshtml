@@ -1,0 +1,84 @@
+@model List<PixelEats.Models.Order>
+
+@{
+    ViewData["Title"] = "My Orders";
+}
+
+<section class="pe-orders-page">
+
+    <div class="pe-orders-header">
+        <a asp-controller="Home" asp-action="UserHome" class="pe-back-btn">
+            ← Back to Home
+        </a>
+
+        <div>
+            <span class="px-badge">🛍 Order History</span>
+            <h1>My Orders</h1>
+            <p>View your completed PixelEats orders and rate your favorite meals.</p>
+        </div>
+
+        <div class="pe-orders-emoji">🍔</div>
+    </div>
+
+    @if (Model == null || Model.Count == 0)
+    {
+        <div class="pe-orders-empty">
+            <div>🧾</div>
+            <h2>No orders yet</h2>
+            <p>Complete your first order to see it here.</p>
+
+            <a asp-controller="Home" asp-action="UserHome" class="pe-primary-btn">
+                Explore Meals →
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="pe-orders-list">
+            @foreach (var order in Model)
+            {
+                <div class="pe-order-card">
+
+                    <div class="pe-order-top">
+                        <div>
+                            <h3>Order #@order.Id</h3>
+                            <p>@order.CreatedAt.ToString("dd.MM.yyyy HH:mm")</p>
+                        </div>
+
+                        <span class="pe-order-status">@order.Status</span>
+                    </div>
+
+                    <div class="pe-order-items">
+                        @foreach (var item in order.OrderItems)
+                        {
+                            <div class="pe-order-item">
+                                <div>
+                                    <strong>@item.MenuItemName</strong>
+                                    <p>@item.Quantity x @item.Customization</p>
+                                </div>
+
+                                <div class="pe-order-price">
+                                    <span>₺@item.LineTotal</span>
+
+                                    <a asp-controller="Ratings"
+                                       asp-action="Create"
+                                       asp-route-orderId="@order.Id"
+                                       asp-route-menuItemId="@item.MenuItemId">
+                                        ⭐ Rate
+                                    </a>
+                                </div>
+                            </div>
+                        }
+                    </div>
+
+                    <div class="pe-order-total">
+                        <span>Total</span>
+                        <strong>₺@order.TotalPrice</strong>
+                    </div>
+
+                </div>
+            }
+        </div>
+    }
+
+</section>

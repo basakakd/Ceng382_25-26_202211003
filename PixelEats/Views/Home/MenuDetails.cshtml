@@ -1,0 +1,294 @@
+@model PixelEats.Models.MenuItem
+
+@{
+    ViewData["Title"] = "Menu Details";
+
+    var options = ViewBag.Options as List<PixelEats.Models.MenuCustomizationOption>
+        ?? new List<PixelEats.Models.MenuCustomizationOption>();
+
+    var included = options.Where(x => x.OptionName.StartsWith("INCLUDED:")).ToList();
+    var removable = options.Where(x => x.OptionName.StartsWith("REMOVE:")).ToList();
+    var drinks = options.Where(x => x.OptionName.StartsWith("DRINK:")).ToList();
+    var extras = options.Where(x => x.OptionName.StartsWith("EXTRA:")).ToList();
+}
+
+<section class="pe-detail-page">
+
+    <div class="pe-detail-topbar">
+
+        <a asp-controller="Home"
+           asp-action="UserHome"
+           class="pe-detail-logo">
+
+            <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" alt="PixelEats Logo" />
+
+            <div>
+                <strong>PixelEats</strong>
+                <span>Unlock your perfect meal.</span>
+            </div>
+        </a>
+
+        <a asp-controller="Home"
+           asp-action="UserHome"
+           class="pe-detail-home-btn">
+            🏠 Home
+        </a>
+
+    </div>
+
+    <div class="pe-detail-card">
+
+        <div class="pe-detail-left">
+
+            <a asp-controller="Home"
+               asp-action="UserHome"
+               class="pe-cart-back-btn pe-detail-back">
+                ← Back to Menus
+            </a>
+
+            <div class="pe-detail-image">
+                @if (!string.IsNullOrWhiteSpace(Model.ImagePath))
+                {
+                    <img src="@Model.ImagePath" alt="@Model.Name" />
+                }
+                else
+                {
+                    <div class="pe-detail-emoji">🍱</div>
+                }
+            </div>
+
+            <div class="pe-detail-features">
+
+                <div class="pe-feature-card">
+                    <span>🍽</span>
+                    <strong>Fresh & Delicious</strong>
+                    <p>Prepared with fresh ingredients</p>
+                </div>
+
+                <div class="pe-feature-card">
+                    <span>👨‍👩‍👧‍👦</span>
+                    <strong>Perfect for Groups</strong>
+                    <p>Ideal for family dinners</p>
+                </div>
+
+                <div class="pe-feature-card">
+                    <span>🥤</span>
+                    <strong>Drink Options</strong>
+                    <p>Includes beverage choices</p>
+                </div>
+
+                <div class="pe-feature-card">
+                    <span>🛡</span>
+                    <strong>Quality Service</strong>
+                    <p>Trusted PixelEats caterers</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="pe-detail-content">
+
+            <div class="pe-detail-title-row">
+                <span class="px-badge">🍱 Menu Package</span>
+                <button type="button" class="pe-detail-heart">♡</button>
+            </div>
+
+            <h1>@Model.Name</h1>
+
+            <p class="pe-detail-caterer">👨‍🍳 @Model.CatererName</p>
+
+            <p class="pe-detail-desc">@Model.Description</p>
+
+            <div class="pe-detail-price-box">
+                <span>Menu Price</span>
+                <strong id="liveMenuPrice" data-base-price="@Model.Price">
+                    ₺@Model.Price
+                </strong>
+            </div>
+
+            <form asp-controller="Cart" asp-action="AddToCart" method="post" class="pe-detail-form">
+
+                <input type="hidden" name="menuItemId" value="@Model.Id" />
+
+                @if (included.Count > 0)
+                {
+                    <div class="pe-detail-section pe-included-section">
+                        <div class="pe-option-head">
+                            <div class="pe-option-icon">🎁</div>
+                            <div>
+                                <h3>Included Items</h3>
+                                <p>These items are already inside this menu package.</p>
+                            </div>
+                        </div>
+
+                        <div class="pe-chip-list">
+                            @foreach (var item in included)
+                            {
+                                <span>@item.OptionName.Replace("INCLUDED:", "").Trim()</span>
+                            }
+                        </div>
+                    </div>
+                }
+
+                @if (removable.Count > 0)
+                {
+                    <div class="pe-detail-section">
+                        <div class="pe-option-head">
+                            <div class="pe-option-icon">🗑</div>
+                            <div>
+                                <h3>Remove Items</h3>
+                                <p>Select anything you want to remove from the menu.</p>
+                            </div>
+                        </div>
+
+                        <div class="pe-option-grid">
+                            @foreach (var item in removable)
+                            {
+                                <label class="pe-check-option">
+                                    <input type="checkbox" name="removeOptionIds" value="@item.Id" />
+                                    <span>@item.OptionName.Replace("REMOVE:", "").Trim()</span>
+                                </label>
+                            }
+                        </div>
+                    </div>
+                }
+
+                @if (drinks.Count > 0)
+                {
+                    <div class="pe-detail-section">
+                        <div class="pe-option-head">
+                            <div class="pe-option-icon">🥤</div>
+                            <div>
+                                <h3>Choose Drink</h3>
+                                <p>Pick one drink option for your menu.</p>
+                            </div>
+                        </div>
+
+                        <div class="pe-option-grid">
+                            <label class="pe-check-option">
+                                <input type="radio"
+                                    name="drinkOptionId"
+                                    value="0"
+                                    data-price="0"
+                                    checked />
+                                <span>Standard / No change</span>
+                            </label>
+
+                            @foreach (var item in drinks)
+                            {
+                                <label class="pe-check-option">
+                                    <input type="radio"
+                                        name="drinkOptionId"
+                                        value="@item.Id"
+                                        data-price="@item.ExtraPrice" /> 
+                                   <span>
+                                        @item.OptionName.Replace("DRINK:", "").Trim()
+                                        <b>+₺@item.ExtraPrice</b>
+                                    </span>
+                                </label>
+                            }
+                        </div>
+                    </div>
+                }
+
+                @if (extras.Count > 0)
+                {
+                    <div class="pe-detail-section">
+                        <div class="pe-option-head">
+                            <div class="pe-option-icon">➕</div>
+                            <div>
+                                <h3>Extras</h3>
+                                <p>Add extra items to make the menu richer.</p>
+                            </div>
+                        </div>
+
+                        <div class="pe-option-grid">
+                            @foreach (var item in extras)
+                            {
+                                <label class="pe-check-option">
+                                    <input type="checkbox"
+                                        name="extraOptionIds"
+                                        value="@item.Id"
+                                        data-price="@item.ExtraPrice" />    
+                                    <span>
+                                        @item.OptionName.Replace("EXTRA:", "").Trim()
+                                        <b>+₺@item.ExtraPrice</b>
+                                    </span>
+                                </label>
+                            }
+                        </div>
+                    </div>
+                }
+
+                <button type="submit" class="pe-add-btn pe-detail-add-btn">
+                    <span>
+                        🛒 Add Customized Menu to Cart
+                    </span>
+
+                    <strong id="liveButtonPrice">
+                        ₺@Model.Price
+                    </strong>
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        const priceBox = document.getElementById("liveMenuPrice");
+        const buttonPrice = document.getElementById("liveButtonPrice");
+
+        if (!priceBox) return;
+
+        const basePrice = parseFloat(
+            priceBox.dataset.basePrice.replace(",", ".")
+        );
+
+        const inputs = document.querySelectorAll(
+            'input[name="drinkOptionId"], input[name="extraOptionIds"]'
+        );
+
+        function updatePrice() {
+
+            let total = basePrice;
+
+            inputs.forEach(input => {
+
+                if (input.checked) {
+
+                    const extraPrice = parseFloat(
+                        (input.dataset.price || "0").replace(",", ".")
+                    );
+
+                    total += extraPrice;
+                }
+            });
+
+            const formattedPrice =
+                "₺" +
+                total.toLocaleString("tr-TR", {
+                    minimumFractionDigits: 1,
+                    maximumFractionDigits: 2
+                });
+
+            priceBox.innerText = formattedPrice;
+
+            if (buttonPrice) {
+                buttonPrice.innerText = formattedPrice;
+            }
+        }
+
+        inputs.forEach(input => {
+            input.addEventListener("change", updatePrice);
+        });
+
+        updatePrice();
+    });
+</script>

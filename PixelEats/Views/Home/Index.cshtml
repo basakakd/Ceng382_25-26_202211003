@@ -1,0 +1,203 @@
+﻿@{
+    ViewData["Title"] = "PixelEats";
+}
+
+<section class="px-page">
+
+    <div class="px-bg-orb orb-1"></div>
+    <div class="px-bg-orb orb-2"></div>
+    <div class="px-bg-orb orb-3"></div>
+
+    <nav class="px-navbar">
+        <a asp-controller="Home" asp-action="Index" class="px-brand">
+            <div class="px-logo">
+                <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" />
+            </div>
+
+            <div>
+                <h2>PixelEats</h2>
+                <p>Flavor delivered with pixels.</p>
+            </div>
+        </a>
+
+        <div class="px-menu">
+            <a href="#" class="active">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#how">How It Works</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="px-actions">
+            <a asp-controller="Account" asp-action="Login" class="px-login">Login</a>
+            <a asp-controller="Account" asp-action="Register" class="px-signup">Sign Up</a>
+        </div>
+    </nav>
+
+    <main class="px-container">
+
+        <section class="px-hero">
+
+            <div class="px-hero-text">
+                <span class="px-badge">Fresh • Fast • Local</span>
+
+                <h1>
+                    <span>PixelEats</span><br />
+                    brings flavor<br />
+                    to your door!
+                </h1>
+
+                <p>
+                    Discover local caterers, explore fresh menus, customize your meal,
+                    and enjoy a smooth ordering experience.
+                </p>
+
+                <div class="px-buttons">
+                    <a asp-controller="Account" asp-action="Register" class="px-primary">Sign Up</a>
+                    <a asp-controller="Account" asp-action="Login" class="px-secondary">Login</a>
+                </div>
+
+                <div class="px-mini-features">
+                    <div>🛵 Fast Delivery</div>
+                    <div>🔒 Secure Payment</div>
+                    <div>⭐ Easy Ordering</div>
+                </div>
+            </div>
+
+            <div class="px-hero-img">
+                <span class="sparkle s1"></span>
+                <span class="sparkle s2"></span>
+                <span class="sparkle s3"></span>
+                <span class="sparkle s4"></span>
+                <span class="sparkle s5"></span>
+                <span class="sparkle s6"></span>
+                <span class="sparkle s7"></span>
+                <span class="sparkle s8"></span>
+
+                <img src="/images/pixel-hero.png" alt="PixelEats Delivery Illustration" />
+            </div>
+
+        </section>
+
+        <section class="px-section px-about-section" id="about">
+            <div class="px-about-image">
+                <img src="https://api.iconify.design/fluent-emoji-flat/convenience-store.svg" />
+            </div>
+
+            <div class="px-section-title">
+                <span class="px-badge">About Us</span>
+                <h2>What is PixelEats?</h2>
+                <p>
+                    PixelEats is a colorful catering ordering platform that helps customers
+                    discover local caterers and order meals in a simple, fast, and reliable way.
+                </p>
+            </div>
+
+            <div class="px-about-grid">
+                <div class="px-about-card">
+                    <img src="https://api.iconify.design/fluent-emoji-flat/round-pushpin.svg" />
+                    <h3>Local Caterers</h3>
+                    <p>Find the best caterers in your city and explore their menus.</p>
+                </div>
+
+                <div class="px-about-card">
+                    <img src="https://api.iconify.design/fluent-emoji-flat/shopping-cart.svg" />
+                    <h3>Easy Ordering</h3>
+                    <p>Add meals to your cart and place your order in just a few clicks.</p>
+                </div>
+
+                <div class="px-about-card">
+                    <img src="https://api.iconify.design/fluent-emoji-flat/credit-card.svg" />
+                    <h3>Secure Payment</h3>
+                    <p>Simulated payment system with a clean and simple process.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-section px-how-section" id="how">
+            <div class="px-section-title">
+                <span class="px-badge">Simple Process</span>
+                <h2>How It Works?</h2>
+                <p>A short and clear process to get your favorite meals delivered to your door.</p>
+            </div>
+
+            <div class="px-step-grid">
+                <div class="px-step-card">
+                    <b>1</b>
+                    <img src="https://api.iconify.design/fluent-emoji-flat/bust-in-silhouette.svg" />
+                    <h3>Create Account</h3>
+                    <p>Sign up and enter your city and district.</p>
+                </div>
+
+                <div class="px-step-card">
+                    <b>2</b>
+                    <img src="https://api.iconify.design/fluent-emoji-flat/convenience-store.svg" />
+                    <h3>Choose Caterer</h3>
+                    <p>Browse caterers and select your favorite menu.</p>
+                </div>
+
+                <div class="px-step-card">
+                    <b>3</b>
+                    <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" />
+                    <h3>Place Order</h3>
+                    <p>Add meals to your cart and confirm your order.</p>
+                </div>
+
+                <div class="px-step-card">
+                    <b>4</b>
+                    <img src="https://api.iconify.design/fluent-emoji-flat/house.svg" />
+                    <h3>Delivered</h3>
+                    <p>Your order arrives at your door.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-contact" id="contact">
+
+            <div class="px-contact-left">
+                <span class="px-badge">Contact</span>
+
+                <h2>Let's Talk With PixelEats ✨</h2>
+
+                <p>
+                    Have questions, feedback, or partnership ideas?
+                    Reach out to us anytime and our team will help you quickly.
+                </p>
+
+                <div class="px-contact-info">
+
+                    <div class="px-contact-item">
+                        <div class="px-contact-icon">📧</div>
+                        <div>
+                            <strong>Email</strong>
+                            <p>pixeleats.project@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="px-contact-item">
+                        <div class="px-contact-icon">📍</div>
+                        <div>
+                            <strong>Location</strong>
+                            <p>Ankara, Türkiye</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="px-contact-right">
+                <div class="px-contact-box">
+                    <h3>Send a Message 💌</h3>
+
+                    <input type="text" id="userName" placeholder="Your Name" />
+                    <input type="email" id="userEmail" placeholder="Your Email" />
+                    <textarea id="userMessage" placeholder="Write your message..."></textarea>
+
+                    <button type="button" onclick="showMessage()">Send Message</button>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+</section>

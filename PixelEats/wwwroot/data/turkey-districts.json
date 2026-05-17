@@ -1,0 +1,6326 @@
+[
+  {
+    "id": 1,
+    "name": "ADANA",
+    "districts": [
+      {
+        "id": 1,
+        "name": "ALADAĞ",
+        "latitude": 37.5452473,
+        "longitude": 35.3944418
+      },
+      {
+        "id": 2,
+        "name": "CEYHAN",
+        "latitude": 37.0288825,
+        "longitude": 35.8124428
+      },
+      {
+        "id": 3,
+        "name": "ÇUKUROVA",
+        "latitude": 37.0468862,
+        "longitude": 35.2823275
+      },
+      {
+        "id": 4,
+        "name": "FEKE",
+        "latitude": 37.8147609,
+        "longitude": 35.9116526
+      },
+      {
+        "id": 5,
+        "name": "İMAMOĞLU",
+        "latitude": 37.2577128,
+        "longitude": 35.6613373
+      },
+      {
+        "id": 6,
+        "name": "KARAİSALI",
+        "latitude": 37.2571843,
+        "longitude": 35.0586409
+      },
+      {
+        "id": 7,
+        "name": "KARATAŞ",
+        "latitude": 36.5646007,
+        "longitude": 35.3841416
+      },
+      {
+        "id": 8,
+        "name": "KOZAN",
+        "latitude": 37.4477857,
+        "longitude": 35.8166308
+      },
+      {
+        "id": 9,
+        "name": "POZANTI",
+        "latitude": 37.4229083,
+        "longitude": 34.8731665
+      },
+      {
+        "id": 10,
+        "name": "SAİMBEYLİ",
+        "latitude": 37.9845639,
+        "longitude": 36.0888261
+      },
+      {
+        "id": 11,
+        "name": "SARIÇAM",
+        "latitude": 37.0197412,
+        "longitude": 35.3989919
+      },
+      {
+        "id": 12,
+        "name": "SEYHAN",
+        "latitude": 37.1024202,
+        "longitude": 35.3061086
+      },
+      {
+        "id": 13,
+        "name": "TUFANBEYLİ",
+        "latitude": 38.2603004,
+        "longitude": 36.222074
+      },
+      {
+        "id": 14,
+        "name": "YUMURTALIK",
+        "latitude": 36.7675867,
+        "longitude": 35.7915869
+      },
+      {
+        "id": 15,
+        "name": "YÜREĞİR",
+        "latitude": 36.9894584,
+        "longitude": 35.3408834
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "ADIYAMAN",
+    "districts": [
+      {
+        "id": 16,
+        "name": "BESNİ",
+        "latitude": 37.6910896,
+        "longitude": 37.8622739
+      },
+      {
+        "id": 17,
+        "name": "ÇELİKHAN",
+        "latitude": 38.0333091,
+        "longitude": 38.2423891
+      },
+      {
+        "id": 18,
+        "name": "GERGER",
+        "latitude": 38.029339,
+        "longitude": 39.0333202
+      },
+      {
+        "id": 19,
+        "name": "GÖLBAŞI",
+        "latitude": 37.7844045,
+        "longitude": 37.6395601
+      },
+      {
+        "id": 20,
+        "name": "KAHTA",
+        "latitude": 37.7860716,
+        "longitude": 38.6217178
+      },
+      {
+        "id": 21,
+        "name": "MERKEZ",
+        "latitude": 38.0284385,
+        "longitude": 38.6217561
+      },
+      {
+        "id": 22,
+        "name": "SAMSAT",
+        "latitude": 37.5784978,
+        "longitude": 38.4809171
+      },
+      {
+        "id": 23,
+        "name": "SİNCİK",
+        "latitude": 38.0291332,
+        "longitude": 38.6194328
+      },
+      {
+        "id": 24,
+        "name": "TUT",
+        "latitude": 37.7944486,
+        "longitude": 37.9149485
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "AFYONKARAHİSAR",
+    "districts": [
+      {
+        "id": 25,
+        "name": "BAŞMAKÇI",
+        "latitude": 37.8973577,
+        "longitude": 30.0097784
+      },
+      {
+        "id": 26,
+        "name": "BAYAT",
+        "latitude": 38.9844235,
+        "longitude": 30.925576
+      },
+      {
+        "id": 27,
+        "name": "BOLVADİN",
+        "latitude": 38.7115866,
+        "longitude": 31.0454865
+      },
+      {
+        "id": 28,
+        "name": "ÇAY",
+        "latitude": 38.6283416,
+        "longitude": 31.0355492
+      },
+      {
+        "id": 29,
+        "name": "ÇOBANLAR",
+        "latitude": 38.6882335,
+        "longitude": 30.73887
+      },
+      {
+        "id": 30,
+        "name": "DAZKIRI",
+        "latitude": 37.9021127,
+        "longitude": 29.8623942
+      },
+      {
+        "id": 31,
+        "name": "DİNAR",
+        "latitude": 38.0656331,
+        "longitude": 30.1562047
+      },
+      {
+        "id": 32,
+        "name": "EMİRDAĞ",
+        "latitude": 39.0195014,
+        "longitude": 31.1502583
+      },
+      {
+        "id": 33,
+        "name": "EVCİLER",
+        "latitude": 38.0270542,
+        "longitude": 29.921358
+      },
+      {
+        "id": 34,
+        "name": "HOCALAR",
+        "latitude": 38.5808125,
+        "longitude": 29.9668799
+      },
+      {
+        "id": 35,
+        "name": "İHSANİYE",
+        "latitude": 39.0134902,
+        "longitude": 30.4031955
+      },
+      {
+        "id": 36,
+        "name": "İSCEHİSAR",
+        "latitude": 38.8620854,
+        "longitude": 30.7509711
+      },
+      {
+        "id": 37,
+        "name": "KIZILÖREN",
+        "latitude": 38.2578342,
+        "longitude": 30.1491611
+      },
+      {
+        "id": 38,
+        "name": "MERKEZ",
+        "latitude": 38.7568597,
+        "longitude": 30.5387044
+      },
+      {
+        "id": 39,
+        "name": "SANDIKLI",
+        "latitude": 38.4647643,
+        "longitude": 30.272542
+      },
+      {
+        "id": 40,
+        "name": "SİNANPAŞA",
+        "latitude": 38.7451878,
+        "longitude": 30.2452121
+      },
+      {
+        "id": 41,
+        "name": "SULTANDAĞI",
+        "latitude": 38.5479273,
+        "longitude": 31.2682411
+      },
+      {
+        "id": 42,
+        "name": "ŞUHUT",
+        "latitude": 38.5339612,
+        "longitude": 30.5461288
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "AĞRI",
+    "districts": [
+      {
+        "id": 43,
+        "name": "DİYADİN",
+        "latitude": 39.5397685,
+        "longitude": 43.671203
+      },
+      {
+        "id": 44,
+        "name": "DOĞUBAYAZIT",
+        "latitude": 39.5483366,
+        "longitude": 44.0793593
+      },
+      {
+        "id": 45,
+        "name": "ELEŞKİRT",
+        "latitude": 39.7983792,
+        "longitude": 42.6754699
+      },
+      {
+        "id": 46,
+        "name": "HAMUR",
+        "latitude": 39.6093345,
+        "longitude": 42.9882032
+      },
+      {
+        "id": 47,
+        "name": "MERKEZ",
+        "latitude": 39.719125,
+        "longitude": 43.0504894
+      },
+      {
+        "id": 48,
+        "name": "PATNOS",
+        "latitude": 39.2334202,
+        "longitude": 42.8612338
+      },
+      {
+        "id": 49,
+        "name": "TAŞLIÇAY",
+        "latitude": 39.6333304,
+        "longitude": 43.3776762
+      },
+      {
+        "id": 50,
+        "name": "TUTAK",
+        "latitude": 39.5393558,
+        "longitude": 42.7727501
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "AKSARAY",
+    "districts": [
+      {
+        "id": 51,
+        "name": "AĞAÇÖREN",
+        "latitude": 38.8689718,
+        "longitude": 33.9155769
+      },
+      {
+        "id": 52,
+        "name": "ESKİL",
+        "latitude": 38.4017027,
+        "longitude": 33.412823
+      },
+      {
+        "id": 53,
+        "name": "GÜLAĞAÇ",
+        "latitude": 38.3940894,
+        "longitude": 34.3460521
+      },
+      {
+        "id": 54,
+        "name": "GÜZELYURT",
+        "latitude": 38.2778702,
+        "longitude": 34.3714161
+      },
+      {
+        "id": 55,
+        "name": "MERKEZ",
+        "latitude": 38.4001048,
+        "longitude": 33.4129236
+      },
+      {
+        "id": 56,
+        "name": "ORTAKÖY",
+        "latitude": 38.736624,
+        "longitude": 34.0412195
+      },
+      {
+        "id": 57,
+        "name": "SARIYAHŞİ",
+        "latitude": 38.9849345,
+        "longitude": 33.8455368
+      },
+      {
+        "id": 58,
+        "name": "SULTANHANI",
+        "latitude": 38.2474175,
+        "longitude": 33.5489796
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "AMASYA",
+    "districts": [
+      {
+        "id": 59,
+        "name": "GÖYNÜCEK",
+        "latitude": 40.3971472,
+        "longitude": 35.5236928
+      },
+      {
+        "id": 60,
+        "name": "GÜMÜŞHACIKÖY",
+        "latitude": 40.8736228,
+        "longitude": 35.2158969
+      },
+      {
+        "id": 61,
+        "name": "HAMAMÖZÜ",
+        "latitude": 40.7831959,
+        "longitude": 35.0242149
+      },
+      {
+        "id": 62,
+        "name": "MERKEZ",
+        "latitude": 40.3984066,
+        "longitude": 35.5246031
+      },
+      {
+        "id": 63,
+        "name": "MERZİFON",
+        "latitude": 40.8721392,
+        "longitude": 35.4635383
+      },
+      {
+        "id": 64,
+        "name": "SULUOVA",
+        "latitude": 40.8364128,
+        "longitude": 35.6455569
+      },
+      {
+        "id": 65,
+        "name": "TAŞOVA",
+        "latitude": 40.7603491,
+        "longitude": 36.321973
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "ANKARA",
+    "districts": [
+      {
+        "id": 66,
+        "name": "AKYURT",
+        "latitude": 40.1307529,
+        "longitude": 33.0870676
+      },
+      {
+        "id": 67,
+        "name": "ALTINDAĞ",
+        "latitude": 39.9523587,
+        "longitude": 32.8662025
+      },
+      {
+        "id": 68,
+        "name": "AYAŞ",
+        "latitude": 40.015144,
+        "longitude": 32.3324224
+      },
+      {
+        "id": 69,
+        "name": "BALA",
+        "latitude": 39.553364,
+        "longitude": 33.1237528
+      },
+      {
+        "id": 70,
+        "name": "BEYPAZARI",
+        "latitude": 40.1656491,
+        "longitude": 31.9204553
+      },
+      {
+        "id": 71,
+        "name": "ÇAMLIDERE",
+        "latitude": 40.4914804,
+        "longitude": 32.4758257
+      },
+      {
+        "id": 72,
+        "name": "ÇANKAYA",
+        "latitude": 39.8853321,
+        "longitude": 32.8554966
+      },
+      {
+        "id": 73,
+        "name": "ÇUBUK",
+        "latitude": 40.2388964,
+        "longitude": 33.028947
+      },
+      {
+        "id": 74,
+        "name": "ELMADAĞ",
+        "latitude": 39.9173198,
+        "longitude": 33.2343945
+      },
+      {
+        "id": 75,
+        "name": "ETİMESGUT",
+        "latitude": 39.9495685,
+        "longitude": 32.6618177
+      },
+      {
+        "id": 76,
+        "name": "EVREN",
+        "latitude": 39.0221203,
+        "longitude": 33.8078573
+      },
+      {
+        "id": 77,
+        "name": "GÖLBAŞI",
+        "latitude": 39.7925289,
+        "longitude": 32.8066652
+      },
+      {
+        "id": 78,
+        "name": "GÜDÜL",
+        "latitude": 40.2104614,
+        "longitude": 32.2432252
+      },
+      {
+        "id": 79,
+        "name": "HAYMANA",
+        "latitude": 39.4341352,
+        "longitude": 32.4987922
+      },
+      {
+        "id": 80,
+        "name": "KAHRAMANKAZAN",
+        "latitude": 40.2054445,
+        "longitude": 32.6813148
+      },
+      {
+        "id": 81,
+        "name": "KALECİK",
+        "latitude": 40.0763983,
+        "longitude": 33.4450431
+      },
+      {
+        "id": 82,
+        "name": "KEÇİÖREN",
+        "latitude": 39.977713,
+        "longitude": 32.8669801
+      },
+      {
+        "id": 83,
+        "name": "KIZILCAHAMAM",
+        "latitude": 40.4700945,
+        "longitude": 32.6528555
+      },
+      {
+        "id": 84,
+        "name": "MAMAK",
+        "latitude": 39.931033,
+        "longitude": 32.9122759
+      },
+      {
+        "id": 85,
+        "name": "NALLIHAN",
+        "latitude": 40.188822,
+        "longitude": 31.3503453
+      },
+      {
+        "id": 86,
+        "name": "POLATLI",
+        "latitude": 39.58567,
+        "longitude": 32.1417303
+      },
+      {
+        "id": 87,
+        "name": "PURSAKLAR",
+        "latitude": 40.0381052,
+        "longitude": 32.896908
+      },
+      {
+        "id": 88,
+        "name": "SİNCAN",
+        "latitude": 39.963995,
+        "longitude": 32.5856329
+      },
+      {
+        "id": 89,
+        "name": "ŞEREFLİKOÇHİSAR",
+        "latitude": 38.9389329,
+        "longitude": 33.5438843
+      },
+      {
+        "id": 90,
+        "name": "YENİMAHALLE",
+        "latitude": 39.9661061,
+        "longitude": 32.8087786
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "ANTALYA",
+    "districts": [
+      {
+        "id": 91,
+        "name": "AKSEKİ",
+        "latitude": 37.0456391,
+        "longitude": 31.789676
+      },
+      {
+        "id": 92,
+        "name": "AKSU",
+        "latitude": 36.9475051,
+        "longitude": 30.847705
+      },
+      {
+        "id": 93,
+        "name": "ALANYA",
+        "latitude": 36.8865728,
+        "longitude": 30.7030242
+      },
+      {
+        "id": 94,
+        "name": "DEMRE",
+        "latitude": 36.244569,
+        "longitude": 29.9876151
+      },
+      {
+        "id": 95,
+        "name": "DÖŞEMEALTI",
+        "latitude": 37.022956,
+        "longitude": 30.6013333
+      },
+      {
+        "id": 96,
+        "name": "ELMALI",
+        "latitude": 36.7383786,
+        "longitude": 29.9183623
+      },
+      {
+        "id": 97,
+        "name": "FİNİKE",
+        "latitude": 36.3046148,
+        "longitude": 30.1445334
+      },
+      {
+        "id": 98,
+        "name": "GAZİPAŞA",
+        "latitude": 36.2682712,
+        "longitude": 32.3175066
+      },
+      {
+        "id": 99,
+        "name": "GÜNDOĞMUŞ",
+        "latitude": 36.814338,
+        "longitude": 31.9983333
+      },
+      {
+        "id": 100,
+        "name": "İBRADI",
+        "latitude": 37.0969444,
+        "longitude": 31.5969351
+      },
+      {
+        "id": 101,
+        "name": "KAŞ",
+        "latitude": 36.1993752,
+        "longitude": 29.6413365
+      },
+      {
+        "id": 102,
+        "name": "KEMER",
+        "latitude": 36.6013823,
+        "longitude": 30.5638561
+      },
+      {
+        "id": 103,
+        "name": "KEPEZ",
+        "latitude": 36.9176296,
+        "longitude": 30.7149914
+      },
+      {
+        "id": 104,
+        "name": "KONYAALTI",
+        "latitude": 36.8726128,
+        "longitude": 30.6503649
+      },
+      {
+        "id": 105,
+        "name": "KORKUTELİ",
+        "latitude": 37.0666523,
+        "longitude": 30.1970497
+      },
+      {
+        "id": 106,
+        "name": "KUMLUCA",
+        "latitude": 36.3669046,
+        "longitude": 30.2858418
+      },
+      {
+        "id": 107,
+        "name": "MANAVGAT",
+        "latitude": 36.7870124,
+        "longitude": 31.4406667
+      },
+      {
+        "id": 108,
+        "name": "MURATPAŞA",
+        "latitude": 36.8888637,
+        "longitude": 30.7208911
+      },
+      {
+        "id": 109,
+        "name": "SERİK",
+        "latitude": 36.9168682,
+        "longitude": 31.1047478
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "ARDAHAN",
+    "districts": [
+      {
+        "id": 110,
+        "name": "ÇILDIR",
+        "latitude": 41.1265837,
+        "longitude": 43.1345966
+      },
+      {
+        "id": 111,
+        "name": "DAMAL",
+        "latitude": 41.3423313,
+        "longitude": 42.8409953
+      },
+      {
+        "id": 112,
+        "name": "GÖLE",
+        "latitude": 40.7930546,
+        "longitude": 42.6078403
+      },
+      {
+        "id": 113,
+        "name": "HANAK",
+        "latitude": 41.2367701,
+        "longitude": 42.8449034
+      },
+      {
+        "id": 114,
+        "name": "MERKEZ",
+        "latitude": 41.1102966,
+        "longitude": 42.7035585
+      },
+      {
+        "id": 115,
+        "name": "POSOF",
+        "latitude": 41.5083775,
+        "longitude": 42.7279524
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "ARTVİN",
+    "districts": [
+      {
+        "id": 116,
+        "name": "ARDANUÇ",
+        "latitude": 41.1222881,
+        "longitude": 42.0681796
+      },
+      {
+        "id": 117,
+        "name": "ARHAVİ",
+        "latitude": 41.3520702,
+        "longitude": 41.3093534
+      },
+      {
+        "id": 118,
+        "name": "BORÇKA",
+        "latitude": 41.3602455,
+        "longitude": 41.6746739
+      },
+      {
+        "id": 119,
+        "name": "HOPA",
+        "latitude": 41.3853867,
+        "longitude": 41.4631932
+      },
+      {
+        "id": 120,
+        "name": "KEMALPAŞA",
+        "latitude": 41.4810826,
+        "longitude": 41.527053
+      },
+      {
+        "id": 121,
+        "name": "MERKEZ",
+        "latitude": 41.3627828,
+        "longitude": 41.6767108
+      },
+      {
+        "id": 122,
+        "name": "MURGUL",
+        "latitude": 41.2796807,
+        "longitude": 41.564126
+      },
+      {
+        "id": 123,
+        "name": "ŞAVŞAT",
+        "latitude": 41.2524882,
+        "longitude": 42.3568859
+      },
+      {
+        "id": 124,
+        "name": "YUSUFELİ",
+        "latitude": 40.8108286,
+        "longitude": 41.5270854
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "AYDIN",
+    "districts": [
+      {
+        "id": 125,
+        "name": "BOZDOĞAN",
+        "latitude": 37.6739133,
+        "longitude": 28.3132041
+      },
+      {
+        "id": 126,
+        "name": "BUHARKENT",
+        "latitude": 37.9526579,
+        "longitude": 28.7385258
+      },
+      {
+        "id": 127,
+        "name": "ÇİNE",
+        "latitude": 37.6124716,
+        "longitude": 28.0623096
+      },
+      {
+        "id": 128,
+        "name": "DİDİM",
+        "latitude": 37.3696865,
+        "longitude": 27.2684841
+      },
+      {
+        "id": 129,
+        "name": "EFELER",
+        "latitude": 37.8471749,
+        "longitude": 27.8337255
+      },
+      {
+        "id": 130,
+        "name": "GERMENCİK",
+        "latitude": 37.8733069,
+        "longitude": 27.5950542
+      },
+      {
+        "id": 131,
+        "name": "İNCİRLİOVA",
+        "latitude": 37.8537481,
+        "longitude": 27.7250907
+      },
+      {
+        "id": 132,
+        "name": "KARACASU",
+        "latitude": 37.7306842,
+        "longitude": 28.6062646
+      },
+      {
+        "id": 133,
+        "name": "KARPUZLU",
+        "latitude": 37.5590294,
+        "longitude": 27.8360916
+      },
+      {
+        "id": 134,
+        "name": "KOÇARLI",
+        "latitude": 37.7622182,
+        "longitude": 27.7073376
+      },
+      {
+        "id": 135,
+        "name": "KÖŞK",
+        "latitude": 37.8517021,
+        "longitude": 28.0514727
+      },
+      {
+        "id": 136,
+        "name": "KUŞADASI",
+        "latitude": 37.8632398,
+        "longitude": 27.266873
+      },
+      {
+        "id": 137,
+        "name": "KUYUCAK",
+        "latitude": 37.9096934,
+        "longitude": 28.4594821
+      },
+      {
+        "id": 138,
+        "name": "NAZİLLİ",
+        "latitude": 37.9140609,
+        "longitude": 28.3270857
+      },
+      {
+        "id": 139,
+        "name": "SÖKE",
+        "latitude": 37.7519762,
+        "longitude": 27.4056294
+      },
+      {
+        "id": 140,
+        "name": "SULTANHİSAR",
+        "latitude": 37.8873183,
+        "longitude": 28.1557307
+      },
+      {
+        "id": 141,
+        "name": "YENİPAZAR",
+        "latitude": 37.8232925,
+        "longitude": 28.1957304
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "BALIKESİR",
+    "districts": [
+      {
+        "id": 142,
+        "name": "ALTIEYLÜL",
+        "latitude": 39.6446327,
+        "longitude": 27.8834414
+      },
+      {
+        "id": 143,
+        "name": "AYVALIK",
+        "latitude": 39.3180962,
+        "longitude": 26.6916708
+      },
+      {
+        "id": 144,
+        "name": "BALYA",
+        "latitude": 39.7498649,
+        "longitude": 27.5796614
+      },
+      {
+        "id": 145,
+        "name": "BANDIRMA",
+        "latitude": 40.3554705,
+        "longitude": 27.9697603
+      },
+      {
+        "id": 146,
+        "name": "BİGADİÇ",
+        "latitude": 39.3913047,
+        "longitude": 28.1319584
+      },
+      {
+        "id": 147,
+        "name": "BURHANİYE",
+        "latitude": 39.5030179,
+        "longitude": 26.9807391
+      },
+      {
+        "id": 148,
+        "name": "DURSUNBEY",
+        "latitude": 39.5472927,
+        "longitude": 28.6529869
+      },
+      {
+        "id": 149,
+        "name": "EDREMİT",
+        "latitude": 39.5938352,
+        "longitude": 27.0156844
+      },
+      {
+        "id": 150,
+        "name": "ERDEK",
+        "latitude": 40.3974352,
+        "longitude": 27.7909871
+      },
+      {
+        "id": 151,
+        "name": "GÖMEÇ",
+        "latitude": 39.3901489,
+        "longitude": 26.8411555
+      },
+      {
+        "id": 152,
+        "name": "GÖNEN",
+        "latitude": 40.1044116,
+        "longitude": 27.6563981
+      },
+      {
+        "id": 153,
+        "name": "HAVRAN",
+        "latitude": 39.5576221,
+        "longitude": 27.1002544
+      },
+      {
+        "id": 154,
+        "name": "İVRİNDİ",
+        "latitude": 39.582016,
+        "longitude": 27.4852585
+      },
+      {
+        "id": 155,
+        "name": "KARESİ",
+        "latitude": 39.6464168,
+        "longitude": 27.8853411
+      },
+      {
+        "id": 156,
+        "name": "KEPSUT",
+        "latitude": 39.6898687,
+        "longitude": 28.1528838
+      },
+      {
+        "id": 157,
+        "name": "MANYAS",
+        "latitude": 40.0476916,
+        "longitude": 27.9679904
+      },
+      {
+        "id": 158,
+        "name": "MARMARA",
+        "latitude": 40.5861532,
+        "longitude": 27.5567792
+      },
+      {
+        "id": 159,
+        "name": "SAVAŞTEPE",
+        "latitude": 39.382701,
+        "longitude": 27.6501908
+      },
+      {
+        "id": 160,
+        "name": "SINDIRGI",
+        "latitude": 39.2387054,
+        "longitude": 28.1749129
+      },
+      {
+        "id": 161,
+        "name": "SUSURLUK",
+        "latitude": 39.9183805,
+        "longitude": 28.1531894
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "BARTIN",
+    "districts": [
+      {
+        "id": 162,
+        "name": "AMASRA",
+        "latitude": 41.7489175,
+        "longitude": 32.3866959
+      },
+      {
+        "id": 163,
+        "name": "KURUCAŞİLE",
+        "latitude": 41.8438903,
+        "longitude": 32.7207891
+      },
+      {
+        "id": 164,
+        "name": "MERKEZ",
+        "latitude": 41.3371173,
+        "longitude": 32.3909123
+      },
+      {
+        "id": 165,
+        "name": "ULUS",
+        "latitude": 41.5839395,
+        "longitude": 32.6410219
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "BATMAN",
+    "districts": [
+      {
+        "id": 166,
+        "name": "BEŞİRİ",
+        "latitude": 37.9162455,
+        "longitude": 41.2927679
+      },
+      {
+        "id": 167,
+        "name": "GERCÜŞ",
+        "latitude": 37.5683088,
+        "longitude": 41.3852365
+      },
+      {
+        "id": 168,
+        "name": "HASANKEYF",
+        "latitude": 37.7304689,
+        "longitude": 41.4160863
+      },
+      {
+        "id": 169,
+        "name": "KOZLUK",
+        "latitude": 38.192585,
+        "longitude": 41.4882901
+      },
+      {
+        "id": 170,
+        "name": "MERKEZ",
+        "latitude": 37.8835738,
+        "longitude": 41.1277565
+      },
+      {
+        "id": 171,
+        "name": "SASON",
+        "latitude": 38.3339473,
+        "longitude": 41.4202341
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "BAYBURT",
+    "districts": [
+      {
+        "id": 172,
+        "name": "AYDINTEPE",
+        "latitude": 40.3889861,
+        "longitude": 40.1473881
+      },
+      {
+        "id": 173,
+        "name": "DEMİRÖZÜ",
+        "latitude": 40.1630281,
+        "longitude": 39.8912861
+      },
+      {
+        "id": 174,
+        "name": "MERKEZ",
+        "latitude": 40.2551608,
+        "longitude": 40.2205036
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "BİLECİK",
+    "districts": [
+      {
+        "id": 175,
+        "name": "BOZÜYÜK",
+        "latitude": 39.9042599,
+        "longitude": 30.0372781
+      },
+      {
+        "id": 176,
+        "name": "GÖLPAZARI",
+        "latitude": 40.2839365,
+        "longitude": 30.3165356
+      },
+      {
+        "id": 177,
+        "name": "İNHİSAR",
+        "latitude": 40.0502928,
+        "longitude": 30.3848455
+      },
+      {
+        "id": 178,
+        "name": "MERKEZ",
+        "latitude": 40.1435101,
+        "longitude": 29.9752911
+      },
+      {
+        "id": 179,
+        "name": "OSMANELİ",
+        "latitude": 40.36431,
+        "longitude": 30.0274362
+      },
+      {
+        "id": 180,
+        "name": "PAZARYERİ",
+        "latitude": 39.9954056,
+        "longitude": 29.9031259
+      },
+      {
+        "id": 181,
+        "name": "SÖĞÜT",
+        "latitude": 40.0155518,
+        "longitude": 30.1814273
+      },
+      {
+        "id": 182,
+        "name": "YENİPAZAR",
+        "latitude": 40.1766829,
+        "longitude": 30.5190761
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "BİNGÖL",
+    "districts": [
+      {
+        "id": 183,
+        "name": "ADAKLI",
+        "latitude": 39.2285335,
+        "longitude": 40.4826578
+      },
+      {
+        "id": 184,
+        "name": "GENÇ",
+        "latitude": 38.7518473,
+        "longitude": 40.5576394
+      },
+      {
+        "id": 185,
+        "name": "KARLIOVA",
+        "latitude": 39.2945998,
+        "longitude": 41.0102383
+      },
+      {
+        "id": 186,
+        "name": "KİĞI",
+        "latitude": 39.3103665,
+        "longitude": 40.3496279
+      },
+      {
+        "id": 187,
+        "name": "MERKEZ",
+        "latitude": 39.2282458,
+        "longitude": 40.0703482
+      },
+      {
+        "id": 188,
+        "name": "SOLHAN",
+        "latitude": 38.9659351,
+        "longitude": 41.0518147
+      },
+      {
+        "id": 189,
+        "name": "YAYLADERE",
+        "latitude": 39.2275134,
+        "longitude": 40.0685835
+      },
+      {
+        "id": 190,
+        "name": "YEDİSU",
+        "latitude": 39.4339592,
+        "longitude": 40.5451195
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "BİTLİS",
+    "districts": [
+      {
+        "id": 191,
+        "name": "ADİLCEVAZ",
+        "latitude": 38.8043058,
+        "longitude": 42.7346369
+      },
+      {
+        "id": 192,
+        "name": "AHLAT",
+        "latitude": 38.7546534,
+        "longitude": 42.4833266
+      },
+      {
+        "id": 193,
+        "name": "GÜROYMAK",
+        "latitude": 38.574172,
+        "longitude": 42.0253272
+      },
+      {
+        "id": 194,
+        "name": "HİZAN",
+        "latitude": 38.2250087,
+        "longitude": 42.4263243
+      },
+      {
+        "id": 195,
+        "name": "MERKEZ",
+        "latitude": 38.4020539,
+        "longitude": 42.1084568
+      },
+      {
+        "id": 196,
+        "name": "MUTKİ",
+        "latitude": 38.4089737,
+        "longitude": 41.9219414
+      },
+      {
+        "id": 197,
+        "name": "TATVAN",
+        "latitude": 38.4931961,
+        "longitude": 42.2878112
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "BOLU",
+    "districts": [
+      {
+        "id": 198,
+        "name": "DÖRTDİVAN",
+        "latitude": 40.7206449,
+        "longitude": 32.0625984
+      },
+      {
+        "id": 199,
+        "name": "GEREDE",
+        "latitude": 40.7987548,
+        "longitude": 32.2009075
+      },
+      {
+        "id": 200,
+        "name": "GÖYNÜK",
+        "latitude": 40.3983169,
+        "longitude": 30.7866167
+      },
+      {
+        "id": 201,
+        "name": "KIBRISCIK",
+        "latitude": 40.4087948,
+        "longitude": 31.8487176
+      },
+      {
+        "id": 202,
+        "name": "MENGEN",
+        "latitude": 40.9396618,
+        "longitude": 32.0748327
+      },
+      {
+        "id": 203,
+        "name": "MERKEZ",
+        "latitude": 40.7332953,
+        "longitude": 31.6110479
+      },
+      {
+        "id": 204,
+        "name": "MUDURNU",
+        "latitude": 40.4656959,
+        "longitude": 31.2112312
+      },
+      {
+        "id": 205,
+        "name": "SEBEN",
+        "latitude": 40.4085088,
+        "longitude": 31.5713451
+      },
+      {
+        "id": 206,
+        "name": "YENİÇAĞA",
+        "latitude": 40.7703852,
+        "longitude": 32.0336407
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "BURDUR",
+    "districts": [
+      {
+        "id": 207,
+        "name": "AĞLASUN",
+        "latitude": 37.6496612,
+        "longitude": 30.5331918
+      },
+      {
+        "id": 208,
+        "name": "ALTINYAYLA",
+        "latitude": 36.9961788,
+        "longitude": 29.5467695
+      },
+      {
+        "id": 209,
+        "name": "BUCAK",
+        "latitude": 37.4567447,
+        "longitude": 30.5855392
+      },
+      {
+        "id": 210,
+        "name": "ÇAVDIR",
+        "latitude": 37.154989,
+        "longitude": 29.6900028
+      },
+      {
+        "id": 211,
+        "name": "ÇELTİKÇİ",
+        "latitude": 37.533798,
+        "longitude": 30.4826059
+      },
+      {
+        "id": 212,
+        "name": "GÖLHİSAR",
+        "latitude": 37.1510866,
+        "longitude": 29.5107155
+      },
+      {
+        "id": 213,
+        "name": "KARAMANLI",
+        "latitude": 37.3709275,
+        "longitude": 29.8225951
+      },
+      {
+        "id": 214,
+        "name": "KEMER",
+        "latitude": 37.3538953,
+        "longitude": 30.06113
+      },
+      {
+        "id": 215,
+        "name": "MERKEZ",
+        "latitude": 37.7248394,
+        "longitude": 30.2887286
+      },
+      {
+        "id": 216,
+        "name": "TEFENNİ",
+        "latitude": 37.3132492,
+        "longitude": 29.7759765
+      },
+      {
+        "id": 217,
+        "name": "YEŞİLOVA",
+        "latitude": 37.5064376,
+        "longitude": 29.7552378
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "BURSA",
+    "districts": [
+      {
+        "id": 218,
+        "name": "BÜYÜKORHAN",
+        "latitude": 39.770909,
+        "longitude": 28.88541
+      },
+      {
+        "id": 219,
+        "name": "GEMLİK",
+        "latitude": 40.4301652,
+        "longitude": 29.1570698
+      },
+      {
+        "id": 220,
+        "name": "GÜRSU",
+        "latitude": 40.2175842,
+        "longitude": 29.1935635
+      },
+      {
+        "id": 221,
+        "name": "HARMANCIK",
+        "latitude": 39.6772243,
+        "longitude": 29.1538215
+      },
+      {
+        "id": 222,
+        "name": "İNEGÖL",
+        "latitude": 40.0800359,
+        "longitude": 29.5096528
+      },
+      {
+        "id": 223,
+        "name": "İZNİK",
+        "latitude": 40.4303445,
+        "longitude": 29.7223732
+      },
+      {
+        "id": 224,
+        "name": "KARACABEY",
+        "latitude": 40.2159844,
+        "longitude": 28.3590588
+      },
+      {
+        "id": 225,
+        "name": "KELES",
+        "latitude": 39.9128869,
+        "longitude": 29.2341651
+      },
+      {
+        "id": 226,
+        "name": "KESTEL",
+        "latitude": 40.2007544,
+        "longitude": 29.2128704
+      },
+      {
+        "id": 227,
+        "name": "MUDANYA",
+        "latitude": 40.3752582,
+        "longitude": 28.8837929
+      },
+      {
+        "id": 228,
+        "name": "MUSTAFAKEMALPAŞA",
+        "latitude": 40.0350481,
+        "longitude": 28.4132707
+      },
+      {
+        "id": 229,
+        "name": "NİLÜFER",
+        "latitude": 40.2169975,
+        "longitude": 28.9847907
+      },
+      {
+        "id": 230,
+        "name": "ORHANELİ",
+        "latitude": 39.9026561,
+        "longitude": 28.9866861
+      },
+      {
+        "id": 231,
+        "name": "ORHANGAZİ",
+        "latitude": 40.4955352,
+        "longitude": 29.3108324
+      },
+      {
+        "id": 232,
+        "name": "OSMANGAZİ",
+        "latitude": 40.1982203,
+        "longitude": 29.0612098
+      },
+      {
+        "id": 233,
+        "name": "YENİŞEHİR",
+        "latitude": 40.2626316,
+        "longitude": 29.6521948
+      },
+      {
+        "id": 234,
+        "name": "YILDIRIM",
+        "latitude": 40.1866362,
+        "longitude": 29.128191
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "ÇANAKKALE",
+    "districts": [
+      {
+        "id": 235,
+        "name": "AYVACIK",
+        "latitude": 39.601185,
+        "longitude": 26.4031312
+      },
+      {
+        "id": 236,
+        "name": "BAYRAMİÇ",
+        "latitude": 39.8086241,
+        "longitude": 26.6130041
+      },
+      {
+        "id": 237,
+        "name": "BİGA",
+        "latitude": 40.2269793,
+        "longitude": 27.2428365
+      },
+      {
+        "id": 238,
+        "name": "BOZCAADA",
+        "latitude": 39.8347344,
+        "longitude": 26.0701917
+      },
+      {
+        "id": 239,
+        "name": "ÇAN",
+        "latitude": 40.0289459,
+        "longitude": 27.0511631
+      },
+      {
+        "id": 240,
+        "name": "ECEABAT",
+        "latitude": 40.1852143,
+        "longitude": 26.3590969
+      },
+      {
+        "id": 241,
+        "name": "EZİNE",
+        "latitude": 39.8019438,
+        "longitude": 26.3042498
+      },
+      {
+        "id": 242,
+        "name": "GELİBOLU",
+        "latitude": 40.4054063,
+        "longitude": 26.6722539
+      },
+      {
+        "id": 243,
+        "name": "GÖKÇEADA",
+        "latitude": 40.2003874,
+        "longitude": 25.9084625
+      },
+      {
+        "id": 244,
+        "name": "LAPSEKİ",
+        "latitude": 40.3443674,
+        "longitude": 26.6845975
+      },
+      {
+        "id": 245,
+        "name": "MERKEZ",
+        "latitude": 40.146271,
+        "longitude": 26.4028892
+      },
+      {
+        "id": 246,
+        "name": "YENİCE",
+        "latitude": 39.9297524,
+        "longitude": 27.2555358
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "ÇANKIRI",
+    "districts": [
+      {
+        "id": 247,
+        "name": "ATKARACALAR",
+        "latitude": 40.7980871,
+        "longitude": 33.0829926
+      },
+      {
+        "id": 248,
+        "name": "BAYRAMÖREN",
+        "latitude": 40.943071,
+        "longitude": 33.2039568
+      },
+      {
+        "id": 249,
+        "name": "ÇERKEŞ",
+        "latitude": 40.8113941,
+        "longitude": 32.8844422
+      },
+      {
+        "id": 250,
+        "name": "ELDİVAN",
+        "latitude": 40.5306791,
+        "longitude": 33.4966173
+      },
+      {
+        "id": 251,
+        "name": "ILGAZ",
+        "latitude": 40.924887,
+        "longitude": 33.6253409
+      },
+      {
+        "id": 252,
+        "name": "KIZILIRMAK",
+        "latitude": 40.3459757,
+        "longitude": 33.987241
+      },
+      {
+        "id": 253,
+        "name": "KORGUN",
+        "latitude": 40.7348367,
+        "longitude": 33.5184877
+      },
+      {
+        "id": 254,
+        "name": "KURŞUNLU",
+        "latitude": 40.840725,
+        "longitude": 33.2613479
+      },
+      {
+        "id": 255,
+        "name": "MERKEZ",
+        "latitude": 40.5971947,
+        "longitude": 33.6212704
+      },
+      {
+        "id": 256,
+        "name": "ORTA",
+        "latitude": 40.6270258,
+        "longitude": 33.1077491
+      },
+      {
+        "id": 257,
+        "name": "ŞABANÖZÜ",
+        "latitude": 40.4831599,
+        "longitude": 33.2826151
+      },
+      {
+        "id": 258,
+        "name": "YAPRAKLI",
+        "latitude": 40.7570898,
+        "longitude": 33.7787704
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "ÇORUM",
+    "districts": [
+      {
+        "id": 259,
+        "name": "ALACA",
+        "latitude": 40.1690118,
+        "longitude": 34.8414772
+      },
+      {
+        "id": 260,
+        "name": "BAYAT",
+        "latitude": 40.5789741,
+        "longitude": 34.926489
+      },
+      {
+        "id": 261,
+        "name": "BOĞAZKALE",
+        "latitude": 40.0215368,
+        "longitude": 34.6092255
+      },
+      {
+        "id": 262,
+        "name": "DODURGA",
+        "latitude": 40.8553068,
+        "longitude": 34.8103307
+      },
+      {
+        "id": 263,
+        "name": "İSKİLİP",
+        "latitude": 40.7306912,
+        "longitude": 34.4710113
+      },
+      {
+        "id": 264,
+        "name": "KARGI",
+        "latitude": 41.1327497,
+        "longitude": 34.4912238
+      },
+      {
+        "id": 265,
+        "name": "LAÇİN",
+        "latitude": 40.7738012,
+        "longitude": 34.8843532
+      },
+      {
+        "id": 266,
+        "name": "MECİTÖZÜ",
+        "latitude": 40.5205856,
+        "longitude": 35.2953447
+      },
+      {
+        "id": 267,
+        "name": "MERKEZ",
+        "latitude": 40.5499106,
+        "longitude": 34.9537344
+      },
+      {
+        "id": 268,
+        "name": "OĞUZLAR",
+        "latitude": 40.7533702,
+        "longitude": 34.7043298
+      },
+      {
+        "id": 269,
+        "name": "ORTAKÖY",
+        "latitude": 40.3517153,
+        "longitude": 34.4028776
+      },
+      {
+        "id": 270,
+        "name": "OSMANCIK",
+        "latitude": 40.9714839,
+        "longitude": 34.8010408
+      },
+      {
+        "id": 271,
+        "name": "SUNGURLU",
+        "latitude": 40.1638239,
+        "longitude": 34.3753355
+      },
+      {
+        "id": 272,
+        "name": "UĞURLUDAĞ",
+        "latitude": 40.4463082,
+        "longitude": 34.4524895
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "DENİZLİ",
+    "districts": [
+      {
+        "id": 273,
+        "name": "ACIPAYAM",
+        "latitude": 37.4273777,
+        "longitude": 29.3505097
+      },
+      {
+        "id": 274,
+        "name": "BABADAĞ",
+        "latitude": 37.8077123,
+        "longitude": 28.856383
+      },
+      {
+        "id": 275,
+        "name": "BAKLAN",
+        "latitude": 37.9766758,
+        "longitude": 29.6069683
+      },
+      {
+        "id": 276,
+        "name": "BEKİLLİ",
+        "latitude": 38.2294869,
+        "longitude": 29.4208248
+      },
+      {
+        "id": 277,
+        "name": "BEYAĞAÇ",
+        "latitude": 37.2356835,
+        "longitude": 28.8960269
+      },
+      {
+        "id": 278,
+        "name": "BOZKURT",
+        "latitude": 37.8273811,
+        "longitude": 29.6126499
+      },
+      {
+        "id": 279,
+        "name": "BULDAN",
+        "latitude": 38.0442443,
+        "longitude": 28.8326718
+      },
+      {
+        "id": 280,
+        "name": "ÇAL",
+        "latitude": 38.0813509,
+        "longitude": 29.397294
+      },
+      {
+        "id": 281,
+        "name": "ÇAMELİ",
+        "latitude": 37.0761111,
+        "longitude": 29.3447222
+      },
+      {
+        "id": 282,
+        "name": "ÇARDAK",
+        "latitude": 37.821539,
+        "longitude": 29.6789423
+      },
+      {
+        "id": 283,
+        "name": "ÇİVRİL",
+        "latitude": 38.3005877,
+        "longitude": 29.7373813
+      },
+      {
+        "id": 284,
+        "name": "GÜNEY",
+        "latitude": 38.1539329,
+        "longitude": 29.0652247
+      },
+      {
+        "id": 285,
+        "name": "HONAZ",
+        "latitude": 37.752386,
+        "longitude": 29.2696961
+      },
+      {
+        "id": 286,
+        "name": "KALE",
+        "latitude": 37.4437871,
+        "longitude": 28.8463079
+      },
+      {
+        "id": 287,
+        "name": "MERKEZEFENDİ",
+        "latitude": 37.7843869,
+        "longitude": 29.0841721
+      },
+      {
+        "id": 288,
+        "name": "PAMUKKALE",
+        "latitude": 37.9200382,
+        "longitude": 29.1217529
+      },
+      {
+        "id": 289,
+        "name": "SARAYKÖY",
+        "latitude": 37.9244344,
+        "longitude": 28.9230836
+      },
+      {
+        "id": 290,
+        "name": "SERİNHİSAR",
+        "latitude": 37.5801286,
+        "longitude": 29.2638921
+      },
+      {
+        "id": 291,
+        "name": "TAVAS",
+        "latitude": 37.5729263,
+        "longitude": 29.0712601
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "DİYARBAKIR",
+    "districts": [
+      {
+        "id": 292,
+        "name": "BAĞLAR",
+        "latitude": 37.9173215,
+        "longitude": 40.2082907
+      },
+      {
+        "id": 293,
+        "name": "BİSMİL",
+        "latitude": 37.8527687,
+        "longitude": 40.6619924
+      },
+      {
+        "id": 294,
+        "name": "ÇERMİK",
+        "latitude": 38.1354868,
+        "longitude": 39.449684
+      },
+      {
+        "id": 295,
+        "name": "ÇINAR",
+        "latitude": 37.7236768,
+        "longitude": 40.4151087
+      },
+      {
+        "id": 296,
+        "name": "ÇÜNGÜŞ",
+        "latitude": 38.2117433,
+        "longitude": 39.2881697
+      },
+      {
+        "id": 297,
+        "name": "DİCLE",
+        "latitude": 38.3728128,
+        "longitude": 40.0718167
+      },
+      {
+        "id": 298,
+        "name": "EĞİL",
+        "latitude": 38.2575529,
+        "longitude": 40.0845198
+      },
+      {
+        "id": 299,
+        "name": "ERGANİ",
+        "latitude": 38.2329371,
+        "longitude": 39.755019
+      },
+      {
+        "id": 300,
+        "name": "HANİ",
+        "latitude": 38.4115674,
+        "longitude": 40.3951417
+      },
+      {
+        "id": 301,
+        "name": "HAZRO",
+        "latitude": 38.2538296,
+        "longitude": 40.7808527
+      },
+      {
+        "id": 302,
+        "name": "KAYAPINAR",
+        "latitude": 37.9437832,
+        "longitude": 40.1845788
+      },
+      {
+        "id": 303,
+        "name": "KOCAKÖY",
+        "latitude": 38.2905722,
+        "longitude": 40.5043476
+      },
+      {
+        "id": 304,
+        "name": "KULP",
+        "latitude": 38.5004269,
+        "longitude": 41.0119973
+      },
+      {
+        "id": 305,
+        "name": "LİCE",
+        "latitude": 38.4603127,
+        "longitude": 40.6476876
+      },
+      {
+        "id": 306,
+        "name": "SİLVAN",
+        "latitude": 38.1411514,
+        "longitude": 41.0056103
+      },
+      {
+        "id": 307,
+        "name": "SUR",
+        "latitude": 37.9110723,
+        "longitude": 40.2366499
+      },
+      {
+        "id": 308,
+        "name": "YENİŞEHİR",
+        "latitude": 37.9200463,
+        "longitude": 40.2298991
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "DÜZCE",
+    "districts": [
+      {
+        "id": 309,
+        "name": "AKÇAKOCA",
+        "latitude": 41.0882278,
+        "longitude": 31.1239833
+      },
+      {
+        "id": 310,
+        "name": "CUMAYERİ",
+        "latitude": 40.8746889,
+        "longitude": 30.9504143
+      },
+      {
+        "id": 311,
+        "name": "ÇİLİMLİ",
+        "latitude": 40.8932524,
+        "longitude": 31.0466303
+      },
+      {
+        "id": 312,
+        "name": "GÖLYAKA",
+        "latitude": 40.7767185,
+        "longitude": 30.9964407
+      },
+      {
+        "id": 313,
+        "name": "GÜMÜŞOVA",
+        "latitude": 40.8465766,
+        "longitude": 30.9386008
+      },
+      {
+        "id": 314,
+        "name": "KAYNAŞLI",
+        "latitude": 40.7720977,
+        "longitude": 31.3192011
+      },
+      {
+        "id": 315,
+        "name": "MERKEZ",
+        "latitude": 40.8391531,
+        "longitude": 31.1595361
+      },
+      {
+        "id": 316,
+        "name": "YIĞILCA",
+        "latitude": 40.9599953,
+        "longitude": 31.4446682
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "EDİRNE",
+    "districts": [
+      {
+        "id": 317,
+        "name": "ENEZ",
+        "latitude": 40.725028,
+        "longitude": 26.0845671
+      },
+      {
+        "id": 318,
+        "name": "HAVSA",
+        "latitude": 41.5493038,
+        "longitude": 26.8205643
+      },
+      {
+        "id": 319,
+        "name": "İPSALA",
+        "latitude": 40.9217064,
+        "longitude": 26.3839845
+      },
+      {
+        "id": 320,
+        "name": "KEŞAN",
+        "latitude": 40.8548793,
+        "longitude": 26.6303057
+      },
+      {
+        "id": 321,
+        "name": "LALAPAŞA",
+        "latitude": 41.8390388,
+        "longitude": 26.7361017
+      },
+      {
+        "id": 322,
+        "name": "MERİÇ",
+        "latitude": 41.6601869,
+        "longitude": 26.5648736
+      },
+      {
+        "id": 323,
+        "name": "MERKEZ",
+        "latitude": 41.6759327,
+        "longitude": 26.5587225
+      },
+      {
+        "id": 324,
+        "name": "SÜLOĞLU",
+        "latitude": 41.7656982,
+        "longitude": 26.9080072
+      },
+      {
+        "id": 325,
+        "name": "UZUNKÖPRÜ",
+        "latitude": 41.2960052,
+        "longitude": 26.6896238
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "ELAZIĞ",
+    "districts": [
+      {
+        "id": 326,
+        "name": "AĞIN",
+        "latitude": 38.9439088,
+        "longitude": 38.7139769
+      },
+      {
+        "id": 327,
+        "name": "ALACAKAYA",
+        "latitude": 38.4621679,
+        "longitude": 39.8625233
+      },
+      {
+        "id": 328,
+        "name": "ARICAK",
+        "latitude": 38.5634309,
+        "longitude": 40.134504
+      },
+      {
+        "id": 329,
+        "name": "BASKİL",
+        "latitude": 38.5676802,
+        "longitude": 38.8232458
+      },
+      {
+        "id": 330,
+        "name": "KARAKOÇAN",
+        "latitude": 38.9564458,
+        "longitude": 40.0380269
+      },
+      {
+        "id": 331,
+        "name": "KEBAN",
+        "latitude": 38.7943119,
+        "longitude": 38.7444419
+      },
+      {
+        "id": 332,
+        "name": "KOVANCILAR",
+        "latitude": 38.7189254,
+        "longitude": 39.8659125
+      },
+      {
+        "id": 333,
+        "name": "MADEN",
+        "latitude": 38.4012965,
+        "longitude": 39.66905
+      },
+      {
+        "id": 334,
+        "name": "MERKEZ",
+        "latitude": 38.6747164,
+        "longitude": 39.2227135
+      },
+      {
+        "id": 335,
+        "name": "PALU",
+        "latitude": 38.6934846,
+        "longitude": 39.9288811
+      },
+      {
+        "id": 336,
+        "name": "SİVRİCE",
+        "latitude": 38.4486928,
+        "longitude": 39.3068557
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "ERZİNCAN",
+    "districts": [
+      {
+        "id": 337,
+        "name": "ÇAYIRLI",
+        "latitude": 39.8040818,
+        "longitude": 40.0371836
+      },
+      {
+        "id": 338,
+        "name": "İLİÇ",
+        "latitude": 39.4721719,
+        "longitude": 38.5565288
+      },
+      {
+        "id": 339,
+        "name": "KEMAH",
+        "latitude": 39.6036254,
+        "longitude": 39.0336886
+      },
+      {
+        "id": 340,
+        "name": "KEMALİYE",
+        "latitude": 39.2620966,
+        "longitude": 38.4965266
+      },
+      {
+        "id": 341,
+        "name": "MERKEZ",
+        "latitude": 39.7467552,
+        "longitude": 39.49103
+      },
+      {
+        "id": 342,
+        "name": "OTLUKBELİ",
+        "latitude": 39.9719481,
+        "longitude": 40.0216762
+      },
+      {
+        "id": 343,
+        "name": "REFAHİYE",
+        "latitude": 39.9027528,
+        "longitude": 38.7681749
+      },
+      {
+        "id": 344,
+        "name": "TERCAN",
+        "latitude": 39.7764866,
+        "longitude": 40.383
+      },
+      {
+        "id": 345,
+        "name": "ÜZÜMLÜ",
+        "latitude": 39.7101148,
+        "longitude": 39.7010311
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "ERZURUM",
+    "districts": [
+      {
+        "id": 346,
+        "name": "AŞKALE",
+        "latitude": 39.9218496,
+        "longitude": 40.6826834
+      },
+      {
+        "id": 347,
+        "name": "AZİZİYE",
+        "latitude": 39.9454672,
+        "longitude": 41.1060051
+      },
+      {
+        "id": 348,
+        "name": "ÇAT",
+        "latitude": 39.6119487,
+        "longitude": 40.9774206
+      },
+      {
+        "id": 349,
+        "name": "HINIS",
+        "latitude": 39.3584857,
+        "longitude": 41.7003273
+      },
+      {
+        "id": 350,
+        "name": "HORASAN",
+        "latitude": 40.0407979,
+        "longitude": 42.1624501
+      },
+      {
+        "id": 351,
+        "name": "İSPİR",
+        "latitude": 40.4833781,
+        "longitude": 40.9999611
+      },
+      {
+        "id": 352,
+        "name": "KARAÇOBAN",
+        "latitude": 39.35049,
+        "longitude": 42.1116256
+      },
+      {
+        "id": 353,
+        "name": "KARAYAZI",
+        "latitude": 39.7016735,
+        "longitude": 42.1431214
+      },
+      {
+        "id": 354,
+        "name": "KÖPRÜKÖY",
+        "latitude": 39.9684663,
+        "longitude": 41.8681882
+      },
+      {
+        "id": 355,
+        "name": "NARMAN",
+        "latitude": 40.3452003,
+        "longitude": 41.871138
+      },
+      {
+        "id": 356,
+        "name": "OLTU",
+        "latitude": 40.5459405,
+        "longitude": 41.9959769
+      },
+      {
+        "id": 357,
+        "name": "OLUR",
+        "latitude": 40.8268183,
+        "longitude": 42.1332425
+      },
+      {
+        "id": 358,
+        "name": "PALANDÖKEN",
+        "latitude": 39.9318929,
+        "longitude": 41.1714826
+      },
+      {
+        "id": 359,
+        "name": "PASİNLER",
+        "latitude": 39.9773129,
+        "longitude": 41.674491
+      },
+      {
+        "id": 360,
+        "name": "PAZARYOLU",
+        "latitude": 40.4143067,
+        "longitude": 40.773831
+      },
+      {
+        "id": 361,
+        "name": "ŞENKAYA",
+        "latitude": 40.5611411,
+        "longitude": 42.3452549
+      },
+      {
+        "id": 362,
+        "name": "TEKMAN",
+        "latitude": 39.646746,
+        "longitude": 41.5093839
+      },
+      {
+        "id": 363,
+        "name": "TORTUM",
+        "latitude": 40.2970821,
+        "longitude": 41.5508252
+      },
+      {
+        "id": 364,
+        "name": "UZUNDERE",
+        "latitude": 40.5326825,
+        "longitude": 41.5483336
+      },
+      {
+        "id": 365,
+        "name": "YAKUTİYE",
+        "latitude": 39.9183266,
+        "longitude": 41.2793868
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "ESKİŞEHİR",
+    "districts": [
+      {
+        "id": 366,
+        "name": "ALPU",
+        "latitude": 39.7680249,
+        "longitude": 30.9541081
+      },
+      {
+        "id": 367,
+        "name": "BEYLİKOVA",
+        "latitude": 39.7042273,
+        "longitude": 31.1892522
+      },
+      {
+        "id": 368,
+        "name": "ÇİFTELER",
+        "latitude": 39.3757408,
+        "longitude": 31.0378663
+      },
+      {
+        "id": 369,
+        "name": "GÜNYÜZÜ",
+        "latitude": 39.3842744,
+        "longitude": 31.8096766
+      },
+      {
+        "id": 370,
+        "name": "HAN",
+        "latitude": 39.1584322,
+        "longitude": 30.8634395
+      },
+      {
+        "id": 371,
+        "name": "İNÖNÜ",
+        "latitude": 39.8160441,
+        "longitude": 30.1427534
+      },
+      {
+        "id": 372,
+        "name": "MAHMUDİYE",
+        "latitude": 39.4947036,
+        "longitude": 30.9875511
+      },
+      {
+        "id": 373,
+        "name": "MİHALGAZİ",
+        "latitude": 40.0263907,
+        "longitude": 30.5782251
+      },
+      {
+        "id": 374,
+        "name": "MİHALIÇÇIK",
+        "latitude": 39.8666422,
+        "longitude": 31.4960719
+      },
+      {
+        "id": 375,
+        "name": "ODUNPAZARI",
+        "latitude": 39.7655536,
+        "longitude": 30.5237649
+      },
+      {
+        "id": 376,
+        "name": "SARICAKAYA",
+        "latitude": 40.0389485,
+        "longitude": 30.6189477
+      },
+      {
+        "id": 377,
+        "name": "SEYİTGAZİ",
+        "latitude": 39.4443218,
+        "longitude": 30.6960183
+      },
+      {
+        "id": 378,
+        "name": "SİVRİHİSAR",
+        "latitude": 39.4510335,
+        "longitude": 31.5367967
+      },
+      {
+        "id": 379,
+        "name": "TEPEBAŞI",
+        "latitude": 39.7809893,
+        "longitude": 30.5140549
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "GAZİANTEP",
+    "districts": [
+      {
+        "id": 380,
+        "name": "ARABAN",
+        "latitude": 37.4252863,
+        "longitude": 37.6894188
+      },
+      {
+        "id": 381,
+        "name": "İSLAHİYE",
+        "latitude": 37.0306836,
+        "longitude": 36.6366559
+      },
+      {
+        "id": 382,
+        "name": "KARKAMIŞ",
+        "latitude": 36.8308329,
+        "longitude": 37.9997896
+      },
+      {
+        "id": 383,
+        "name": "NİZİP",
+        "latitude": 37.0012502,
+        "longitude": 37.7889478
+      },
+      {
+        "id": 384,
+        "name": "NURDAĞI",
+        "latitude": 37.1779131,
+        "longitude": 36.7409447
+      },
+      {
+        "id": 385,
+        "name": "OĞUZELİ",
+        "latitude": 36.9651081,
+        "longitude": 37.5085487
+      },
+      {
+        "id": 386,
+        "name": "ŞAHİNBEY",
+        "latitude": 37.0575903,
+        "longitude": 37.3794008
+      },
+      {
+        "id": 387,
+        "name": "ŞEHİTKAMİL",
+        "latitude": 37.0727587,
+        "longitude": 37.3949769
+      },
+      {
+        "id": 388,
+        "name": "YAVUZELİ",
+        "latitude": 37.3178676,
+        "longitude": 37.5669351
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "GİRESUN",
+    "districts": [
+      {
+        "id": 389,
+        "name": "ALUCRA",
+        "latitude": 40.319666,
+        "longitude": 38.7651849
+      },
+      {
+        "id": 390,
+        "name": "BULANCAK",
+        "latitude": 40.9389231,
+        "longitude": 38.2318776
+      },
+      {
+        "id": 391,
+        "name": "ÇAMOLUK",
+        "latitude": 40.1351681,
+        "longitude": 38.7339764
+      },
+      {
+        "id": 392,
+        "name": "ÇANAKÇI",
+        "latitude": 40.9169922,
+        "longitude": 39.0093156
+      },
+      {
+        "id": 393,
+        "name": "DERELİ",
+        "latitude": 40.7390401,
+        "longitude": 38.4491316
+      },
+      {
+        "id": 394,
+        "name": "DOĞANKENT",
+        "latitude": 40.8099176,
+        "longitude": 38.9147292
+      },
+      {
+        "id": 395,
+        "name": "ESPİYE",
+        "latitude": 40.9483226,
+        "longitude": 38.7117215
+      },
+      {
+        "id": 396,
+        "name": "EYNESİL",
+        "latitude": 41.0646879,
+        "longitude": 39.1434047
+      },
+      {
+        "id": 397,
+        "name": "GÖRELE",
+        "latitude": 41.0335207,
+        "longitude": 38.998624
+      },
+      {
+        "id": 398,
+        "name": "GÜCE",
+        "latitude": 40.8940305,
+        "longitude": 38.8080266
+      },
+      {
+        "id": 399,
+        "name": "KEŞAP",
+        "latitude": 40.9151484,
+        "longitude": 38.5138559
+      },
+      {
+        "id": 400,
+        "name": "MERKEZ",
+        "latitude": 40.8085703,
+        "longitude": 38.9171665
+      },
+      {
+        "id": 401,
+        "name": "PİRAZİZ",
+        "latitude": 40.9525735,
+        "longitude": 38.124757
+      },
+      {
+        "id": 402,
+        "name": "ŞEBİNKARAHİSAR",
+        "latitude": 40.2886007,
+        "longitude": 38.4236116
+      },
+      {
+        "id": 403,
+        "name": "TİREBOLU",
+        "latitude": 41.0072009,
+        "longitude": 38.8146309
+      },
+      {
+        "id": 404,
+        "name": "YAĞLIDERE",
+        "latitude": 40.8605351,
+        "longitude": 38.6251583
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "GÜMÜŞHANE",
+    "districts": [
+      {
+        "id": 405,
+        "name": "KELKİT",
+        "latitude": 40.1255234,
+        "longitude": 39.4359784
+      },
+      {
+        "id": 406,
+        "name": "KÖSE",
+        "latitude": 40.2097298,
+        "longitude": 39.6530012
+      },
+      {
+        "id": 407,
+        "name": "KÜRTÜN",
+        "latitude": 40.7018638,
+        "longitude": 39.0857106
+      },
+      {
+        "id": 408,
+        "name": "MERKEZ",
+        "latitude": 40.5582705,
+        "longitude": 39.2930102
+      },
+      {
+        "id": 409,
+        "name": "ŞİRAN",
+        "latitude": 40.1898258,
+        "longitude": 39.1252323
+      },
+      {
+        "id": 410,
+        "name": "TORUL",
+        "latitude": 40.557658,
+        "longitude": 39.2926361
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "HAKKARİ",
+    "districts": [
+      {
+        "id": 411,
+        "name": "ÇUKURCA",
+        "latitude": 37.2468187,
+        "longitude": 43.611042
+      },
+      {
+        "id": 412,
+        "name": "DERECİK",
+        "latitude": 37.0812795,
+        "longitude": 44.3119308
+      },
+      {
+        "id": 413,
+        "name": "MERKEZ",
+        "latitude": 37.5766959,
+        "longitude": 43.7377862
+      },
+      {
+        "id": 414,
+        "name": "ŞEMDİNLİ",
+        "latitude": 37.3067629,
+        "longitude": 44.5725083
+      },
+      {
+        "id": 415,
+        "name": "YÜKSEKOVA",
+        "latitude": 37.5717687,
+        "longitude": 44.2821698
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "HATAY",
+    "districts": [
+      {
+        "id": 416,
+        "name": "ALTINÖZÜ",
+        "latitude": 36.1143379,
+        "longitude": 36.2495604
+      },
+      {
+        "id": 417,
+        "name": "ANTAKYA",
+        "latitude": 36.2025574,
+        "longitude": 36.1640991
+      },
+      {
+        "id": 418,
+        "name": "ARSUZ",
+        "latitude": 36.4196254,
+        "longitude": 35.9905236
+      },
+      {
+        "id": 419,
+        "name": "BELEN",
+        "latitude": 36.4916742,
+        "longitude": 36.1944459
+      },
+      {
+        "id": 420,
+        "name": "DEFNE",
+        "latitude": 36.1951853,
+        "longitude": 36.1476639
+      },
+      {
+        "id": 421,
+        "name": "DÖRTYOL",
+        "latitude": 36.835312,
+        "longitude": 36.227408
+      },
+      {
+        "id": 422,
+        "name": "ERZİN",
+        "latitude": 36.9745888,
+        "longitude": 36.1304859
+      },
+      {
+        "id": 423,
+        "name": "HASSA",
+        "latitude": 36.8001098,
+        "longitude": 36.5172243
+      },
+      {
+        "id": 424,
+        "name": "İSKENDERUN",
+        "latitude": 36.5902266,
+        "longitude": 36.1710354
+      },
+      {
+        "id": 425,
+        "name": "KIRIKHAN",
+        "latitude": 36.4989553,
+        "longitude": 36.3621728
+      },
+      {
+        "id": 426,
+        "name": "KUMLU",
+        "latitude": 36.3647906,
+        "longitude": 36.4540903
+      },
+      {
+        "id": 427,
+        "name": "PAYAS",
+        "latitude": 36.7559322,
+        "longitude": 36.2151957
+      },
+      {
+        "id": 428,
+        "name": "REYHANLI",
+        "latitude": 36.2684483,
+        "longitude": 36.5672311
+      },
+      {
+        "id": 429,
+        "name": "SAMANDAĞ",
+        "latitude": 36.0851597,
+        "longitude": 35.9799375
+      },
+      {
+        "id": 430,
+        "name": "YAYLADAĞI",
+        "latitude": 35.9029545,
+        "longitude": 36.0625987
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "IĞDIR",
+    "districts": [
+      {
+        "id": 431,
+        "name": "ARALIK",
+        "latitude": 39.873699,
+        "longitude": 44.5160371
+      },
+      {
+        "id": 432,
+        "name": "KARAKOYUNLU",
+        "latitude": 39.9711462,
+        "longitude": 44.1736563
+      },
+      {
+        "id": 433,
+        "name": "MERKEZ",
+        "latitude": 36.370244,
+        "longitude": 30.2876043
+      },
+      {
+        "id": 434,
+        "name": "TUZLUCA",
+        "latitude": 40.0402158,
+        "longitude": 43.6637878
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "ISPARTA",
+    "districts": [
+      {
+        "id": 435,
+        "name": "AKSU",
+        "latitude": 37.7988945,
+        "longitude": 31.0711111
+      },
+      {
+        "id": 436,
+        "name": "ATABEY",
+        "latitude": 37.9509348,
+        "longitude": 30.6374073
+      },
+      {
+        "id": 437,
+        "name": "EĞİRDİR",
+        "latitude": 37.8741257,
+        "longitude": 30.8490411
+      },
+      {
+        "id": 438,
+        "name": "GELENDOST",
+        "latitude": 38.1214712,
+        "longitude": 31.0137107
+      },
+      {
+        "id": 439,
+        "name": "GÖNEN",
+        "latitude": 37.9575448,
+        "longitude": 30.5128626
+      },
+      {
+        "id": 440,
+        "name": "KEÇİBORLU",
+        "latitude": 37.9477345,
+        "longitude": 30.3070421
+      },
+      {
+        "id": 441,
+        "name": "MERKEZ",
+        "latitude": 37.7636722,
+        "longitude": 30.5550569
+      },
+      {
+        "id": 442,
+        "name": "SENİRKENT",
+        "latitude": 38.107803,
+        "longitude": 30.5503493
+      },
+      {
+        "id": 443,
+        "name": "SÜTÇÜLER",
+        "latitude": 37.4949942,
+        "longitude": 30.9805605
+      },
+      {
+        "id": 444,
+        "name": "ŞARKİKARAAĞAÇ",
+        "latitude": 38.080712,
+        "longitude": 31.3660929
+      },
+      {
+        "id": 445,
+        "name": "ULUBORLU",
+        "latitude": 38.0787411,
+        "longitude": 30.4491758
+      },
+      {
+        "id": 446,
+        "name": "YALVAÇ",
+        "latitude": 38.3002867,
+        "longitude": 31.1743457
+      },
+      {
+        "id": 447,
+        "name": "YENİŞARBADEMLİ",
+        "latitude": 37.7072694,
+        "longitude": 31.3878414
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "İSTANBUL",
+    "districts": [
+      {
+        "id": 448,
+        "name": "ADALAR",
+        "latitude": 40.8741659,
+        "longitude": 29.1293251
+      },
+      {
+        "id": 449,
+        "name": "ARNAVUTKÖY",
+        "latitude": 41.184471,
+        "longitude": 28.7412446
+      },
+      {
+        "id": 450,
+        "name": "ATAŞEHİR",
+        "latitude": 40.9929379,
+        "longitude": 29.1135187
+      },
+      {
+        "id": 451,
+        "name": "AVCILAR",
+        "latitude": 40.9799389,
+        "longitude": 28.7216689
+      },
+      {
+        "id": 452,
+        "name": "BAĞCILAR",
+        "latitude": 41.034547,
+        "longitude": 28.8567558
+      },
+      {
+        "id": 453,
+        "name": "BAHÇELİEVLER",
+        "latitude": 41.0030495,
+        "longitude": 28.8657701
+      },
+      {
+        "id": 454,
+        "name": "BAKIRKÖY",
+        "latitude": 40.9782585,
+        "longitude": 28.8744461
+      },
+      {
+        "id": 455,
+        "name": "BAŞAKŞEHİR",
+        "latitude": 41.1075794,
+        "longitude": 28.7950711
+      },
+      {
+        "id": 456,
+        "name": "BAYRAMPAŞA",
+        "latitude": 41.0345549,
+        "longitude": 28.9118417
+      },
+      {
+        "id": 457,
+        "name": "BEŞİKTAŞ",
+        "latitude": 41.0428465,
+        "longitude": 29.0075283
+      },
+      {
+        "id": 458,
+        "name": "BEYKOZ",
+        "latitude": 41.1343001,
+        "longitude": 29.0920378
+      },
+      {
+        "id": 459,
+        "name": "BEYLİKDÜZÜ",
+        "latitude": 41.0037541,
+        "longitude": 28.6372583
+      },
+      {
+        "id": 460,
+        "name": "BEYOĞLU",
+        "latitude": 41.0284233,
+        "longitude": 28.9736808
+      },
+      {
+        "id": 461,
+        "name": "BÜYÜKÇEKMECE",
+        "latitude": 41.021654,
+        "longitude": 28.579757
+      },
+      {
+        "id": 462,
+        "name": "ÇATALCA",
+        "latitude": 41.1436804,
+        "longitude": 28.4605154
+      },
+      {
+        "id": 463,
+        "name": "ÇEKMEKÖY",
+        "latitude": 41.0351579,
+        "longitude": 29.1739149
+      },
+      {
+        "id": 464,
+        "name": "ESENLER",
+        "latitude": 41.0376175,
+        "longitude": 28.8824519
+      },
+      {
+        "id": 465,
+        "name": "ESENYURT",
+        "latitude": 41.0342862,
+        "longitude": 28.6801113
+      },
+      {
+        "id": 466,
+        "name": "EYÜPSULTAN",
+        "latitude": 41.0478358,
+        "longitude": 28.9327383
+      },
+      {
+        "id": 467,
+        "name": "FATİH",
+        "latitude": 41.0192846,
+        "longitude": 28.9479296
+      },
+      {
+        "id": 468,
+        "name": "GAZİOSMANPAŞA",
+        "latitude": 41.0578305,
+        "longitude": 28.9122452
+      },
+      {
+        "id": 469,
+        "name": "GÜNGÖREN",
+        "latitude": 41.0252832,
+        "longitude": 28.8726498
+      },
+      {
+        "id": 470,
+        "name": "KADIKÖY",
+        "latitude": 40.9912955,
+        "longitude": 29.0245631
+      },
+      {
+        "id": 471,
+        "name": "KAĞITHANE",
+        "latitude": 41.0796544,
+        "longitude": 28.9731198
+      },
+      {
+        "id": 472,
+        "name": "KARTAL",
+        "latitude": 40.88858,
+        "longitude": 29.1856536
+      },
+      {
+        "id": 473,
+        "name": "KÜÇÜKÇEKMECE",
+        "latitude": 40.9918737,
+        "longitude": 28.7711956
+      },
+      {
+        "id": 474,
+        "name": "MALTEPE",
+        "latitude": 40.9247539,
+        "longitude": 29.1310782
+      },
+      {
+        "id": 475,
+        "name": "PENDİK",
+        "latitude": 40.8768715,
+        "longitude": 29.2349672
+      },
+      {
+        "id": 476,
+        "name": "SANCAKTEPE",
+        "latitude": 40.9905196,
+        "longitude": 29.2288624
+      },
+      {
+        "id": 477,
+        "name": "SARIYER",
+        "latitude": 41.1685803,
+        "longitude": 29.0572623
+      },
+      {
+        "id": 478,
+        "name": "SİLİVRİ",
+        "latitude": 41.0742476,
+        "longitude": 28.2481709
+      },
+      {
+        "id": 479,
+        "name": "SULTANBEYLİ",
+        "latitude": 40.9670242,
+        "longitude": 29.2671314
+      },
+      {
+        "id": 480,
+        "name": "SULTANGAZİ",
+        "latitude": 41.1043344,
+        "longitude": 28.8614367
+      },
+      {
+        "id": 481,
+        "name": "ŞİLE",
+        "latitude": 41.1744067,
+        "longitude": 29.6125216
+      },
+      {
+        "id": 482,
+        "name": "ŞİŞLİ",
+        "latitude": 41.0637891,
+        "longitude": 28.9831642
+      },
+      {
+        "id": 483,
+        "name": "TUZLA",
+        "latitude": 40.8161732,
+        "longitude": 29.3034194
+      },
+      {
+        "id": 484,
+        "name": "ÜMRANİYE",
+        "latitude": 41.0256362,
+        "longitude": 29.0963049
+      },
+      {
+        "id": 485,
+        "name": "ÜSKÜDAR",
+        "latitude": 41.0265498,
+        "longitude": 29.0151321
+      },
+      {
+        "id": 486,
+        "name": "ZEYTİNBURNU",
+        "latitude": 40.9898653,
+        "longitude": 28.9037467
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "İZMİR",
+    "districts": [
+      {
+        "id": 487,
+        "name": "ALİAĞA",
+        "latitude": 38.8034265,
+        "longitude": 26.9713731
+      },
+      {
+        "id": 488,
+        "name": "BALÇOVA",
+        "latitude": 38.3953128,
+        "longitude": 27.05787
+      },
+      {
+        "id": 489,
+        "name": "BAYINDIR",
+        "latitude": 38.212768,
+        "longitude": 27.6489919
+      },
+      {
+        "id": 490,
+        "name": "BAYRAKLI",
+        "latitude": 38.4639144,
+        "longitude": 27.1644029
+      },
+      {
+        "id": 491,
+        "name": "BERGAMA",
+        "latitude": 39.1189476,
+        "longitude": 27.1773642
+      },
+      {
+        "id": 492,
+        "name": "BEYDAĞ",
+        "latitude": 38.0870318,
+        "longitude": 28.2106924
+      },
+      {
+        "id": 493,
+        "name": "BORNOVA",
+        "latitude": 38.4661896,
+        "longitude": 27.2191942
+      },
+      {
+        "id": 494,
+        "name": "BUCA",
+        "latitude": 38.3834933,
+        "longitude": 27.1686508
+      },
+      {
+        "id": 495,
+        "name": "ÇEŞME",
+        "latitude": 38.3244044,
+        "longitude": 26.3029604
+      },
+      {
+        "id": 496,
+        "name": "ÇİĞLİ",
+        "latitude": 38.4916582,
+        "longitude": 27.0634346
+      },
+      {
+        "id": 497,
+        "name": "DİKİLİ",
+        "latitude": 39.0749706,
+        "longitude": 26.8892495
+      },
+      {
+        "id": 498,
+        "name": "FOÇA",
+        "latitude": 38.668916,
+        "longitude": 26.7547749
+      },
+      {
+        "id": 499,
+        "name": "GAZİEMİR",
+        "latitude": 38.3262756,
+        "longitude": 27.1399665
+      },
+      {
+        "id": 500,
+        "name": "GÜZELBAHÇE",
+        "latitude": 38.375516,
+        "longitude": 26.8755527
+      },
+      {
+        "id": 501,
+        "name": "KARABAĞLAR",
+        "latitude": 38.3865299,
+        "longitude": 27.134722
+      },
+      {
+        "id": 502,
+        "name": "KARABURUN",
+        "latitude": 38.6354423,
+        "longitude": 26.5098027
+      },
+      {
+        "id": 503,
+        "name": "KARŞIYAKA",
+        "latitude": 38.5034452,
+        "longitude": 27.1134554
+      },
+      {
+        "id": 504,
+        "name": "KEMALPAŞA",
+        "latitude": 38.4694649,
+        "longitude": 27.4002143
+      },
+      {
+        "id": 505,
+        "name": "KINIK",
+        "latitude": 39.0875983,
+        "longitude": 27.3804752
+      },
+      {
+        "id": 506,
+        "name": "KİRAZ",
+        "latitude": 38.230372,
+        "longitude": 28.2015786
+      },
+      {
+        "id": 507,
+        "name": "KONAK",
+        "latitude": 38.4187168,
+        "longitude": 27.1282675
+      },
+      {
+        "id": 508,
+        "name": "MENDERES",
+        "latitude": 38.2551566,
+        "longitude": 27.1381399
+      },
+      {
+        "id": 509,
+        "name": "MENEMEN",
+        "latitude": 38.6033618,
+        "longitude": 27.0764308
+      },
+      {
+        "id": 510,
+        "name": "NARLIDERE",
+        "latitude": 38.3954414,
+        "longitude": 27.0010982
+      },
+      {
+        "id": 511,
+        "name": "ÖDEMİŞ",
+        "latitude": 38.2220766,
+        "longitude": 27.9654515
+      },
+      {
+        "id": 512,
+        "name": "SEFERİHİSAR",
+        "latitude": 38.1950292,
+        "longitude": 26.8342193
+      },
+      {
+        "id": 513,
+        "name": "SELÇUK",
+        "latitude": 37.9479646,
+        "longitude": 27.3685018
+      },
+      {
+        "id": 514,
+        "name": "TİRE",
+        "latitude": 38.089497,
+        "longitude": 27.7318214
+      },
+      {
+        "id": 515,
+        "name": "TORBALI",
+        "latitude": 38.1700242,
+        "longitude": 27.3475609
+      },
+      {
+        "id": 516,
+        "name": "URLA",
+        "latitude": 38.3228184,
+        "longitude": 26.7672998
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "KAHRAMANMARAŞ",
+    "districts": [
+      {
+        "id": 517,
+        "name": "AFŞİN",
+        "latitude": 38.2438548,
+        "longitude": 36.9152873
+      },
+      {
+        "id": 518,
+        "name": "ANDIRIN",
+        "latitude": 37.5750172,
+        "longitude": 36.355248
+      },
+      {
+        "id": 519,
+        "name": "ÇAĞLAYANCERİT",
+        "latitude": 37.7499656,
+        "longitude": 37.2927846
+      },
+      {
+        "id": 520,
+        "name": "DULKADİROĞLU",
+        "latitude": 37.5797742,
+        "longitude": 36.93124
+      },
+      {
+        "id": 521,
+        "name": "EKİNÖZÜ",
+        "latitude": 38.0606689,
+        "longitude": 37.1894147
+      },
+      {
+        "id": 522,
+        "name": "ELBİSTAN",
+        "latitude": 38.2022294,
+        "longitude": 37.1903006
+      },
+      {
+        "id": 523,
+        "name": "GÖKSUN",
+        "latitude": 38.0213126,
+        "longitude": 36.4945631
+      },
+      {
+        "id": 524,
+        "name": "NURHAK",
+        "latitude": 37.9661475,
+        "longitude": 37.4421885
+      },
+      {
+        "id": 525,
+        "name": "ONİKİŞUBAT",
+        "latitude": 37.5777575,
+        "longitude": 36.923735
+      },
+      {
+        "id": 526,
+        "name": "PAZARCIK",
+        "latitude": 37.4908476,
+        "longitude": 37.2899692
+      },
+      {
+        "id": 527,
+        "name": "TÜRKOĞLU",
+        "latitude": 37.3754351,
+        "longitude": 36.862
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "KARABÜK",
+    "districts": [
+      {
+        "id": 528,
+        "name": "EFLANİ",
+        "latitude": 41.4229445,
+        "longitude": 32.9581882
+      },
+      {
+        "id": 529,
+        "name": "ESKİPAZAR",
+        "latitude": 40.9567583,
+        "longitude": 32.5335032
+      },
+      {
+        "id": 530,
+        "name": "MERKEZ",
+        "latitude": 41.2611265,
+        "longitude": 32.3467242
+      },
+      {
+        "id": 531,
+        "name": "OVACIK",
+        "latitude": 41.0758865,
+        "longitude": 32.9200088
+      },
+      {
+        "id": 532,
+        "name": "SAFRANBOLU",
+        "latitude": 41.2456658,
+        "longitude": 32.6929575
+      },
+      {
+        "id": 533,
+        "name": "YENİCE",
+        "latitude": 41.2006661,
+        "longitude": 32.3279252
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "KARAMAN",
+    "districts": [
+      {
+        "id": 534,
+        "name": "AYRANCI",
+        "latitude": 37.3710613,
+        "longitude": 33.6662614
+      },
+      {
+        "id": 535,
+        "name": "BAŞYAYLA",
+        "latitude": 36.7530306,
+        "longitude": 32.6798489
+      },
+      {
+        "id": 536,
+        "name": "ERMENEK",
+        "latitude": 36.6389037,
+        "longitude": 32.8888721
+      },
+      {
+        "id": 537,
+        "name": "KAZIMKARABEKİR",
+        "latitude": 37.2265254,
+        "longitude": 32.9582567
+      },
+      {
+        "id": 538,
+        "name": "MERKEZ",
+        "latitude": 36.5023574,
+        "longitude": 32.8595579
+      },
+      {
+        "id": 539,
+        "name": "SARIVELİLER",
+        "latitude": 36.6985256,
+        "longitude": 32.618221
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "KARS",
+    "districts": [
+      {
+        "id": 540,
+        "name": "AKYAKA",
+        "latitude": 40.7398464,
+        "longitude": 43.6234121
+      },
+      {
+        "id": 541,
+        "name": "ARPAÇAY",
+        "latitude": 40.603701,
+        "longitude": 43.6923111
+      },
+      {
+        "id": 542,
+        "name": "DİGOR",
+        "latitude": 40.3765095,
+        "longitude": 43.4119469
+      },
+      {
+        "id": 543,
+        "name": "KAĞIZMAN",
+        "latitude": 40.140677,
+        "longitude": 43.1204632
+      },
+      {
+        "id": 544,
+        "name": "MERKEZ",
+        "latitude": 40.6108796,
+        "longitude": 43.101591
+      },
+      {
+        "id": 545,
+        "name": "SARIKAMIŞ",
+        "latitude": 40.33589,
+        "longitude": 42.5769437
+      },
+      {
+        "id": 546,
+        "name": "SELİM",
+        "latitude": 40.4335708,
+        "longitude": 42.8041106
+      },
+      {
+        "id": 547,
+        "name": "SUSUZ",
+        "latitude": 40.7792267,
+        "longitude": 43.1286876
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "KASTAMONU",
+    "districts": [
+      {
+        "id": 548,
+        "name": "ABANA",
+        "latitude": 41.9785014,
+        "longitude": 34.0077229
+      },
+      {
+        "id": 549,
+        "name": "AĞLI",
+        "latitude": 41.6871527,
+        "longitude": 33.5537946
+      },
+      {
+        "id": 550,
+        "name": "ARAÇ",
+        "latitude": 41.2412014,
+        "longitude": 33.324933
+      },
+      {
+        "id": 551,
+        "name": "AZDAVAY",
+        "latitude": 41.6420759,
+        "longitude": 33.3009356
+      },
+      {
+        "id": 552,
+        "name": "BOZKURT",
+        "latitude": 41.958798,
+        "longitude": 34.0126284
+      },
+      {
+        "id": 553,
+        "name": "CİDE",
+        "latitude": 41.8915711,
+        "longitude": 33.003712
+      },
+      {
+        "id": 554,
+        "name": "ÇATALZEYTİN",
+        "latitude": 41.9531105,
+        "longitude": 34.2226751
+      },
+      {
+        "id": 555,
+        "name": "DADAY",
+        "latitude": 41.4751559,
+        "longitude": 33.4637485
+      },
+      {
+        "id": 556,
+        "name": "DEVREKANİ",
+        "latitude": 41.6025639,
+        "longitude": 33.8370923
+      },
+      {
+        "id": 557,
+        "name": "DOĞANYURT",
+        "latitude": 42.005597,
+        "longitude": 33.4604573
+      },
+      {
+        "id": 558,
+        "name": "HANÖNÜ",
+        "latitude": 41.6255724,
+        "longitude": 34.4680011
+      },
+      {
+        "id": 559,
+        "name": "İHSANGAZİ",
+        "latitude": 41.2040122,
+        "longitude": 33.5559175
+      },
+      {
+        "id": 560,
+        "name": "İNEBOLU",
+        "latitude": 41.9785763,
+        "longitude": 33.7599031
+      },
+      {
+        "id": 561,
+        "name": "KÜRE",
+        "latitude": 41.8058822,
+        "longitude": 33.710262
+      },
+      {
+        "id": 562,
+        "name": "MERKEZ",
+        "latitude": 41.8121236,
+        "longitude": 33.2343406
+      },
+      {
+        "id": 563,
+        "name": "PINARBAŞI",
+        "latitude": 41.6036031,
+        "longitude": 33.1108755
+      },
+      {
+        "id": 564,
+        "name": "SEYDİLER",
+        "latitude": 41.618845,
+        "longitude": 33.7186254
+      },
+      {
+        "id": 565,
+        "name": "ŞENPAZAR",
+        "latitude": 41.8085991,
+        "longitude": 33.2328731
+      },
+      {
+        "id": 566,
+        "name": "TAŞKÖPRÜ",
+        "latitude": 41.5074775,
+        "longitude": 34.2128338
+      },
+      {
+        "id": 567,
+        "name": "TOSYA",
+        "latitude": 41.0164957,
+        "longitude": 34.0386079
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "KAYSERİ",
+    "districts": [
+      {
+        "id": 568,
+        "name": "AKKIŞLA",
+        "latitude": 39.0014628,
+        "longitude": 36.17099
+      },
+      {
+        "id": 569,
+        "name": "BÜNYAN",
+        "latitude": 38.8458209,
+        "longitude": 35.8577439
+      },
+      {
+        "id": 570,
+        "name": "DEVELİ",
+        "latitude": 38.3879285,
+        "longitude": 35.4900997
+      },
+      {
+        "id": 571,
+        "name": "FELAHİYE",
+        "latitude": 39.090713,
+        "longitude": 35.5674921
+      },
+      {
+        "id": 572,
+        "name": "HACILAR",
+        "latitude": 38.6442696,
+        "longitude": 35.4497656
+      },
+      {
+        "id": 573,
+        "name": "İNCESU",
+        "latitude": 38.6288106,
+        "longitude": 35.1964899
+      },
+      {
+        "id": 574,
+        "name": "KOCASİNAN",
+        "latitude": 38.7362583,
+        "longitude": 35.4949806
+      },
+      {
+        "id": 575,
+        "name": "MELİKGAZİ",
+        "latitude": 38.7199062,
+        "longitude": 35.5056623
+      },
+      {
+        "id": 576,
+        "name": "ÖZVATAN",
+        "latitude": 39.1059259,
+        "longitude": 35.6992083
+      },
+      {
+        "id": 577,
+        "name": "PINARBAŞI",
+        "latitude": 38.7214464,
+        "longitude": 36.3941324
+      },
+      {
+        "id": 578,
+        "name": "SARIOĞLAN",
+        "latitude": 39.07706,
+        "longitude": 35.9672492
+      },
+      {
+        "id": 579,
+        "name": "SARIZ",
+        "latitude": 38.4802377,
+        "longitude": 36.4970264
+      },
+      {
+        "id": 580,
+        "name": "TALAS",
+        "latitude": 38.6908169,
+        "longitude": 35.5518755
+      },
+      {
+        "id": 581,
+        "name": "TOMARZA",
+        "latitude": 38.4476867,
+        "longitude": 35.8009143
+      },
+      {
+        "id": 582,
+        "name": "YAHYALI",
+        "latitude": 38.1003432,
+        "longitude": 35.3541006
+      },
+      {
+        "id": 583,
+        "name": "YEŞİLHİSAR",
+        "latitude": 38.3653065,
+        "longitude": 35.0843743
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "KIRIKKALE",
+    "districts": [
+      {
+        "id": 584,
+        "name": "BAHŞILI",
+        "latitude": 39.813252,
+        "longitude": 33.4717917
+      },
+      {
+        "id": 585,
+        "name": "BALIŞEYH",
+        "latitude": 39.9097195,
+        "longitude": 33.7183432
+      },
+      {
+        "id": 586,
+        "name": "ÇELEBİ",
+        "latitude": 39.4636988,
+        "longitude": 33.5244142
+      },
+      {
+        "id": 587,
+        "name": "DELİCE",
+        "latitude": 39.9455172,
+        "longitude": 34.0312969
+      },
+      {
+        "id": 588,
+        "name": "KARAKEÇİLİ",
+        "latitude": 39.5932138,
+        "longitude": 33.3780028
+      },
+      {
+        "id": 589,
+        "name": "KESKİN",
+        "latitude": 39.673994,
+        "longitude": 33.615167
+      },
+      {
+        "id": 590,
+        "name": "MERKEZ",
+        "latitude": 39.8850753,
+        "longitude": 33.5785308
+      },
+      {
+        "id": 591,
+        "name": "SULAKYURT",
+        "latitude": 40.1576767,
+        "longitude": 33.7156669
+      },
+      {
+        "id": 592,
+        "name": "YAHŞİHAN",
+        "latitude": 39.8497536,
+        "longitude": 33.452421
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "KIRKLARELİ",
+    "districts": [
+      {
+        "id": 593,
+        "name": "BABAESKİ",
+        "latitude": 41.4302616,
+        "longitude": 27.0917789
+      },
+      {
+        "id": 594,
+        "name": "DEMİRKÖY",
+        "latitude": 41.8241512,
+        "longitude": 27.7651465
+      },
+      {
+        "id": 595,
+        "name": "KOFÇAZ",
+        "latitude": 41.9449622,
+        "longitude": 27.1578543
+      },
+      {
+        "id": 596,
+        "name": "LÜLEBURGAZ",
+        "latitude": 41.4041358,
+        "longitude": 27.3554651
+      },
+      {
+        "id": 597,
+        "name": "MERKEZ",
+        "latitude": 41.7370223,
+        "longitude": 27.2235523
+      },
+      {
+        "id": 598,
+        "name": "PEHLİVANKÖY",
+        "latitude": 41.3460175,
+        "longitude": 26.9181588
+      },
+      {
+        "id": 599,
+        "name": "PINARHİSAR",
+        "latitude": 41.6254954,
+        "longitude": 27.5157753
+      },
+      {
+        "id": 600,
+        "name": "VİZE",
+        "latitude": 41.5728684,
+        "longitude": 27.7670379
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "KIRŞEHİR",
+    "districts": [
+      {
+        "id": 601,
+        "name": "AKÇAKENT",
+        "latitude": 39.6250244,
+        "longitude": 34.0962165
+      },
+      {
+        "id": 602,
+        "name": "AKPINAR",
+        "latitude": 39.4479684,
+        "longitude": 33.9639275
+      },
+      {
+        "id": 603,
+        "name": "BOZTEPE",
+        "latitude": 39.2716145,
+        "longitude": 34.2639915
+      },
+      {
+        "id": 604,
+        "name": "ÇİÇEKDAĞI",
+        "latitude": 39.6035963,
+        "longitude": 34.4158032
+      },
+      {
+        "id": 605,
+        "name": "KAMAN",
+        "latitude": 39.3588984,
+        "longitude": 33.7243959
+      },
+      {
+        "id": 606,
+        "name": "MERKEZ",
+        "latitude": 39.1461142,
+        "longitude": 34.1605587
+      },
+      {
+        "id": 607,
+        "name": "MUCUR",
+        "latitude": 39.0598745,
+        "longitude": 34.3800057
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "KİLİS",
+    "districts": [
+      {
+        "id": 608,
+        "name": "ELBEYLİ",
+        "latitude": 36.6750392,
+        "longitude": 37.4668663
+      },
+      {
+        "id": 609,
+        "name": "MERKEZ",
+        "latitude": 36.7165552,
+        "longitude": 37.1146069
+      },
+      {
+        "id": 610,
+        "name": "MUSABEYLİ",
+        "latitude": 36.8861294,
+        "longitude": 36.9155864
+      },
+      {
+        "id": 611,
+        "name": "POLATELİ",
+        "latitude": 36.8408425,
+        "longitude": 37.1428787
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "KOCAELİ",
+    "districts": [
+      {
+        "id": 612,
+        "name": "BAŞİSKELE",
+        "latitude": 40.7129276,
+        "longitude": 29.9286975
+      },
+      {
+        "id": 613,
+        "name": "ÇAYIROVA",
+        "latitude": 40.8105337,
+        "longitude": 29.3473731
+      },
+      {
+        "id": 614,
+        "name": "DARICA",
+        "latitude": 40.7914044,
+        "longitude": 29.3919092
+      },
+      {
+        "id": 615,
+        "name": "DERİNCE",
+        "latitude": 40.7574495,
+        "longitude": 29.8307628
+      },
+      {
+        "id": 616,
+        "name": "DİLOVASI",
+        "latitude": 40.7756061,
+        "longitude": 29.5260959
+      },
+      {
+        "id": 617,
+        "name": "GEBZE",
+        "latitude": 40.8006696,
+        "longitude": 29.431767
+      },
+      {
+        "id": 618,
+        "name": "GÖLCÜK",
+        "latitude": 40.7169247,
+        "longitude": 29.819588
+      },
+      {
+        "id": 619,
+        "name": "İZMİT",
+        "latitude": 40.7721138,
+        "longitude": 29.9505623
+      },
+      {
+        "id": 620,
+        "name": "KANDIRA",
+        "latitude": 41.0703914,
+        "longitude": 30.1523298
+      },
+      {
+        "id": 621,
+        "name": "KARAMÜRSEL",
+        "latitude": 40.6912501,
+        "longitude": 29.6165859
+      },
+      {
+        "id": 622,
+        "name": "KARTEPE",
+        "latitude": 40.7454357,
+        "longitude": 30.0112827
+      },
+      {
+        "id": 623,
+        "name": "KÖRFEZ",
+        "latitude": 40.760756,
+        "longitude": 29.7839402
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "KONYA",
+    "districts": [
+      {
+        "id": 624,
+        "name": "AHIRLI",
+        "latitude": 37.2387107,
+        "longitude": 32.1189472
+      },
+      {
+        "id": 625,
+        "name": "AKÖREN",
+        "latitude": 37.4523288,
+        "longitude": 32.3725238
+      },
+      {
+        "id": 626,
+        "name": "AKŞEHİR",
+        "latitude": 38.3588503,
+        "longitude": 31.4201959
+      },
+      {
+        "id": 627,
+        "name": "ALTINEKİN",
+        "latitude": 38.3073063,
+        "longitude": 32.8691468
+      },
+      {
+        "id": 628,
+        "name": "BEYŞEHİR",
+        "latitude": 37.6802288,
+        "longitude": 31.7228355
+      },
+      {
+        "id": 629,
+        "name": "BOZKIR",
+        "latitude": 37.1898741,
+        "longitude": 32.2472016
+      },
+      {
+        "id": 630,
+        "name": "CİHANBEYLİ",
+        "latitude": 38.6589897,
+        "longitude": 32.9237305
+      },
+      {
+        "id": 631,
+        "name": "ÇELTİK",
+        "latitude": 39.0015698,
+        "longitude": 31.8468315
+      },
+      {
+        "id": 632,
+        "name": "ÇUMRA",
+        "latitude": 37.5720111,
+        "longitude": 32.7845981
+      },
+      {
+        "id": 633,
+        "name": "DERBENT",
+        "latitude": 38.0137463,
+        "longitude": 32.0172472
+      },
+      {
+        "id": 634,
+        "name": "DEREBUCAK",
+        "latitude": 37.3915007,
+        "longitude": 31.5106783
+      },
+      {
+        "id": 635,
+        "name": "DOĞANHİSAR",
+        "latitude": 38.1460169,
+        "longitude": 31.6768638
+      },
+      {
+        "id": 636,
+        "name": "EMİRGAZİ",
+        "latitude": 37.9035491,
+        "longitude": 33.8359535
+      },
+      {
+        "id": 637,
+        "name": "EREĞLİ",
+        "latitude": 37.5140718,
+        "longitude": 34.0473423
+      },
+      {
+        "id": 638,
+        "name": "GÜNEYSINIR",
+        "latitude": 37.2980654,
+        "longitude": 32.7211413
+      },
+      {
+        "id": 639,
+        "name": "HADİM",
+        "latitude": 36.9860893,
+        "longitude": 32.4558036
+      },
+      {
+        "id": 640,
+        "name": "HALKAPINAR",
+        "latitude": 37.4334972,
+        "longitude": 34.1866052
+      },
+      {
+        "id": 641,
+        "name": "HÜYÜK",
+        "latitude": 37.9547763,
+        "longitude": 31.5973318
+      },
+      {
+        "id": 642,
+        "name": "ILGIN",
+        "latitude": 38.281774,
+        "longitude": 31.9178668
+      },
+      {
+        "id": 643,
+        "name": "KADINHANI",
+        "latitude": 38.2400504,
+        "longitude": 32.2122055
+      },
+      {
+        "id": 644,
+        "name": "KARAPINAR",
+        "latitude": 37.7177584,
+        "longitude": 33.5476273
+      },
+      {
+        "id": 645,
+        "name": "KARATAY",
+        "latitude": 37.8710438,
+        "longitude": 32.5030448
+      },
+      {
+        "id": 646,
+        "name": "KULU",
+        "latitude": 39.0370572,
+        "longitude": 33.028629
+      },
+      {
+        "id": 647,
+        "name": "MERAM",
+        "latitude": 37.8679527,
+        "longitude": 32.4946514
+      },
+      {
+        "id": 648,
+        "name": "SARAYÖNÜ",
+        "latitude": 38.25588,
+        "longitude": 32.4040067
+      },
+      {
+        "id": 649,
+        "name": "SELÇUKLU",
+        "latitude": 37.8768663,
+        "longitude": 32.4873945
+      },
+      {
+        "id": 650,
+        "name": "SEYDİŞEHİR",
+        "latitude": 37.4193713,
+        "longitude": 31.8483332
+      },
+      {
+        "id": 651,
+        "name": "TAŞKENT",
+        "latitude": 36.9239246,
+        "longitude": 32.4926174
+      },
+      {
+        "id": 652,
+        "name": "TUZLUKÇU",
+        "latitude": 38.4729231,
+        "longitude": 31.6270612
+      },
+      {
+        "id": 653,
+        "name": "YALIHÜYÜK",
+        "latitude": 37.3005707,
+        "longitude": 32.0854194
+      },
+      {
+        "id": 654,
+        "name": "YUNAK",
+        "latitude": 38.8180038,
+        "longitude": 32.0139588
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "KÜTAHYA",
+    "districts": [
+      {
+        "id": 655,
+        "name": "ALTINTAŞ",
+        "latitude": 39.0603529,
+        "longitude": 30.1075757
+      },
+      {
+        "id": 656,
+        "name": "ASLANAPA",
+        "latitude": 39.2152231,
+        "longitude": 29.869627
+      },
+      {
+        "id": 657,
+        "name": "ÇAVDARHİSAR",
+        "latitude": 39.1943854,
+        "longitude": 29.619524
+      },
+      {
+        "id": 658,
+        "name": "DOMANİÇ",
+        "latitude": 39.8014005,
+        "longitude": 29.6118544
+      },
+      {
+        "id": 659,
+        "name": "DUMLUPINAR",
+        "latitude": 38.8543635,
+        "longitude": 29.9776411
+      },
+      {
+        "id": 660,
+        "name": "EMET",
+        "latitude": 39.341462,
+        "longitude": 29.2585932
+      },
+      {
+        "id": 661,
+        "name": "GEDİZ",
+        "latitude": 38.9898441,
+        "longitude": 29.3939571
+      },
+      {
+        "id": 662,
+        "name": "HİSARCIK",
+        "latitude": 39.2505098,
+        "longitude": 29.2312912
+      },
+      {
+        "id": 663,
+        "name": "MERKEZ",
+        "latitude": 39.4199106,
+        "longitude": 29.9857886
+      },
+      {
+        "id": 664,
+        "name": "PAZARLAR",
+        "latitude": 38.9946284,
+        "longitude": 29.1231223
+      },
+      {
+        "id": 665,
+        "name": "SİMAV",
+        "latitude": 39.0886747,
+        "longitude": 28.9800147
+      },
+      {
+        "id": 666,
+        "name": "ŞAPHANE",
+        "latitude": 39.0254087,
+        "longitude": 29.2199543
+      },
+      {
+        "id": 667,
+        "name": "TAVŞANLI",
+        "latitude": 39.5402183,
+        "longitude": 29.4863407
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "MALATYA",
+    "districts": [
+      {
+        "id": 668,
+        "name": "AKÇADAĞ",
+        "latitude": 38.2908815,
+        "longitude": 38.0444592
+      },
+      {
+        "id": 669,
+        "name": "ARAPGİR",
+        "latitude": 39.0422423,
+        "longitude": 38.4898342
+      },
+      {
+        "id": 670,
+        "name": "ARGUVAN",
+        "latitude": 38.7820616,
+        "longitude": 38.2642877
+      },
+      {
+        "id": 671,
+        "name": "BATTALGAZİ",
+        "latitude": 38.4250492,
+        "longitude": 38.3654977
+      },
+      {
+        "id": 672,
+        "name": "DARENDE",
+        "latitude": 38.5573096,
+        "longitude": 37.4926521
+      },
+      {
+        "id": 673,
+        "name": "DOĞANŞEHİR",
+        "latitude": 38.0934102,
+        "longitude": 37.8784394
+      },
+      {
+        "id": 674,
+        "name": "DOĞANYOL",
+        "latitude": 38.3099516,
+        "longitude": 39.0380774
+      },
+      {
+        "id": 675,
+        "name": "HEKİMHAN",
+        "latitude": 38.810719,
+        "longitude": 37.9277742
+      },
+      {
+        "id": 676,
+        "name": "KALE",
+        "latitude": 38.4174951,
+        "longitude": 38.7687105
+      },
+      {
+        "id": 677,
+        "name": "KULUNCAK",
+        "latitude": 38.8848581,
+        "longitude": 37.6707415
+      },
+      {
+        "id": 678,
+        "name": "PÜTÜRGE",
+        "latitude": 38.1973443,
+        "longitude": 38.8702321
+      },
+      {
+        "id": 679,
+        "name": "YAZIHAN",
+        "latitude": 38.5957628,
+        "longitude": 38.1816948
+      },
+      {
+        "id": 680,
+        "name": "YEŞİLYURT",
+        "latitude": 38.2954882,
+        "longitude": 38.2474518
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "MANİSA",
+    "districts": [
+      {
+        "id": 681,
+        "name": "AHMETLİ",
+        "latitude": 38.5203042,
+        "longitude": 27.9385751
+      },
+      {
+        "id": 682,
+        "name": "AKHİSAR",
+        "latitude": 38.9240528,
+        "longitude": 27.8401895
+      },
+      {
+        "id": 683,
+        "name": "ALAŞEHİR",
+        "latitude": 38.3507471,
+        "longitude": 28.516575
+      },
+      {
+        "id": 684,
+        "name": "DEMİRCİ",
+        "latitude": 39.0474167,
+        "longitude": 28.6583675
+      },
+      {
+        "id": 685,
+        "name": "GÖLMARMARA",
+        "latitude": 38.7121874,
+        "longitude": 27.9157
+      },
+      {
+        "id": 686,
+        "name": "GÖRDES",
+        "latitude": 38.9330357,
+        "longitude": 28.2886492
+      },
+      {
+        "id": 687,
+        "name": "KIRKAĞAÇ",
+        "latitude": 39.1155007,
+        "longitude": 27.6859781
+      },
+      {
+        "id": 688,
+        "name": "KÖPRÜBAŞI",
+        "latitude": 38.7480227,
+        "longitude": 28.4029532
+      },
+      {
+        "id": 689,
+        "name": "KULA",
+        "latitude": 38.5468907,
+        "longitude": 28.6474338
+      },
+      {
+        "id": 690,
+        "name": "SALİHLİ",
+        "latitude": 38.4829405,
+        "longitude": 28.1309046
+      },
+      {
+        "id": 691,
+        "name": "SARIGÖL",
+        "latitude": 38.2382254,
+        "longitude": 28.6965768
+      },
+      {
+        "id": 692,
+        "name": "SARUHANLI",
+        "latitude": 38.7327408,
+        "longitude": 27.577392
+      },
+      {
+        "id": 693,
+        "name": "SELENDİ",
+        "latitude": 38.7434311,
+        "longitude": 28.8702081
+      },
+      {
+        "id": 694,
+        "name": "SOMA",
+        "latitude": 39.1987193,
+        "longitude": 27.6241754
+      },
+      {
+        "id": 695,
+        "name": "ŞEHZADELER",
+        "latitude": 38.6458586,
+        "longitude": 27.502838
+      },
+      {
+        "id": 696,
+        "name": "TURGUTLU",
+        "latitude": 38.5000458,
+        "longitude": 27.7084176
+      },
+      {
+        "id": 697,
+        "name": "YUNUSEMRE",
+        "latitude": 38.6086543,
+        "longitude": 27.4194561
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "MARDİN",
+    "districts": [
+      {
+        "id": 698,
+        "name": "ARTUKLU",
+        "latitude": 37.3209802,
+        "longitude": 40.7251295
+      },
+      {
+        "id": 699,
+        "name": "DARGEÇİT",
+        "latitude": 37.5459484,
+        "longitude": 41.7206012
+      },
+      {
+        "id": 700,
+        "name": "DERİK",
+        "latitude": 37.3646976,
+        "longitude": 40.2698834
+      },
+      {
+        "id": 701,
+        "name": "KIZILTEPE",
+        "latitude": 37.1916551,
+        "longitude": 40.5847974
+      },
+      {
+        "id": 702,
+        "name": "MAZIDAĞI",
+        "latitude": 37.4773211,
+        "longitude": 40.4864914
+      },
+      {
+        "id": 703,
+        "name": "MİDYAT",
+        "latitude": 37.4152689,
+        "longitude": 41.3733131
+      },
+      {
+        "id": 704,
+        "name": "NUSAYBİN",
+        "latitude": 37.0691755,
+        "longitude": 41.2164671
+      },
+      {
+        "id": 705,
+        "name": "ÖMERLİ",
+        "latitude": 37.402127,
+        "longitude": 40.9538832
+      },
+      {
+        "id": 706,
+        "name": "SAVUR",
+        "latitude": 37.5368396,
+        "longitude": 40.8873746
+      },
+      {
+        "id": 707,
+        "name": "YEŞİLLİ",
+        "latitude": 37.3396064,
+        "longitude": 40.8230064
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "MERSİN",
+    "districts": [
+      {
+        "id": 708,
+        "name": "AKDENİZ",
+        "latitude": 36.802059,
+        "longitude": 34.6332105
+      },
+      {
+        "id": 709,
+        "name": "ANAMUR",
+        "latitude": 36.080323,
+        "longitude": 32.8312106
+      },
+      {
+        "id": 710,
+        "name": "AYDINCIK",
+        "latitude": 36.1452033,
+        "longitude": 33.3224232
+      },
+      {
+        "id": 711,
+        "name": "BOZYAZI",
+        "latitude": 36.1048224,
+        "longitude": 32.9742864
+      },
+      {
+        "id": 712,
+        "name": "ÇAMLIYAYLA",
+        "latitude": 37.1665396,
+        "longitude": 34.5934427
+      },
+      {
+        "id": 713,
+        "name": "ERDEMLİ",
+        "latitude": 36.6057089,
+        "longitude": 34.3102872
+      },
+      {
+        "id": 714,
+        "name": "GÜLNAR",
+        "latitude": 36.3386638,
+        "longitude": 33.3990129
+      },
+      {
+        "id": 715,
+        "name": "MEZİTLİ",
+        "latitude": 36.7495289,
+        "longitude": 34.5307018
+      },
+      {
+        "id": 716,
+        "name": "MUT",
+        "latitude": 36.6434207,
+        "longitude": 33.437263
+      },
+      {
+        "id": 717,
+        "name": "SİLİFKE",
+        "latitude": 36.3778166,
+        "longitude": 33.9260372
+      },
+      {
+        "id": 718,
+        "name": "TARSUS",
+        "latitude": 36.9164834,
+        "longitude": 34.895149
+      },
+      {
+        "id": 719,
+        "name": "TOROSLAR",
+        "latitude": 36.8208212,
+        "longitude": 34.6104636
+      },
+      {
+        "id": 720,
+        "name": "YENİŞEHİR",
+        "latitude": 36.7822772,
+        "longitude": 34.5924486
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "MUĞLA",
+    "districts": [
+      {
+        "id": 721,
+        "name": "BODRUM",
+        "latitude": 37.0343987,
+        "longitude": 27.430651
+      },
+      {
+        "id": 722,
+        "name": "DALAMAN",
+        "latitude": 36.7672142,
+        "longitude": 28.8002737
+      },
+      {
+        "id": 723,
+        "name": "DATÇA",
+        "latitude": 36.7263403,
+        "longitude": 27.6873855
+      },
+      {
+        "id": 724,
+        "name": "FETHİYE",
+        "latitude": 36.6221154,
+        "longitude": 29.1153384
+      },
+      {
+        "id": 725,
+        "name": "KAVAKLIDERE",
+        "latitude": 37.4456315,
+        "longitude": 28.364925
+      },
+      {
+        "id": 726,
+        "name": "KÖYCEĞİZ",
+        "latitude": 36.958501,
+        "longitude": 28.6889436
+      },
+      {
+        "id": 727,
+        "name": "MARMARİS",
+        "latitude": 36.8522547,
+        "longitude": 28.2742661
+      },
+      {
+        "id": 728,
+        "name": "MENTEŞE",
+        "latitude": 37.2178776,
+        "longitude": 28.3645937
+      },
+      {
+        "id": 729,
+        "name": "MİLAS",
+        "latitude": 37.3162709,
+        "longitude": 27.7799762
+      },
+      {
+        "id": 730,
+        "name": "ORTACA",
+        "latitude": 36.8389038,
+        "longitude": 28.7654166
+      },
+      {
+        "id": 731,
+        "name": "SEYDİKEMER",
+        "latitude": 36.6481603,
+        "longitude": 29.3621795
+      },
+      {
+        "id": 732,
+        "name": "ULA",
+        "latitude": 37.1029233,
+        "longitude": 28.416366
+      },
+      {
+        "id": 733,
+        "name": "YATAĞAN",
+        "latitude": 37.3416697,
+        "longitude": 28.1395113
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "MUŞ",
+    "districts": [
+      {
+        "id": 734,
+        "name": "BULANIK",
+        "latitude": 39.092386,
+        "longitude": 42.2708343
+      },
+      {
+        "id": 735,
+        "name": "HASKÖY",
+        "latitude": 38.6826159,
+        "longitude": 41.6885287
+      },
+      {
+        "id": 736,
+        "name": "KORKUT",
+        "latitude": 38.7388047,
+        "longitude": 41.7829999
+      },
+      {
+        "id": 737,
+        "name": "MALAZGİRT",
+        "latitude": 39.1461406,
+        "longitude": 42.5409459
+      },
+      {
+        "id": 738,
+        "name": "MERKEZ",
+        "latitude": 38.7322221,
+        "longitude": 41.4898925
+      },
+      {
+        "id": 739,
+        "name": "VARTO",
+        "latitude": 39.1720873,
+        "longitude": 41.4546645
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "NEVŞEHİR",
+    "districts": [
+      {
+        "id": 740,
+        "name": "ACIGÖL",
+        "latitude": 38.5501551,
+        "longitude": 34.508966
+      },
+      {
+        "id": 741,
+        "name": "AVANOS",
+        "latitude": 38.7187371,
+        "longitude": 34.8468663
+      },
+      {
+        "id": 742,
+        "name": "DERİNKUYU",
+        "latitude": 38.3743882,
+        "longitude": 34.7336187
+      },
+      {
+        "id": 743,
+        "name": "GÜLŞEHİR",
+        "latitude": 38.7426297,
+        "longitude": 34.6192575
+      },
+      {
+        "id": 744,
+        "name": "HACIBEKTAŞ",
+        "latitude": 38.9428835,
+        "longitude": 34.5608817
+      },
+      {
+        "id": 745,
+        "name": "KOZAKLI",
+        "latitude": 39.2147444,
+        "longitude": 34.8532134
+      },
+      {
+        "id": 746,
+        "name": "MERKEZ",
+        "latitude": 38.5871556,
+        "longitude": 34.7196633
+      },
+      {
+        "id": 747,
+        "name": "ÜRGÜP",
+        "latitude": 38.6300508,
+        "longitude": 34.9116025
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "NİĞDE",
+    "districts": [
+      {
+        "id": 748,
+        "name": "ALTUNHİSAR",
+        "latitude": 37.9990127,
+        "longitude": 34.3715056
+      },
+      {
+        "id": 749,
+        "name": "BOR",
+        "latitude": 37.8876069,
+        "longitude": 34.5625033
+      },
+      {
+        "id": 750,
+        "name": "ÇAMARDI",
+        "latitude": 37.83441,
+        "longitude": 34.9863918
+      },
+      {
+        "id": 751,
+        "name": "ÇİFTLİK",
+        "latitude": 38.1749713,
+        "longitude": 34.4847961
+      },
+      {
+        "id": 752,
+        "name": "MERKEZ",
+        "latitude": 37.969849,
+        "longitude": 34.6764495
+      },
+      {
+        "id": 753,
+        "name": "ULUKIŞLA",
+        "latitude": 37.5457083,
+        "longitude": 34.4803603
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "ORDU",
+    "districts": [
+      {
+        "id": 754,
+        "name": "AKKUŞ",
+        "latitude": 40.7924952,
+        "longitude": 37.0177445
+      },
+      {
+        "id": 755,
+        "name": "ALTINORDU",
+        "latitude": 40.9786588,
+        "longitude": 37.8964303
+      },
+      {
+        "id": 756,
+        "name": "AYBASTI",
+        "latitude": 40.6846234,
+        "longitude": 37.398808
+      },
+      {
+        "id": 757,
+        "name": "ÇAMAŞ",
+        "latitude": 40.9025607,
+        "longitude": 37.5281141
+      },
+      {
+        "id": 758,
+        "name": "ÇATALPINAR",
+        "latitude": 40.8789862,
+        "longitude": 37.4531774
+      },
+      {
+        "id": 759,
+        "name": "ÇAYBAŞI",
+        "latitude": 41.0171939,
+        "longitude": 37.0986611
+      },
+      {
+        "id": 760,
+        "name": "FATSA",
+        "latitude": 41.0308808,
+        "longitude": 37.500221
+      },
+      {
+        "id": 761,
+        "name": "GÖLKÖY",
+        "latitude": 40.6873489,
+        "longitude": 37.6156023
+      },
+      {
+        "id": 762,
+        "name": "GÜLYALI",
+        "latitude": 40.9662509,
+        "longitude": 38.0585763
+      },
+      {
+        "id": 763,
+        "name": "GÜRGENTEPE",
+        "latitude": 40.7886172,
+        "longitude": 37.6008608
+      },
+      {
+        "id": 764,
+        "name": "İKİZCE",
+        "latitude": 41.0544261,
+        "longitude": 37.0777989
+      },
+      {
+        "id": 765,
+        "name": "KABADÜZ",
+        "latitude": 40.8598053,
+        "longitude": 37.8908861
+      },
+      {
+        "id": 766,
+        "name": "KABATAŞ",
+        "latitude": 40.7523911,
+        "longitude": 37.4499322
+      },
+      {
+        "id": 767,
+        "name": "KORGAN",
+        "latitude": 40.8295581,
+        "longitude": 37.3441414
+      },
+      {
+        "id": 768,
+        "name": "KUMRU",
+        "latitude": 40.8719806,
+        "longitude": 37.2618187
+      },
+      {
+        "id": 769,
+        "name": "MESUDİYE",
+        "latitude": 40.4635622,
+        "longitude": 37.7735687
+      },
+      {
+        "id": 770,
+        "name": "PERŞEMBE",
+        "latitude": 41.0669482,
+        "longitude": 37.7736318
+      },
+      {
+        "id": 771,
+        "name": "ULUBEY",
+        "latitude": 40.8730342,
+        "longitude": 37.7585422
+      },
+      {
+        "id": 772,
+        "name": "ÜNYE",
+        "latitude": 41.1262405,
+        "longitude": 37.2853616
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "OSMANİYE",
+    "districts": [
+      {
+        "id": 773,
+        "name": "BAHÇE",
+        "latitude": 37.1870677,
+        "longitude": 36.5589133
+      },
+      {
+        "id": 774,
+        "name": "DÜZİÇİ",
+        "latitude": 37.2401223,
+        "longitude": 36.4534072
+      },
+      {
+        "id": 775,
+        "name": "HASANBEYLİ",
+        "latitude": 37.1309318,
+        "longitude": 36.555539
+      },
+      {
+        "id": 776,
+        "name": "KADİRLİ",
+        "latitude": 37.3739591,
+        "longitude": 36.0974518
+      },
+      {
+        "id": 777,
+        "name": "MERKEZ",
+        "latitude": 37.1949062,
+        "longitude": 36.4362439
+      },
+      {
+        "id": 778,
+        "name": "SUMBAS",
+        "latitude": 37.4536229,
+        "longitude": 36.0247595
+      },
+      {
+        "id": 779,
+        "name": "TOPRAKKALE",
+        "latitude": 37.0666416,
+        "longitude": 36.1455542
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "RİZE",
+    "districts": [
+      {
+        "id": 780,
+        "name": "ARDEŞEN",
+        "latitude": 41.191875,
+        "longitude": 40.9894178
+      },
+      {
+        "id": 781,
+        "name": "ÇAMLIHEMŞİN",
+        "latitude": 41.045571,
+        "longitude": 41.0056974
+      },
+      {
+        "id": 782,
+        "name": "ÇAYELİ",
+        "latitude": 41.0878328,
+        "longitude": 40.7236973
+      },
+      {
+        "id": 783,
+        "name": "DEREPAZARI",
+        "latitude": 41.0243272,
+        "longitude": 40.4215803
+      },
+      {
+        "id": 784,
+        "name": "FINDIKLI",
+        "latitude": 41.271235,
+        "longitude": 41.1414159
+      },
+      {
+        "id": 785,
+        "name": "GÜNEYSU",
+        "latitude": 40.977154,
+        "longitude": 40.6135914
+      },
+      {
+        "id": 786,
+        "name": "HEMŞİN",
+        "latitude": 41.0475214,
+        "longitude": 40.8987978
+      },
+      {
+        "id": 787,
+        "name": "İKİZDERE",
+        "latitude": 40.7779924,
+        "longitude": 40.5595743
+      },
+      {
+        "id": 788,
+        "name": "İYİDERE",
+        "latitude": 41.0119784,
+        "longitude": 40.3609704
+      },
+      {
+        "id": 789,
+        "name": "KALKANDERE",
+        "latitude": 40.9279478,
+        "longitude": 40.4425085
+      },
+      {
+        "id": 790,
+        "name": "MERKEZ",
+        "latitude": 41.0167911,
+        "longitude": 40.6728704
+      },
+      {
+        "id": 791,
+        "name": "PAZAR",
+        "latitude": 41.1802584,
+        "longitude": 40.8868482
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "SAKARYA",
+    "districts": [
+      {
+        "id": 792,
+        "name": "ADAPAZARI",
+        "latitude": 40.7755214,
+        "longitude": 30.4020295
+      },
+      {
+        "id": 793,
+        "name": "AKYAZI",
+        "latitude": 40.6814188,
+        "longitude": 30.6246106
+      },
+      {
+        "id": 794,
+        "name": "ARİFİYE",
+        "latitude": 40.713143,
+        "longitude": 30.3558365
+      },
+      {
+        "id": 795,
+        "name": "ERENLER",
+        "latitude": 40.7563625,
+        "longitude": 30.4108937
+      },
+      {
+        "id": 796,
+        "name": "FERİZLİ",
+        "latitude": 40.9401753,
+        "longitude": 30.4846176
+      },
+      {
+        "id": 797,
+        "name": "GEYVE",
+        "latitude": 40.5090547,
+        "longitude": 30.2902514
+      },
+      {
+        "id": 798,
+        "name": "HENDEK",
+        "latitude": 40.7955034,
+        "longitude": 30.7452727
+      },
+      {
+        "id": 799,
+        "name": "KARAPÜRÇEK",
+        "latitude": 40.6421839,
+        "longitude": 30.5375179
+      },
+      {
+        "id": 800,
+        "name": "KARASU",
+        "latitude": 41.0956091,
+        "longitude": 30.6924623
+      },
+      {
+        "id": 801,
+        "name": "KAYNARCA",
+        "latitude": 41.0340469,
+        "longitude": 30.3055351
+      },
+      {
+        "id": 802,
+        "name": "KOCAALİ",
+        "latitude": 41.0542812,
+        "longitude": 30.8507446
+      },
+      {
+        "id": 803,
+        "name": "PAMUKOVA",
+        "latitude": 40.5056226,
+        "longitude": 30.1693049
+      },
+      {
+        "id": 804,
+        "name": "SAPANCA",
+        "latitude": 40.6930585,
+        "longitude": 30.273417
+      },
+      {
+        "id": 805,
+        "name": "SERDİVAN",
+        "latitude": 40.7604062,
+        "longitude": 30.3629614
+      },
+      {
+        "id": 806,
+        "name": "SÖĞÜTLÜ",
+        "latitude": 40.903921,
+        "longitude": 30.471664
+      },
+      {
+        "id": 807,
+        "name": "TARAKLI",
+        "latitude": 40.3965784,
+        "longitude": 30.4921608
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "SAMSUN",
+    "districts": [
+      {
+        "id": 808,
+        "name": "19 MAYIS",
+        "latitude": 41.4936554,
+        "longitude": 36.0810492
+      },
+      {
+        "id": 809,
+        "name": "ALAÇAM",
+        "latitude": 41.6068635,
+        "longitude": 35.5973316
+      },
+      {
+        "id": 810,
+        "name": "ASARCIK",
+        "latitude": 41.0360288,
+        "longitude": 36.2348212
+      },
+      {
+        "id": 811,
+        "name": "ATAKUM",
+        "latitude": 41.3322588,
+        "longitude": 36.2704652
+      },
+      {
+        "id": 812,
+        "name": "AYVACIK",
+        "latitude": 40.9890631,
+        "longitude": 36.6304882
+      },
+      {
+        "id": 813,
+        "name": "BAFRA",
+        "latitude": 41.5665954,
+        "longitude": 35.9024777
+      },
+      {
+        "id": 814,
+        "name": "CANİK",
+        "latitude": 41.2671277,
+        "longitude": 36.3556266
+      },
+      {
+        "id": 815,
+        "name": "ÇARŞAMBA",
+        "latitude": 41.1982911,
+        "longitude": 36.7270196
+      },
+      {
+        "id": 816,
+        "name": "HAVZA",
+        "latitude": 40.9657067,
+        "longitude": 35.6671033
+      },
+      {
+        "id": 817,
+        "name": "İLKADIM",
+        "latitude": 41.2902004,
+        "longitude": 36.3346755
+      },
+      {
+        "id": 818,
+        "name": "KAVAK",
+        "latitude": 41.0685369,
+        "longitude": 36.026884
+      },
+      {
+        "id": 819,
+        "name": "LADİK",
+        "latitude": 40.9082173,
+        "longitude": 35.8945652
+      },
+      {
+        "id": 820,
+        "name": "SALIPAZARI",
+        "latitude": 41.0812906,
+        "longitude": 36.8257409
+      },
+      {
+        "id": 821,
+        "name": "TEKKEKÖY",
+        "latitude": 41.2134984,
+        "longitude": 36.4578038
+      },
+      {
+        "id": 822,
+        "name": "TERME",
+        "latitude": 41.2090393,
+        "longitude": 36.9721685
+      },
+      {
+        "id": 823,
+        "name": "VEZİRKÖPRÜ",
+        "latitude": 41.1433899,
+        "longitude": 35.4604721
+      },
+      {
+        "id": 824,
+        "name": "YAKAKENT",
+        "latitude": 41.6329513,
+        "longitude": 35.5315896
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "SİİRT",
+    "districts": [
+      {
+        "id": 825,
+        "name": "BAYKAN",
+        "latitude": 38.162873,
+        "longitude": 41.7856854
+      },
+      {
+        "id": 826,
+        "name": "ERUH",
+        "latitude": 37.750599,
+        "longitude": 42.1808359
+      },
+      {
+        "id": 827,
+        "name": "KURTALAN",
+        "latitude": 37.9284229,
+        "longitude": 41.6973637
+      },
+      {
+        "id": 828,
+        "name": "MERKEZ",
+        "latitude": 37.9273623,
+        "longitude": 41.94218
+      },
+      {
+        "id": 829,
+        "name": "PERVARİ",
+        "latitude": 37.9325036,
+        "longitude": 42.5479907
+      },
+      {
+        "id": 830,
+        "name": "ŞİRVAN",
+        "latitude": 38.0617933,
+        "longitude": 42.0299309
+      },
+      {
+        "id": 831,
+        "name": "TİLLO",
+        "latitude": 37.9500638,
+        "longitude": 42.0125174
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "SİNOP",
+    "districts": [
+      {
+        "id": 832,
+        "name": "AYANCIK",
+        "latitude": 41.9460725,
+        "longitude": 34.588309
+      },
+      {
+        "id": 833,
+        "name": "BOYABAT",
+        "latitude": 41.4689736,
+        "longitude": 34.7672274
+      },
+      {
+        "id": 834,
+        "name": "DİKMEN",
+        "latitude": 41.6516239,
+        "longitude": 35.2650575
+      },
+      {
+        "id": 835,
+        "name": "DURAĞAN",
+        "latitude": 41.4179668,
+        "longitude": 35.0558096
+      },
+      {
+        "id": 836,
+        "name": "ERFELEK",
+        "latitude": 41.8793624,
+        "longitude": 34.9080508
+      },
+      {
+        "id": 837,
+        "name": "GERZE",
+        "latitude": 41.8032697,
+        "longitude": 35.1996164
+      },
+      {
+        "id": 838,
+        "name": "MERKEZ",
+        "latitude": 41.4196081,
+        "longitude": 35.0544655
+      },
+      {
+        "id": 839,
+        "name": "SARAYDÜZÜ",
+        "latitude": 41.3295166,
+        "longitude": 34.8486017
+      },
+      {
+        "id": 840,
+        "name": "TÜRKELİ",
+        "latitude": 41.9483005,
+        "longitude": 34.3395857
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "SİVAS",
+    "districts": [
+      {
+        "id": 841,
+        "name": "AKINCILAR",
+        "latitude": 40.0787174,
+        "longitude": 38.3468396
+      },
+      {
+        "id": 842,
+        "name": "ALTINYAYLA",
+        "latitude": 39.2716679,
+        "longitude": 36.751548
+      },
+      {
+        "id": 843,
+        "name": "DİVRİĞİ",
+        "latitude": 39.3711727,
+        "longitude": 38.1155364
+      },
+      {
+        "id": 844,
+        "name": "DOĞANŞAR",
+        "latitude": 40.2142318,
+        "longitude": 37.5365096
+      },
+      {
+        "id": 845,
+        "name": "GEMEREK",
+        "latitude": 39.1831222,
+        "longitude": 36.0711044
+      },
+      {
+        "id": 846,
+        "name": "GÖLOVA",
+        "latitude": 40.0612887,
+        "longitude": 38.6084307
+      },
+      {
+        "id": 847,
+        "name": "GÜRÜN",
+        "latitude": 38.7213343,
+        "longitude": 37.270935
+      },
+      {
+        "id": 848,
+        "name": "HAFİK",
+        "latitude": 39.8545854,
+        "longitude": 37.3889604
+      },
+      {
+        "id": 849,
+        "name": "İMRANLI",
+        "latitude": 39.8760006,
+        "longitude": 38.1129304
+      },
+      {
+        "id": 850,
+        "name": "KANGAL",
+        "latitude": 39.2760303,
+        "longitude": 37.4508649
+      },
+      {
+        "id": 851,
+        "name": "KOYULHİSAR",
+        "latitude": 40.301321,
+        "longitude": 37.8322757
+      },
+      {
+        "id": 852,
+        "name": "MERKEZ",
+        "latitude": 39.3254092,
+        "longitude": 36.7876506
+      },
+      {
+        "id": 853,
+        "name": "SUŞEHRİ",
+        "latitude": 40.1627343,
+        "longitude": 38.0855664
+      },
+      {
+        "id": 854,
+        "name": "ŞARKIŞLA",
+        "latitude": 39.3640928,
+        "longitude": 36.4031578
+      },
+      {
+        "id": 855,
+        "name": "ULAŞ",
+        "latitude": 39.4431937,
+        "longitude": 37.0353878
+      },
+      {
+        "id": 856,
+        "name": "YILDIZELİ",
+        "latitude": 39.8671862,
+        "longitude": 36.5933112
+      },
+      {
+        "id": 857,
+        "name": "ZARA",
+        "latitude": 39.8972011,
+        "longitude": 37.759073
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "ŞANLIURFA",
+    "districts": [
+      {
+        "id": 858,
+        "name": "AKÇAKALE",
+        "latitude": 36.708295,
+        "longitude": 38.9486822
+      },
+      {
+        "id": 859,
+        "name": "BİRECİK",
+        "latitude": 37.0315322,
+        "longitude": 37.9800265
+      },
+      {
+        "id": 860,
+        "name": "BOZOVA",
+        "latitude": 37.3619576,
+        "longitude": 38.5253584
+      },
+      {
+        "id": 861,
+        "name": "CEYLANPINAR",
+        "latitude": 36.843323,
+        "longitude": 40.05141
+      },
+      {
+        "id": 862,
+        "name": "EYYÜBİYE",
+        "latitude": 37.1481361,
+        "longitude": 38.7824659
+      },
+      {
+        "id": 863,
+        "name": "HALFETİ",
+        "latitude": 37.2309218,
+        "longitude": 37.945736
+      },
+      {
+        "id": 864,
+        "name": "HALİLİYE",
+        "latitude": 37.1674869,
+        "longitude": 38.7955597
+      },
+      {
+        "id": 865,
+        "name": "HARRAN",
+        "latitude": 36.8710059,
+        "longitude": 39.0251364
+      },
+      {
+        "id": 866,
+        "name": "HİLVAN",
+        "latitude": 37.5861692,
+        "longitude": 38.9546875
+      },
+      {
+        "id": 867,
+        "name": "KARAKÖPRÜ",
+        "latitude": 37.204652,
+        "longitude": 38.7958511
+      },
+      {
+        "id": 868,
+        "name": "SİVEREK",
+        "latitude": 37.7540905,
+        "longitude": 39.3177426
+      },
+      {
+        "id": 869,
+        "name": "SURUÇ",
+        "latitude": 36.9751849,
+        "longitude": 38.424295
+      },
+      {
+        "id": 870,
+        "name": "VİRANŞEHİR",
+        "latitude": 37.2328946,
+        "longitude": 39.7620135
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "ŞIRNAK",
+    "districts": [
+      {
+        "id": 871,
+        "name": "BEYTÜŞŞEBAP",
+        "latitude": 37.5709495,
+        "longitude": 43.1702194
+      },
+      {
+        "id": 872,
+        "name": "CİZRE",
+        "latitude": 37.3324374,
+        "longitude": 42.1854699
+      },
+      {
+        "id": 873,
+        "name": "GÜÇLÜKONAK",
+        "latitude": 37.4711631,
+        "longitude": 41.9111268
+      },
+      {
+        "id": 874,
+        "name": "İDİL",
+        "latitude": 37.3401862,
+        "longitude": 41.8924031
+      },
+      {
+        "id": 875,
+        "name": "MERKEZ",
+        "latitude": 37.548722,
+        "longitude": 42.3618788
+      },
+      {
+        "id": 876,
+        "name": "SİLOPİ",
+        "latitude": 37.2491577,
+        "longitude": 42.4707504
+      },
+      {
+        "id": 877,
+        "name": "ULUDERE",
+        "latitude": 37.4174393,
+        "longitude": 42.9335778
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "TEKİRDAĞ",
+    "districts": [
+      {
+        "id": 878,
+        "name": "ÇERKEZKÖY",
+        "latitude": 41.2862482,
+        "longitude": 27.999468
+      },
+      {
+        "id": 879,
+        "name": "ÇORLU",
+        "latitude": 41.1590875,
+        "longitude": 27.8041066
+      },
+      {
+        "id": 880,
+        "name": "ERGENE",
+        "latitude": 41.3557627,
+        "longitude": 27.2025736
+      },
+      {
+        "id": 881,
+        "name": "HAYRABOLU",
+        "latitude": 41.2146709,
+        "longitude": 27.1081765
+      },
+      {
+        "id": 882,
+        "name": "KAPAKLI",
+        "latitude": 41.3268579,
+        "longitude": 27.9761514
+      },
+      {
+        "id": 883,
+        "name": "MALKARA",
+        "latitude": 40.8930819,
+        "longitude": 26.9023798
+      },
+      {
+        "id": 884,
+        "name": "MARMARAEREĞLİSİ",
+        "latitude": 40.9693702,
+        "longitude": 27.9550008
+      },
+      {
+        "id": 885,
+        "name": "MURATLI",
+        "latitude": 41.1722934,
+        "longitude": 27.5015106
+      },
+      {
+        "id": 886,
+        "name": "SARAY",
+        "latitude": 41.4426795,
+        "longitude": 27.9213992
+      },
+      {
+        "id": 887,
+        "name": "SÜLEYMANPAŞA",
+        "latitude": 40.9771735,
+        "longitude": 27.5038548
+      },
+      {
+        "id": 888,
+        "name": "ŞARKÖY",
+        "latitude": 40.6148728,
+        "longitude": 27.1121862
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "TOKAT",
+    "districts": [
+      {
+        "id": 889,
+        "name": "ALMUS",
+        "latitude": 40.3750133,
+        "longitude": 36.9037319
+      },
+      {
+        "id": 890,
+        "name": "ARTOVA",
+        "latitude": 40.114067,
+        "longitude": 36.3007892
+      },
+      {
+        "id": 891,
+        "name": "BAŞÇİFTLİK",
+        "latitude": 40.5469067,
+        "longitude": 37.1683222
+      },
+      {
+        "id": 892,
+        "name": "ERBAA",
+        "latitude": 40.6727976,
+        "longitude": 36.5715055
+      },
+      {
+        "id": 893,
+        "name": "MERKEZ",
+        "latitude": 40.4961545,
+        "longitude": 37.4942039
+      },
+      {
+        "id": 894,
+        "name": "NİKSAR",
+        "latitude": 40.5913282,
+        "longitude": 36.9434927
+      },
+      {
+        "id": 895,
+        "name": "PAZAR",
+        "latitude": 40.2757786,
+        "longitude": 36.2822896
+      },
+      {
+        "id": 896,
+        "name": "REŞADİYE",
+        "latitude": 40.3920693,
+        "longitude": 37.3383223
+      },
+      {
+        "id": 897,
+        "name": "SULUSARAY",
+        "latitude": 39.9974984,
+        "longitude": 36.083607
+      },
+      {
+        "id": 898,
+        "name": "TURHAL",
+        "latitude": 40.3895887,
+        "longitude": 36.078043
+      },
+      {
+        "id": 899,
+        "name": "YEŞİLYURT",
+        "latitude": 40.0073609,
+        "longitude": 36.2167352
+      },
+      {
+        "id": 900,
+        "name": "ZİLE",
+        "latitude": 40.2814617,
+        "longitude": 35.9314057
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "TRABZON",
+    "districts": [
+      {
+        "id": 901,
+        "name": "AKÇAABAT",
+        "latitude": 41.0216276,
+        "longitude": 39.5706735
+      },
+      {
+        "id": 902,
+        "name": "ARAKLI",
+        "latitude": 40.9358214,
+        "longitude": 40.0580406
+      },
+      {
+        "id": 903,
+        "name": "ARSİN",
+        "latitude": 40.9537303,
+        "longitude": 39.9325905
+      },
+      {
+        "id": 904,
+        "name": "BEŞİKDÜZÜ",
+        "latitude": 41.0527305,
+        "longitude": 39.2280377
+      },
+      {
+        "id": 905,
+        "name": "ÇARŞIBAŞI",
+        "latitude": 41.0825808,
+        "longitude": 39.3784858
+      },
+      {
+        "id": 906,
+        "name": "ÇAYKARA",
+        "latitude": 40.7478554,
+        "longitude": 40.2420431
+      },
+      {
+        "id": 907,
+        "name": "DERNEKPAZARI",
+        "latitude": 40.7996282,
+        "longitude": 40.2478946
+      },
+      {
+        "id": 908,
+        "name": "DÜZKÖY",
+        "latitude": 40.8738307,
+        "longitude": 39.4261086
+      },
+      {
+        "id": 909,
+        "name": "HAYRAT",
+        "latitude": 40.8891726,
+        "longitude": 40.3680473
+      },
+      {
+        "id": 910,
+        "name": "KÖPRÜBAŞI",
+        "latitude": 40.8072142,
+        "longitude": 40.124241
+      },
+      {
+        "id": 911,
+        "name": "MAÇKA",
+        "latitude": 40.8120424,
+        "longitude": 39.6127153
+      },
+      {
+        "id": 912,
+        "name": "OF",
+        "latitude": 40.947642,
+        "longitude": 40.2694068
+      },
+      {
+        "id": 913,
+        "name": "ORTAHİSAR",
+        "latitude": 41.0062151,
+        "longitude": 39.7257588
+      },
+      {
+        "id": 914,
+        "name": "SÜRMENE",
+        "latitude": 40.9127715,
+        "longitude": 40.1134808
+      },
+      {
+        "id": 915,
+        "name": "ŞALPAZARI",
+        "latitude": 40.9418104,
+        "longitude": 39.1938395
+      },
+      {
+        "id": 916,
+        "name": "TONYA",
+        "latitude": 40.8863478,
+        "longitude": 39.2908085
+      },
+      {
+        "id": 917,
+        "name": "VAKFIKEBİR",
+        "latitude": 41.047236,
+        "longitude": 39.2761909
+      },
+      {
+        "id": 918,
+        "name": "YOMRA",
+        "latitude": 40.9592464,
+        "longitude": 39.8471246
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "TUNCELİ",
+    "districts": [
+      {
+        "id": 919,
+        "name": "ÇEMİŞGEZEK",
+        "latitude": 39.0628601,
+        "longitude": 38.9104258
+      },
+      {
+        "id": 920,
+        "name": "HOZAT",
+        "latitude": 39.1075873,
+        "longitude": 39.2193915
+      },
+      {
+        "id": 921,
+        "name": "MAZGİRT",
+        "latitude": 39.0195456,
+        "longitude": 39.6059111
+      },
+      {
+        "id": 922,
+        "name": "MERKEZ",
+        "latitude": 39.1798795,
+        "longitude": 39.8296932
+      },
+      {
+        "id": 923,
+        "name": "NAZIMİYE",
+        "latitude": 39.1794339,
+        "longitude": 39.8288317
+      },
+      {
+        "id": 924,
+        "name": "OVACIK",
+        "latitude": 39.3583833,
+        "longitude": 39.2144472
+      },
+      {
+        "id": 925,
+        "name": "PERTEK",
+        "latitude": 38.8655563,
+        "longitude": 39.327653
+      },
+      {
+        "id": 926,
+        "name": "PÜLÜMÜR",
+        "latitude": 39.4876069,
+        "longitude": 39.8990724
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "UŞAK",
+    "districts": [
+      {
+        "id": 927,
+        "name": "BANAZ",
+        "latitude": 38.7399733,
+        "longitude": 29.7531896
+      },
+      {
+        "id": 928,
+        "name": "EŞME",
+        "latitude": 38.3998673,
+        "longitude": 28.9670144
+      },
+      {
+        "id": 929,
+        "name": "KARAHALLI",
+        "latitude": 38.3206332,
+        "longitude": 29.5313412
+      },
+      {
+        "id": 930,
+        "name": "MERKEZ",
+        "latitude": 38.6740401,
+        "longitude": 29.4058419
+      },
+      {
+        "id": 931,
+        "name": "SİVASLI",
+        "latitude": 38.5000314,
+        "longitude": 29.6839519
+      },
+      {
+        "id": 932,
+        "name": "ULUBEY",
+        "latitude": 38.4193124,
+        "longitude": 29.2909477
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "VAN",
+    "districts": [
+      {
+        "id": 933,
+        "name": "BAHÇESARAY",
+        "latitude": 38.1237164,
+        "longitude": 42.8077339
+      },
+      {
+        "id": 934,
+        "name": "BAŞKALE",
+        "latitude": 38.0449111,
+        "longitude": 44.016267
+      },
+      {
+        "id": 935,
+        "name": "ÇALDIRAN",
+        "latitude": 39.1355203,
+        "longitude": 43.9029377
+      },
+      {
+        "id": 936,
+        "name": "ÇATAK",
+        "latitude": 38.0069067,
+        "longitude": 43.0591978
+      },
+      {
+        "id": 937,
+        "name": "EDREMİT",
+        "latitude": 38.4258091,
+        "longitude": 43.260234
+      },
+      {
+        "id": 938,
+        "name": "ERCİŞ",
+        "latitude": 39.0289887,
+        "longitude": 43.3591059
+      },
+      {
+        "id": 939,
+        "name": "GEVAŞ",
+        "latitude": 38.2952862,
+        "longitude": 43.108271
+      },
+      {
+        "id": 940,
+        "name": "GÜRPINAR",
+        "latitude": 38.323265,
+        "longitude": 43.4079006
+      },
+      {
+        "id": 941,
+        "name": "İPEKYOLU",
+        "latitude": 38.5038174,
+        "longitude": 43.3955098
+      },
+      {
+        "id": 942,
+        "name": "MURADİYE",
+        "latitude": 38.9902954,
+        "longitude": 43.7611745
+      },
+      {
+        "id": 943,
+        "name": "ÖZALP",
+        "latitude": 38.6533516,
+        "longitude": 43.9897272
+      },
+      {
+        "id": 944,
+        "name": "SARAY",
+        "latitude": 38.6493544,
+        "longitude": 44.1695498
+      },
+      {
+        "id": 945,
+        "name": "TUŞBA",
+        "latitude": 38.5123112,
+        "longitude": 43.3752824
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "YALOVA",
+    "districts": [
+      {
+        "id": 946,
+        "name": "ALTINOVA",
+        "latitude": 40.6963485,
+        "longitude": 29.5099438
+      },
+      {
+        "id": 947,
+        "name": "ARMUTLU",
+        "latitude": 40.5196199,
+        "longitude": 28.8280114
+      },
+      {
+        "id": 948,
+        "name": "ÇINARCIK",
+        "latitude": 40.6434005,
+        "longitude": 29.1193017
+      },
+      {
+        "id": 949,
+        "name": "ÇİFTLİKKÖY",
+        "latitude": 40.6645227,
+        "longitude": 29.3229213
+      },
+      {
+        "id": 950,
+        "name": "MERKEZ",
+        "latitude": 40.6582529,
+        "longitude": 29.2699916
+      },
+      {
+        "id": 951,
+        "name": "TERMAL",
+        "latitude": 40.60618,
+        "longitude": 29.1742892
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "YOZGAT",
+    "districts": [
+      {
+        "id": 952,
+        "name": "AKDAĞMADENİ",
+        "latitude": 39.7821471,
+        "longitude": 35.8920926
+      },
+      {
+        "id": 953,
+        "name": "AYDINCIK",
+        "latitude": 40.1302516,
+        "longitude": 35.2851606
+      },
+      {
+        "id": 954,
+        "name": "BOĞAZLIYAN",
+        "latitude": 39.191259,
+        "longitude": 35.2462844
+      },
+      {
+        "id": 955,
+        "name": "ÇANDIR",
+        "latitude": 39.2446046,
+        "longitude": 35.5138601
+      },
+      {
+        "id": 956,
+        "name": "ÇAYIRALAN",
+        "latitude": 39.3048011,
+        "longitude": 35.646372
+      },
+      {
+        "id": 957,
+        "name": "ÇEKEREK",
+        "latitude": 40.0649573,
+        "longitude": 35.5072503
+      },
+      {
+        "id": 958,
+        "name": "KADIŞEHRİ",
+        "latitude": 39.9974687,
+        "longitude": 35.7917557
+      },
+      {
+        "id": 959,
+        "name": "MERKEZ",
+        "latitude": 39.7564536,
+        "longitude": 34.7838272
+      },
+      {
+        "id": 960,
+        "name": "SARAYKENT",
+        "latitude": 39.6936979,
+        "longitude": 35.5102049
+      },
+      {
+        "id": 961,
+        "name": "SARIKAYA",
+        "latitude": 39.4935902,
+        "longitude": 35.3755098
+      },
+      {
+        "id": 962,
+        "name": "SORGUN",
+        "latitude": 39.8098675,
+        "longitude": 35.1854305
+      },
+      {
+        "id": 963,
+        "name": "ŞEFAATLİ",
+        "latitude": 39.498544,
+        "longitude": 34.7496903
+      },
+      {
+        "id": 964,
+        "name": "YENİFAKILI",
+        "latitude": 39.2127747,
+        "longitude": 35.0024411
+      },
+      {
+        "id": 965,
+        "name": "YERKÖY",
+        "latitude": 39.6871011,
+        "longitude": 34.4657364
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "ZONGULDAK",
+    "districts": [
+      {
+        "id": 966,
+        "name": "ALAPLI",
+        "latitude": 41.180375,
+        "longitude": 31.3861776
+      },
+      {
+        "id": 967,
+        "name": "ÇAYCUMA",
+        "latitude": 41.4269456,
+        "longitude": 32.0728211
+      },
+      {
+        "id": 968,
+        "name": "DEVREK",
+        "latitude": 41.2188823,
+        "longitude": 31.9558348
+      },
+      {
+        "id": 969,
+        "name": "EREĞLİ",
+        "latitude": 41.2795516,
+        "longitude": 31.4229672
+      },
+      {
+        "id": 970,
+        "name": "GÖKÇEBEY",
+        "latitude": 41.3067487,
+        "longitude": 32.1384667
+      },
+      {
+        "id": 971,
+        "name": "KİLİMLİ",
+        "latitude": 41.486951,
+        "longitude": 31.8384205
+      },
+      {
+        "id": 972,
+        "name": "KOZLU",
+        "latitude": 41.4338739,
+        "longitude": 31.7472847
+      },
+      {
+        "id": 973,
+        "name": "MERKEZ",
+        "latitude": 41.4301516,
+        "longitude": 31.7402969
+      }
+    ]
+  }
+]

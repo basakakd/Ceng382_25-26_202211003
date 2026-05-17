@@ -1,0 +1,115 @@
+@{
+    ViewData["Title"] = "Admin Dashboard";
+
+    var latestLogs = ViewBag.LatestLogs as List<PixelEats.Models.Log>;
+}
+
+<section class="pe-admin-page">
+
+    <div class="pe-admin-topbar">
+        <a asp-controller="Admin" asp-action="Index" class="pe-admin-brand">
+            <img src="https://api.iconify.design/fluent-emoji-flat/hamburger.svg" />
+            <div>
+                <strong>PixelEats</strong>
+                <span>Admin Control Center</span>
+            </div>
+        </a>
+
+        <div class="pe-admin-nav">
+            <a class="active" asp-controller="Admin" asp-action="Index">🏠 Dashboard</a>
+            <a asp-controller="Logs" asp-action="Index">📋 Logs</a>
+            <a asp-controller="Admin" asp-action="Users">👥 Users</a>
+            <a asp-controller="Account" asp-action="Logout">🚪 Logout</a>
+        </div>
+    </div>
+
+    <div class="pe-admin-hero">
+        <div>
+            <span class="px-badge">🛠 Admin Area</span>
+            <h1>PixelEats Admin Dashboard</h1>
+            <p>Monitor users, caterers, orders, revenue, menus and system activities.</p>
+        </div>
+
+        <div class="pe-admin-hero-icon">📊</div>
+    </div>
+
+    <div class="pe-admin-stats-grid">
+        <div class="pe-admin-stat-card">
+            <span>👥 Total Users</span>
+            <strong>@ViewBag.TotalUsers</strong>
+        </div>
+
+        <div class="pe-admin-stat-card">
+            <span>👨‍🍳 Total Caterers</span>
+            <strong>@ViewBag.TotalCaterers</strong>
+        </div>
+
+        <div class="pe-admin-stat-card">
+            <span>🛍 Total Orders</span>
+            <strong>@ViewBag.TotalOrders</strong>
+        </div>
+
+        <div class="pe-admin-stat-card">
+            <span>💸 Total Revenue</span>
+            <strong>₺@ViewBag.TotalRevenue</strong>
+        </div>
+
+        <div class="pe-admin-stat-card">
+            <span>🍱 Total Menus</span>
+            <strong>@ViewBag.TotalProducts</strong>
+        </div>
+    </div>
+
+    <div class="pe-admin-card">
+        <div class="pe-section-head">
+            <div>
+                <h2>Latest System Activities</h2>
+                <p>Recent activity logs from PixelEats.</p>
+            </div>
+
+            <a asp-controller="Logs" asp-action="Index" class="pe-small-link">
+                View All Logs →
+            </a>
+        </div>
+
+        @if (latestLogs == null || latestLogs.Count == 0)
+        {
+            <div class="pe-empty-state">
+                <div>📭</div>
+                <h3>No logs yet</h3>
+                <p>System activities will appear here.</p>
+            </div>
+        }
+        else
+        {
+            <div class="pe-log-grid">
+                @foreach (var log in latestLogs)
+                {
+                    <div class="pe-log-card">
+                        <div class="pe-log-top">
+                            <div class="pe-log-icon">📌</div>
+
+                            <div>
+                                <h3>@log.Action</h3>
+                                <p>@log.CreatedAt.ToString("dd.MM.yyyy HH:mm")</p>
+                            </div>
+                        </div>
+
+                        <div class="pe-log-body">
+                            <div class="pe-log-info">
+                                <span>User</span>
+                                <strong>@log.UserEmail</strong>
+                            </div>
+
+                            <div class="pe-log-info">
+                                <span>Details</span>
+                                <p>@log.Details</p>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+
+</section>

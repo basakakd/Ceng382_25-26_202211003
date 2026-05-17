@@ -1,0 +1,54 @@
+@model List<PixelEats.Models.User>
+
+@{
+    ViewData["Title"] = "Restaurants";
+}
+
+<section class="pe-detail-page">
+
+    <a asp-controller="Home" asp-action="UserHome" class="pe-cart-back-btn">
+        ← Back to Home
+    </a>
+
+    <section class="pe-content-card">
+        <div class="pe-section-head">
+            <div>
+                <h2>Restaurants Near You</h2>
+                <p>Restaurants are sorted from nearest to farthest.</p>
+            </div>
+        </div>
+
+        @if (Model == null || Model.Count == 0)
+        {
+            <div class="pe-empty-state">
+                <div>🍽</div>
+                <h3>No restaurant found</h3>
+                <p>No caterer found in this selected area.</p>
+            </div>
+        }
+        else
+        {
+            <div class="pe-restaurant-list">
+                @foreach (var caterer in Model)
+                {
+                    <a asp-controller="Home"
+                       asp-action="CatererDetails"
+                       asp-route-name="@caterer.Name"
+                       class="pe-restaurant-card">
+
+                        <div class="pe-restaurant-icon">🍔</div>
+
+                        <div>
+                            <h3>@caterer.Name</h3>
+                            <p>📍 @caterer.District, @caterer.City</p>
+                            <span>@caterer.DistanceKm.ToString("0.0") km away</span>
+                        </div>
+
+                        <strong>View →</strong>
+                    </a>
+                }
+            </div>
+        }
+    </section>
+
+</section>

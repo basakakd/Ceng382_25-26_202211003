@@ -1,0 +1,73 @@
+@model PixelEats.Models.Order
+
+<section class="pe-success-page">
+
+    <div class="pe-success-card">
+
+        <div class="pe-success-top">
+
+            <div class="pe-success-icon">
+                ✅
+            </div>
+
+            <span class="px-badge">Payment Successful</span>
+
+            <h1>Order Completed</h1>
+
+            <p>
+                Your delicious PixelEats order is now being prepared 🍔✨
+            </p>
+
+        </div>
+
+        <div class="pe-success-info-grid">
+
+            <div class="pe-success-info-box">
+                <span>Order ID</span>
+                <strong>#@Model.Id</strong>
+            </div>
+
+            <div class="pe-success-info-box">
+                <span>Total</span>
+                <strong>₺@Model.TotalPrice</strong>
+            </div>
+
+            <div class="pe-success-info-box">
+                <span>Status</span>
+                <strong>@Model.Status</strong>
+            </div>
+
+            <div class="pe-success-info-box">
+                <span>Date</span>
+                <strong>@Model.CreatedAt.ToString("dd.MM.yyyy HH:mm")</strong>
+            </div>
+
+        </div>
+
+        <div class="pe-success-actions">
+
+            <a asp-controller="Cart"
+               asp-action="DownloadReceipt"
+               asp-route-id="@Model.Id"
+               class="pe-success-btn purple">
+                📄 Receipt PDF
+            </a>
+
+            <a asp-controller="Cart"
+               asp-action="DownloadAgreement"
+               asp-route-id="@Model.Id"
+               class="pe-success-btn pink">
+                📝 Agreement PDF
+            </a>
+
+            <a asp-controller="Home"
+               asp-action="UserHome"
+               class="pe-success-btn light">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
