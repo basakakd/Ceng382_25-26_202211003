@@ -59,21 +59,23 @@ public class HomeController : Controller
             return RedirectToAction("Login", "Account");
 
         var selectedCity = string.IsNullOrWhiteSpace(city) ? user.City : city;
-        var selectedDistrict = district;
+        var selectedDistrict = string.IsNullOrWhiteSpace(district) ? user.District : district;
 
-        var caterers = _context.Users
+       var mapCaterers = _context.Users
             .Where(x =>
                 x.Role == "Caterer" &&
                 x.City == selectedCity)
             .ToList();
 
-        if (!string.IsNullOrWhiteSpace(selectedDistrict))
-        {
-            caterers = caterers
-                .Where(x => x.District == selectedDistrict)
-                .ToList();
-        }
-        var catererNames = caterers.Select(x => x.Name).ToList();
+            var mealCaterers = mapCaterers;
+
+            if (!string.IsNullOrWhiteSpace(selectedDistrict))
+            {
+                mealCaterers = mapCaterers
+                    .Where(x => x.District == selectedDistrict)
+                    .ToList();
+            }
+        var catererNames = mealCaterers.Select(x => x.Name).ToList();
 
         var menus = _context.MenuItems
             .Where(x => catererNames.Contains(x.CatererName))
@@ -91,6 +93,20 @@ public class HomeController : Controller
         {
             var lowerSearch = search.Trim().ToLower();
 
+
+            var cityCatererNames = mapCaterers.Select(x => x.Name).ToList();
+
+                menus = _context.MenuItems
+                    .Where(x => cityCatererNames.Contains(x.CatererName))
+                    .ToList();
+
+                menuIds = menus.Select(x => x.Id).ToList();
+
+                customizationOptions = _context.MenuCustomizationOptions
+                    .Where(x => menuIds.Contains(x.MenuItemId))
+                    .ToList()
+                    .GroupBy(x => x.MenuItemId)
+                    .ToDictionary(g => g.Key, g => g.ToList());
             menus = menus.Where(menu =>
                 (menu.Name ?? "").ToLower().Contains(lowerSearch) ||
                 (menu.Description ?? "").ToLower().Contains(lowerSearch) ||
@@ -124,8 +140,8 @@ public class HomeController : Controller
         ViewBag.SelectedCity = selectedCity;
         ViewBag.SelectedDistrict = selectedDistrict;
         ViewBag.IsDistrictSelected = !string.IsNullOrWhiteSpace(selectedDistrict);
-        ViewBag.CatererCount = caterers.Count;
-        foreach (var caterer in caterers)
+        ViewBag.CatererCount = mapCaterers.Count;
+        foreach (var caterer in mapCaterers)
         {
             if (caterer.Latitude == 0 || caterer.Longitude == 0)
             {
@@ -135,7 +151,7 @@ public class HomeController : Controller
                 caterer.Longitude = coords.longitude;
             }
         }
-        ViewBag.Caterers = caterers;
+        ViewBag.Caterers = mapCaterers;
 
         return View(menus);
     }

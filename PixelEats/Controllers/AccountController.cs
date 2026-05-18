@@ -109,6 +109,14 @@ namespace PixelEats.Controllers
             user.IsEmailVerified = false;
             user.VerificationCode = verificationCode;
 
+            user.Email = user.Email.Trim().ToLower();
+
+            if (_context.Users.Any(x => x.Email.ToLower() == user.Email))
+            {
+                ViewBag.Error = "This email is already registered.";
+                return View();
+            }
+
             _context.Users.Add(user);
 
             _context.Logs.Add(new Log
@@ -243,12 +251,16 @@ namespace PixelEats.Controllers
         [HttpPost]
         public IActionResult VerifyEmail(string email, string code)
         {
-            var user = _context.Users.FirstOrDefault(x => x.Email == email);
+            email = email.Trim().ToLower();
+            code = code.Trim();
+
+            var user = _context.Users
+                .OrderByDescending(x => x.Id)
+                .FirstOrDefault(x =>
+                    x.Email.ToLower() == email &&
+                    x.VerificationCode.Trim() == code);
 
             if (user == null)
-                return RedirectToAction("Register");
-
-            if (user.VerificationCode != code)
             {
                 ViewBag.Email = email;
                 ViewBag.Error = "Invalid verification code.";

@@ -100,15 +100,19 @@ namespace PixelEats.Controllers
             if (role != "Admin")
                 return RedirectToAction("Login", "Account");
 
-            var currentEmail = HttpContext.Session.GetString("UserEmail");
-
             var user = _context.Users.FirstOrDefault(x => x.Id == id);
 
             if (user == null)
                 return RedirectToAction("Users");
 
-            if (user.Email == currentEmail)
+            if (user.Email == adminEmail)
                 return RedirectToAction("Users");
+
+            var ratings = _context.Ratings.Where(x => x.UserEmail == user.Email).ToList();
+            var orders = _context.Orders.Where(x => x.UserEmail == user.Email).ToList();
+
+            _context.Ratings.RemoveRange(ratings);
+            _context.Orders.RemoveRange(orders);
 
             _context.Logs.Add(new Log
             {
